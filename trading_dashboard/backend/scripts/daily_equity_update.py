@@ -195,7 +195,10 @@ def backfill_ytd_from_db(data: dict) -> tuple[bool, str, list[tuple[str, str]]]:
         if not all_tickers:
             return False, fridays[-1], []
 
-        prices_df = load_db_prices(conn, sorted(all_tickers), fridays[0])
+        spy_series = data.get("defaultBacktest", {}).get("spy_series", [])
+        spy_weekly_map = {p["date"]: p for p in spy_series}
+        all_tickers_with_spy = sorted(all_tickers | {"SPY"})
+        prices_df = load_db_prices(conn, all_tickers_with_spy, fridays[0])
         if prices_df.empty:
             return False, fridays[-1], weekly_pairs.get(fridays[-1], [])
 
@@ -240,20 +243,38 @@ def backfill_ytd_from_db(data: dict) -> tuple[bool, str, list[tuple[str, str]]]:
 
                     for k, w_map in other_weekly_maps.items():
                         k_base = w_map.get(fri_start)
-                        if k_base and "portfolio_value" in k_base:
-                            k_val = float(k_base["portfolio_value"])
-                            k_point = dict(k_base)
-                            k_point["date"] = d
-                            k_point["portfolio_value"] = round(k_val * (1.0 + port_ret), 6)
-                            if "weekly_return" in k_point:
-                                k_point["weekly_return"] = round(port_ret, 6)
-                            upsert_series_point(data[k]["series"], d, k_point)
+                        if k_base:
+                            val_key = "portfolio_value" if "portfolio_value" in k_base else ("value" if "value" in k_base else None)
+                            if val_key:
+                                k_val = float(k_base[val_key])
+                                k_point = dict(k_base)
+                                k_point["date"] = d
+                                k_point[val_key] = round(k_val * (1.0 + port_ret), 6)
+                                if "weekly_return" in k_point:
+                                    k_point["weekly_return"] = round(port_ret, 6)
+                                upsert_series_point(data[k]["series"], d, k_point)
+
+                # Backfill giornaliero anche per S&P 500 (spy_series)
+                if "SPY" in prices_df.columns and fri_start in prices_df.index and d in prices_df.index:
+                    spy_base = spy_weekly_map.get(fri_start)
+                    p_spy0 = prices_df.loc[fri_start, "SPY"]
+                    p_spyd = prices_df.loc[d, "SPY"]
+                    if spy_base and pd.notna(p_spy0) and pd.notna(p_spyd) and p_spy0 > 0:
+                        spy_val_key = "value" if "value" in spy_base else ("portfolio_value" if "portfolio_value" in spy_base else None)
+                        if spy_val_key:
+                            spy_ret = float(p_spyd) / float(p_spy0) - 1.0
+                            spy_pt = dict(spy_base)
+                            spy_pt["date"] = d
+                            spy_pt[spy_val_key] = round(float(spy_base[spy_val_key]) * (1.0 + spy_ret), 6)
+                            upsert_series_point(spy_series, d, spy_pt)
 
                     updated = True
 
         default_series.sort(key=lambda x: x["date"])
         for k in other_weekly_maps:
             data[k]["series"].sort(key=lambda x: x["date"])
+        if spy_series:
+            spy_series.sort(key=lambda x: x["date"])
         last_fri = fridays[-1]
         return updated, last_fri, weekly_pairs.get(last_fri, [])
     finally:
