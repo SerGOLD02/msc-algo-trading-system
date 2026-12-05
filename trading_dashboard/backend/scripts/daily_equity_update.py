@@ -2,8 +2,9 @@
 Daily Equity Curve Update (Lightweight + YTD Backfill)
 ------------------------------------------------------
 Ricostruisce i punti giornalieri intra-settimana da inizio anno (YTD) fino
-all'ultimo venerdì usando `trading.db` in sola lettura (`price_cache` + pesi
-settimanali), e fa append dei giorni successivi all'ultimo venerdì via `yfinance`.
+all'ultimo venerdì usando `trading.db` in sola lettura (`price_cache` + segnali
+settimanali pair-trading), e fa append dei giorni successivi all'ultimo venerdì
+via `yfinance`.
 
 - NON modifica il database SQLite (`trading.db`)
 - NON esegue inferenze TFM/Chronos/XGBoost/LGBM
@@ -40,15 +41,42 @@ def save_mock_data(path: Path, prefix: str, data: dict, suffix: str) -> None:
     path.write_text(f"{prefix}{dumped}{suffix}", encoding="utf-8")
 
 
-def get_weights_from_signals(signals: list[dict]) -> dict[str, float]:
-    weights: dict[str, float] = {}
+def get_active_pairs_from_signals(signals: list[dict]) -> list[tuple[str, str]]:
+    pairs: list[tuple[str, str]] = []
     for sig in signals:
-        ticker = sig.get("ticker") or sig.get("etf") or sig.get("symbol")
-        w = float(sig.get("weight", 0.0) or 0.0)
-        is_active = sig.get("is_active", w > 0)
-        if ticker and is_active and w > 0:
-            weights[ticker] = weights.get(ticker, 0.0) + w
-    return weights
+        if sig.get("is_active"):
+            long_t = sig.get("long_ticker")
+            short_t = sig.get("short_ticker")
+            if long_t and short_t:
+                pairs.append((long_t, short_t))
+    return pairs
+
+
+def compute_portfolio_return(
+    pairs: list[tuple[str, str]],
+    prices_df: pd.DataFrame,
+    start_date: str,
+    target_date: str,
+) -> float | None:
+    if not pairs or start_date not in prices_df.index or target_date not in prices_df.index:
+        return None
+    pair_returns: list[float] = []
+    for long_t, short_t in pairs:
+        if long_t in prices_df.columns and short_t in prices_df.columns:
+            p_l0 = prices_df.loc[start_date, long_t]
+            p_lt = prices_df.loc[target_date, long_t]
+            p_s0 = prices_df.loc[start_date, short_t]
+            p_st = prices_df.loc[target_date, short_t]
+            if (
+                pd.notna(p_l0) and pd.notna(p_lt) and p_l0 > 0
+                and pd.notna(p_s0) and pd.notna(p_st) and p_s0 > 0
+            ):
+                r_long = float(p_lt) / float(p_l0) - 1.0
+                r_short = float(p_st) / float(p_s0) - 1.0
+                pair_returns.append(r_long - r_short)
+    if not pair_returns:
+        return None
+    return sum(pair_returns) / len(pair_returns)
 
 
 def fetch_yfinance_closes(tickers: list[str], start_date: str) -> pd.DataFrame:
@@ -98,10 +126,10 @@ def upsert_series_point(series: list[dict], date_str: str, point: dict) -> None:
     series.append(point)
 
 
-def backfill_ytd_from_db(data: dict) -> tuple[bool, str, dict[str, float]]:
+def backfill_ytd_from_db(data: dict) -> tuple[bool, str, list[tuple[str, str]]]:
     """Ricostruisce i punti giornalieri intra-settimana da inizio anno usando trading.db (read-only)."""
     if not DB_PATH.exists():
-        return False, "", {}
+        return False, "", []
 
     from config import DEFAULT_BET_QUALITY
     from database.connection import SessionLocal
@@ -112,65 +140,58 @@ def backfill_ytd_from_db(data: dict) -> tuple[bool, str, dict[str, float]]:
     try:
         default_series = data.get("defaultBacktest", {}).get("series", [])
         if not default_series:
-            return False, "", {}
+            return False, "", []
 
-        # Punti settimanali ufficiali presenti in defaultBacktest
         weekly_points = {p["date"]: p for p in default_series}
         fridays = sorted(
             [r[0] for r in conn.execute("SELECT DISTINCT friday_date FROM backtest_results ORDER BY friday_date").fetchall()]
         )
         if not fridays:
-            return False, "", {}
+            return False, "", []
 
-        # Calcola i pesi settimanali per ogni venerdì da inizio anno
-        weekly_weights: dict[str, dict[str, float]] = {}
+        weekly_pairs: dict[str, list[tuple[str, str]]] = {}
         all_tickers: set[str] = set()
         for fri in fridays:
             try:
                 sig_res = get_weekly_signals(db_session, fri, DEFAULT_BET_QUALITY)
-                w = get_weights_from_signals(sig_res.get("signals", []))
-                if w:
-                    weekly_weights[fri] = w
-                    all_tickers.update(w.keys())
-            except Exception:
+                pairs = get_active_pairs_from_signals(sig_res.get("signals", []))
+                if pairs:
+                    weekly_pairs[fri] = pairs
+                    for l_t, s_t in pairs:
+                        all_tickers.add(l_t)
+                        all_tickers.add(s_t)
+            except Exception as e:
+                print(f"[WARN] get_weekly_signals({fri}) fallito: {e}")
                 continue
 
         if not all_tickers:
-            return False, fridays[-1], {}
+            return False, fridays[-1], []
 
         prices_df = load_db_prices(conn, sorted(all_tickers), fridays[0])
         if prices_df.empty:
-            return False, fridays[-1], weekly_weights.get(fridays[-1], {})
+            return False, fridays[-1], weekly_pairs.get(fridays[-1], [])
 
         updated = False
         for i in range(len(fridays) - 1):
             fri_start = fridays[i]
             fri_end = fridays[i + 1]
-            weights = weekly_weights.get(fri_start)
+            pairs = weekly_pairs.get(fri_start)
             base_point = weekly_points.get(fri_start)
-            if not weights or not base_point or fri_start not in prices_df.index:
+            if not pairs or not base_point or fri_start not in prices_df.index:
                 continue
 
             base_val = float(base_point["portfolio_value"])
             intra_dates = [d for d in prices_df.index if fri_start < d < fri_end]
             for d in intra_dates:
-                port_ret = 0.0
-                valid_w = 0.0
-                for ticker, w in weights.items():
-                    if ticker in prices_df.columns:
-                        p0 = prices_df.loc[fri_start, ticker]
-                        pd_val = prices_df.loc[d, ticker]
-                        if pd.notna(p0) and pd.notna(pd_val) and p0 > 0:
-                            port_ret += w * (float(pd_val) / float(p0) - 1.0)
-                            valid_w += w
-                if valid_w > 0:
+                port_ret = compute_portfolio_return(pairs, prices_df, fri_start, d)
+                if port_ret is not None:
                     point = {
                         "date": d,
                         "portfolio_value": round(base_val * (1.0 + port_ret), 6),
                         "weekly_return": round(port_ret, 6),
                         "regime": base_point.get("regime", 0),
                         "decay_value": base_point.get("decay_value", 1.0),
-                        "n_trades": base_point.get("n_trades", len(weights)),
+                        "n_trades": base_point.get("n_trades", len(pairs)),
                         "is_crisis": base_point.get("is_crisis", False),
                     }
                     upsert_series_point(default_series, d, point)
@@ -178,7 +199,7 @@ def backfill_ytd_from_db(data: dict) -> tuple[bool, str, dict[str, float]]:
 
         default_series.sort(key=lambda x: x["date"])
         last_fri = fridays[-1]
-        return updated, last_fri, weekly_weights.get(last_fri, {})
+        return updated, last_fri, weekly_pairs.get(last_fri, [])
     finally:
         db_session.close()
         conn.close()
@@ -192,7 +213,7 @@ def main() -> int:
     prefix, data, suffix = load_mock_data(MOCK_DATA_PATH)
 
     # 1. Backfill YTD regressivo da trading.db (read-only)
-    updated_ytd, last_fri, last_weights = backfill_ytd_from_db(data)
+    updated_ytd, last_fri, last_pairs = backfill_ytd_from_db(data)
 
     # Fallback se DB non disponibile o vuoto
     if not last_fri:
@@ -201,13 +222,14 @@ def main() -> int:
             print("Nessun dato in weeklySignals, uscita.")
             return 0
         last_fri = sorted(weekly_signals.keys())[-1]
-        last_weights = get_weights_from_signals(weekly_signals[last_fri].get("signals", []))
+        last_pairs = get_active_pairs_from_signals(weekly_signals[last_fri].get("signals", []))
 
     # 2. Append live da yfinance per i giorni successivi all'ultimo venerdì
     updated_live = False
-    if last_weights:
+    if last_pairs:
         vwce_ticker = "VWCE.DE"
-        tickers_to_fetch = sorted(set(list(last_weights.keys()) + [vwce_ticker]))
+        pair_tickers = {t for pair in last_pairs for t in pair}
+        tickers_to_fetch = sorted(pair_tickers | {vwce_ticker})
         closes = fetch_yfinance_closes(tickers_to_fetch, last_fri)
         if not closes.empty and last_fri in closes.index:
             default_series = data.get("defaultBacktest", {}).get("series", [])
@@ -216,23 +238,15 @@ def main() -> int:
                 base_val = float(base_point["portfolio_value"])
                 new_dates = [d for d in closes.index if d > last_fri]
                 for d in new_dates:
-                    port_ret = 0.0
-                    valid_w = 0.0
-                    for ticker, w in last_weights.items():
-                        if ticker in closes.columns:
-                            p0 = closes.loc[last_fri, ticker]
-                            pd_val = closes.loc[d, ticker]
-                            if pd.notna(p0) and pd.notna(pd_val) and p0 > 0:
-                                port_ret += w * (float(pd_val) / float(p0) - 1.0)
-                                valid_w += w
-                    if valid_w > 0:
+                    port_ret = compute_portfolio_return(last_pairs, closes, last_fri, d)
+                    if port_ret is not None:
                         point = {
                             "date": d,
                             "portfolio_value": round(base_val * (1.0 + port_ret), 6),
                             "weekly_return": round(port_ret, 6),
                             "regime": base_point.get("regime", 0),
                             "decay_value": base_point.get("decay_value", 1.0),
-                            "n_trades": base_point.get("n_trades", len(last_weights)),
+                            "n_trades": base_point.get("n_trades", len(last_pairs)),
                             "is_crisis": base_point.get("is_crisis", False),
                         }
                         upsert_series_point(default_series, d, point)
