@@ -54,7 +54,7 @@ jobs:
           fi
 
       - name: Deploy to Vercel Production
-        if: steps.commit_step.outputs.has_changes == 'true'
+        if: github.event_name == 'workflow_dispatch' || steps.commit_step.outputs.has_changes == 'true'
         env:
           VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
           VERCEL_ORG_ID: ${{ secrets.VERCEL_ORG_ID }}
