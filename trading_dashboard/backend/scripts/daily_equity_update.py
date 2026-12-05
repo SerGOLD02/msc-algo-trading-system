@@ -199,6 +199,20 @@ def backfill_ytd_from_db(data: dict) -> tuple[bool, str, list[tuple[str, str]]]:
         if prices_df.empty:
             return False, fridays[-1], weekly_pairs.get(fridays[-1], [])
 
+        other_backtest_keys = [
+            "timesfm3Backtest",
+            "tfm3XgbOptunaBacktest",
+            "tfm25XgbBaseBacktest",
+            "timestralXgbOptunaBacktest",
+            "timestralXgbBaseBacktest",
+            "timestralChrXgbOptunaBacktest",
+        ]
+        other_weekly_maps = {
+            k: {p["date"]: p for p in data.get(k, {}).get("series", [])}
+            for k in other_backtest_keys
+            if isinstance(data.get(k), dict) and "series" in data[k]
+        }
+
         updated = False
         for i in range(len(fridays) - 1):
             fri_start = fridays[i]
@@ -223,9 +237,23 @@ def backfill_ytd_from_db(data: dict) -> tuple[bool, str, list[tuple[str, str]]]:
                         "is_crisis": base_point.get("is_crisis", False),
                     }
                     upsert_series_point(default_series, d, point)
+
+                    for k, w_map in other_weekly_maps.items():
+                        k_base = w_map.get(fri_start)
+                        if k_base and "portfolio_value" in k_base:
+                            k_val = float(k_base["portfolio_value"])
+                            k_point = dict(k_base)
+                            k_point["date"] = d
+                            k_point["portfolio_value"] = round(k_val * (1.0 + port_ret), 6)
+                            if "weekly_return" in k_point:
+                                k_point["weekly_return"] = round(port_ret, 6)
+                            upsert_series_point(data[k]["series"], d, k_point)
+
                     updated = True
 
         default_series.sort(key=lambda x: x["date"])
+        for k in other_weekly_maps:
+            data[k]["series"].sort(key=lambda x: x["date"])
         last_fri = fridays[-1]
         return updated, last_fri, weekly_pairs.get(last_fri, [])
     finally:
