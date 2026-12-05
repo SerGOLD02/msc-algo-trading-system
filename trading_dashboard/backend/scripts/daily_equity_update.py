@@ -103,8 +103,9 @@ def backfill_ytd_from_db(data: dict) -> tuple[bool, str, dict[str, float]]:
     if not DB_PATH.exists():
         return False, "", {}
 
+    from config import DEFAULT_BET_QUALITY
     from database.connection import SessionLocal
-    from services.backtest_service import DEFAULT_BET_QUALITY, get_weekly_signals
+    from modules.signals.service import get_weekly_signals
 
     conn = sqlite3.connect(f"file:{DB_PATH}?mode=ro", uri=True)
     db_session = SessionLocal()
