@@ -502,16 +502,20 @@ export class EquityChartComponent implements OnChanges {
   }
 
   private filterByHorizon<T extends { date: string }>(series: T[]): T[] {
-    if (this.selectedHorizon === 'MAX') return series;
-    
+    if (this.selectedHorizon === 'MAX' || series.length === 0) return series;
+
     if (this.selectedHorizon === 'YTD') {
       const currentYear = new Date().getFullYear().toString();
       return series.filter(p => p.date.startsWith(currentYear));
     }
 
     const h = this.horizons.find(x => x.key === this.selectedHorizon);
-    if (!h || series.length <= h.weeks) return series;
-    return series.slice(-h.weeks);
+    if (!h) return series;
+    const lastDate = new Date(series[series.length - 1].date);
+    const cutoff = new Date(lastDate);
+    cutoff.setDate(cutoff.getDate() - h.weeks * 7);
+    const cutoffStr = cutoff.toISOString().slice(0, 10);
+    return series.filter(p => p.date >= cutoffStr);
   }
 
   private computeMetrics(values: number[]): { sharpe: number, maxDD: number, calmar: number } {
