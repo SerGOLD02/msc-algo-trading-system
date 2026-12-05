@@ -2,8 +2,8 @@
 Daily Equity Curve Update (Lightweight + YTD Backfill)
 ------------------------------------------------------
 Ricostruisce i punti giornalieri intra-settimana da inizio anno (YTD) fino
-all'ultimo venerdì usando `trading.db` in sola lettura (`price_cache` + segnali
-settimanali pair-trading), e fa append dei giorni successivi all'ultimo venerdì
+all'ultimo venerdì usando `trading.db` in sola lettura (`sqlite3` puro, zero
+dipendenze ML/FastAPI), e fa append dei giorni successivi all'ultimo venerdì
 via `yfinance`.
 
 - NON modifica il database SQLite (`trading.db`)
@@ -18,15 +18,10 @@ from datetime import datetime, timedelta
 from pathlib import Path
 
 import pandas as pd
-import yfinance as yf
 
 REPO_ROOT = Path(__file__).resolve().parents[3]
-BACKEND_DIR = REPO_ROOT / "trading_dashboard" / "backend"
-DB_PATH = BACKEND_DIR / "database" / "trading.db"
+DB_PATH = REPO_ROOT / "trading_dashboard" / "backend" / "database" / "trading.db"
 MOCK_DATA_PATH = REPO_ROOT / "trading_dashboard" / "frontend" / "src" / "app" / "core" / "utils" / "mock-data.ts"
-
-if str(BACKEND_DIR) not in sys.path:
-    sys.path.insert(0, str(BACKEND_DIR))
 
 
 def load_mock_data(path: Path) -> tuple[str, dict, str]:
@@ -50,6 +45,20 @@ def get_active_pairs_from_signals(signals: list[dict]) -> list[tuple[str, str]]:
             if long_t and short_t:
                 pairs.append((long_t, short_t))
     return pairs
+
+
+def build_ratio_map(data: dict) -> dict[str, tuple[str, str]]:
+    ratio_map: dict[str, tuple[str, str]] = {}
+    for _, block in data.get("weeklySignals", {}).items():
+        for sig in block.get("signals", []):
+            rid = sig.get("ratio_id")
+            num = sig.get("numerator")
+            den = sig.get("denominator")
+            if rid and num and den:
+                ratio_map[rid] = (num, den)
+        if ratio_map:
+            break
+    return ratio_map
 
 
 def compute_portfolio_return(
@@ -82,6 +91,8 @@ def compute_portfolio_return(
 def fetch_yfinance_closes(tickers: list[str], start_date: str) -> pd.DataFrame:
     if not tickers:
         return pd.DataFrame()
+    import yfinance as yf
+
     end_date = (datetime.utcnow() + timedelta(days=1)).strftime("%Y-%m-%d")
     raw = yf.download(
         tickers=tickers,
@@ -127,16 +138,11 @@ def upsert_series_point(series: list[dict], date_str: str, point: dict) -> None:
 
 
 def backfill_ytd_from_db(data: dict) -> tuple[bool, str, list[tuple[str, str]]]:
-    """Ricostruisce i punti giornalieri intra-settimana da inizio anno usando trading.db (read-only)."""
+    """Ricostruisce i punti giornalieri intra-settimana da inizio anno usando sqlite3 puro (read-only)."""
     if not DB_PATH.exists():
         return False, "", []
 
-    from config import DEFAULT_BET_QUALITY
-    from database.connection import SessionLocal
-    from modules.signals.service import get_weekly_signals
-
     conn = sqlite3.connect(f"file:{DB_PATH}?mode=ro", uri=True)
-    db_session = SessionLocal()
     try:
         default_series = data.get("defaultBacktest", {}).get("series", [])
         if not default_series:
@@ -149,20 +155,42 @@ def backfill_ytd_from_db(data: dict) -> tuple[bool, str, list[tuple[str, str]]]:
         if not fridays:
             return False, "", []
 
+        ratio_map = build_ratio_map(data)
+        weekly_signals_mock = data.get("weeklySignals", {})
         weekly_pairs: dict[str, list[tuple[str, str]]] = {}
         all_tickers: set[str] = set()
+
         for fri in fridays:
-            try:
-                sig_res = get_weekly_signals(db_session, fri, DEFAULT_BET_QUALITY)
-                pairs = get_active_pairs_from_signals(sig_res.get("signals", []))
-                if pairs:
-                    weekly_pairs[fri] = pairs
-                    for l_t, s_t in pairs:
-                        all_tickers.add(l_t)
-                        all_tickers.add(s_t)
-            except Exception as e:
-                print(f"[WARN] get_weekly_signals({fri}) fallito: {e}")
-                continue
+            pairs: list[tuple[str, str]] = []
+            # 1) Se presente in weeklySignals, usa i segnali esatti
+            if fri in weekly_signals_mock:
+                pairs = get_active_pairs_from_signals(weekly_signals_mock[fri].get("signals", []))
+            # 2) Altrimenti ricostruisci da inference_cache + n_trades
+            if not pairs and ratio_map:
+                n_trades = int(weekly_points.get(fri, {}).get("n_trades", 0) or 0)
+                if n_trades > 0:
+                    rows = conn.execute(
+                        """
+                        SELECT ratio_id, tfm_t5
+                        FROM inference_cache
+                        WHERE friday_date = ?
+                        ORDER BY ABS(tfm_t5) DESC
+                        LIMIT ?
+                        """,
+                        (fri, n_trades),
+                    ).fetchall()
+                    for rid, tfm_t5 in rows:
+                        if rid in ratio_map:
+                            num, den = ratio_map[rid]
+                            if (tfm_t5 or 0.0) >= 0:
+                                pairs.append((num, den))
+                            else:
+                                pairs.append((den, num))
+            if pairs:
+                weekly_pairs[fri] = pairs
+                for l_t, s_t in pairs:
+                    all_tickers.add(l_t)
+                    all_tickers.add(s_t)
 
         if not all_tickers:
             return False, fridays[-1], []
@@ -201,7 +229,6 @@ def backfill_ytd_from_db(data: dict) -> tuple[bool, str, list[tuple[str, str]]]:
         last_fri = fridays[-1]
         return updated, last_fri, weekly_pairs.get(last_fri, [])
     finally:
-        db_session.close()
         conn.close()
 
 
@@ -267,7 +294,7 @@ def main() -> int:
         if default_series:
             data["defaultBacktest"]["total_return"] = round(float(default_series[-1]["portfolio_value"]) - 1.0, 6)
         save_mock_data(MOCK_DATA_PATH, prefix, data, suffix)
-        print(f"Aggiornamento completato (YTD backfill={updated_ytd}, live append={updated_live}).")
+        print(f"Aggiornamento completato (YTD backfill={updated_ytd}, live append={updated_live}, punti={len(default_series)}).")
     else:
         print("Nessuna modifica applicata.")
 
