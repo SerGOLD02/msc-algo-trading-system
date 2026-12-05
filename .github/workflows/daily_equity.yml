@@ -29,7 +29,7 @@ jobs:
       - name: Install lightweight dependencies
         run: |
           python -m pip install --upgrade pip
-          pip install yfinance pandas sqlalchemy numpy
+          pip install yfinance pandas sqlalchemy numpy python-dotenv
 
       - name: Run Daily Equity Update
         run: |
