@@ -2073,13 +2073,22 @@ export const MOCK_DATA: any = {
         "decay_value": 0.9875,
         "n_trades": 4,
         "is_crisis": true
+      },
+      {
+        "date": "2026-12-08",
+        "portfolio_value": 1.042753,
+        "weekly_return": 0.001908,
+        "regime": 4,
+        "decay_value": 0.9875,
+        "n_trades": 4,
+        "is_crisis": true
       }
     ],
     "cagr": 0.0414,
     "sharpe": 0.4668,
     "max_drawdown": -0.0667,
     "calmar": 0.6199,
-    "total_return": 0.03677,
+    "total_return": 0.042753,
     "n_crisis_weeks": 13,
     "n_normal_weeks": 32,
     "spy_series": [
@@ -16768,7 +16777,11 @@ export const MOCK_DATA: any = {
       },
       {
         "date": "2026-12-07",
-        "value": 168.9600067138672
+        "value": 166.24000549316406
+      },
+      {
+        "date": "2026-12-08",
+        "value": 166.24000549316406
       }
     ]
   },
