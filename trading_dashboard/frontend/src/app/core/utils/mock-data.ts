@@ -14,11 +14,83 @@ export const MOCK_DATA: any = {
         "is_crisis": false
       },
       {
+        "date": "2026-01-05",
+        "portfolio_value": 1.003948,
+        "weekly_return": 0.003948,
+        "regime": 2,
+        "decay_value": 0.9698,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-01-06",
+        "portfolio_value": 1.005083,
+        "weekly_return": 0.001131,
+        "regime": 2,
+        "decay_value": 0.9698,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-01-07",
+        "portfolio_value": 1.006943,
+        "weekly_return": 0.001851,
+        "regime": 2,
+        "decay_value": 0.9698,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-01-08",
+        "portfolio_value": 1.005263,
+        "weekly_return": -0.001668,
+        "regime": 2,
+        "decay_value": 0.9698,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
         "date": "2026-01-09",
         "portfolio_value": 1.010029,
         "weekly_return": 0.010029,
         "regime": 2,
         "decay_value": 0.9698,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-01-12",
+        "portfolio_value": 1.00868,
+        "weekly_return": -0.001336,
+        "regime": 2,
+        "decay_value": 0.9704,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-01-13",
+        "portfolio_value": 1.010709,
+        "weekly_return": 0.002012,
+        "regime": 2,
+        "decay_value": 0.9704,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-01-14",
+        "portfolio_value": 1.013103,
+        "weekly_return": 0.002369,
+        "regime": 2,
+        "decay_value": 0.9704,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-01-15",
+        "portfolio_value": 1.011663,
+        "weekly_return": -0.001421,
+        "regime": 2,
+        "decay_value": 0.9704,
         "n_trades": 1,
         "is_crisis": false
       },
@@ -32,11 +104,74 @@ export const MOCK_DATA: any = {
         "is_crisis": false
       },
       {
+        "date": "2026-01-20",
+        "portfolio_value": 1.002212,
+        "weekly_return": -0.006314,
+        "regime": 0,
+        "decay_value": 0.9631,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-01-21",
+        "portfolio_value": 1.007976,
+        "weekly_return": 0.005751,
+        "regime": 0,
+        "decay_value": 0.9631,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-01-22",
+        "portfolio_value": 1.009636,
+        "weekly_return": 0.001647,
+        "regime": 0,
+        "decay_value": 0.9631,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
         "date": "2026-01-23",
         "portfolio_value": 1.010018,
         "weekly_return": 0.001426,
         "regime": 0,
         "decay_value": 0.9631,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-01-26",
+        "portfolio_value": 1.012574,
+        "weekly_return": 0.002531,
+        "regime": 0,
+        "decay_value": 0.9633,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-01-27",
+        "portfolio_value": 1.014045,
+        "weekly_return": 0.001453,
+        "regime": 0,
+        "decay_value": 0.9633,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-01-28",
+        "portfolio_value": 1.011369,
+        "weekly_return": -0.002639,
+        "regime": 0,
+        "decay_value": 0.9633,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-01-29",
+        "portfolio_value": 1.006773,
+        "weekly_return": -0.004544,
+        "regime": 0,
+        "decay_value": 0.9633,
         "n_trades": 1,
         "is_crisis": false
       },
@@ -50,11 +185,83 @@ export const MOCK_DATA: any = {
         "is_crisis": false
       },
       {
+        "date": "2026-02-02",
+        "portfolio_value": 1.001193,
+        "weekly_return": 2.7e-05,
+        "regime": 0,
+        "decay_value": 0.9802,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-02-03",
+        "portfolio_value": 1.002602,
+        "weekly_return": 0.001407,
+        "regime": 0,
+        "decay_value": 0.9802,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-02-04",
+        "portfolio_value": 1.002284,
+        "weekly_return": -0.000317,
+        "regime": 0,
+        "decay_value": 0.9802,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-02-05",
+        "portfolio_value": 1.008055,
+        "weekly_return": 0.005758,
+        "regime": 0,
+        "decay_value": 0.9802,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
         "date": "2026-02-06",
         "portfolio_value": 1.009555,
         "weekly_return": 0.008379,
         "regime": 0,
         "decay_value": 0.9802,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-02-09",
+        "portfolio_value": 1.011604,
+        "weekly_return": 0.00203,
+        "regime": 0,
+        "decay_value": 0.984,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-02-10",
+        "portfolio_value": 1.016026,
+        "weekly_return": 0.004371,
+        "regime": 0,
+        "decay_value": 0.984,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-02-11",
+        "portfolio_value": 1.016979,
+        "weekly_return": 0.000938,
+        "regime": 0,
+        "decay_value": 0.984,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-02-12",
+        "portfolio_value": 1.023776,
+        "weekly_return": 0.006684,
+        "regime": 0,
+        "decay_value": 0.984,
         "n_trades": 1,
         "is_crisis": false
       },
@@ -68,6 +275,33 @@ export const MOCK_DATA: any = {
         "is_crisis": false
       },
       {
+        "date": "2026-02-17",
+        "portfolio_value": 1.029203,
+        "weekly_return": 0.0,
+        "regime": 0,
+        "decay_value": 0.9823,
+        "n_trades": 0,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-02-18",
+        "portfolio_value": 1.029203,
+        "weekly_return": 0.0,
+        "regime": 0,
+        "decay_value": 0.9823,
+        "n_trades": 0,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-02-19",
+        "portfolio_value": 1.029203,
+        "weekly_return": 0.0,
+        "regime": 0,
+        "decay_value": 0.9823,
+        "n_trades": 0,
+        "is_crisis": false
+      },
+      {
         "date": "2026-02-20",
         "portfolio_value": 1.029203,
         "weekly_return": 0.0,
@@ -77,11 +311,83 @@ export const MOCK_DATA: any = {
         "is_crisis": false
       },
       {
+        "date": "2026-02-23",
+        "portfolio_value": 1.033171,
+        "weekly_return": 0.003855,
+        "regime": 4,
+        "decay_value": 0.9851,
+        "n_trades": 4,
+        "is_crisis": true
+      },
+      {
+        "date": "2026-02-24",
+        "portfolio_value": 1.030004,
+        "weekly_return": -0.003065,
+        "regime": 4,
+        "decay_value": 0.9851,
+        "n_trades": 4,
+        "is_crisis": true
+      },
+      {
+        "date": "2026-02-25",
+        "portfolio_value": 1.026644,
+        "weekly_return": -0.003262,
+        "regime": 4,
+        "decay_value": 0.9851,
+        "n_trades": 4,
+        "is_crisis": true
+      },
+      {
+        "date": "2026-02-26",
+        "portfolio_value": 1.027804,
+        "weekly_return": 0.00113,
+        "regime": 4,
+        "decay_value": 0.9851,
+        "n_trades": 4,
+        "is_crisis": true
+      },
+      {
         "date": "2026-02-27",
         "portfolio_value": 1.031177,
         "weekly_return": 0.001918,
         "regime": 4,
         "decay_value": 0.9851,
+        "n_trades": 4,
+        "is_crisis": true
+      },
+      {
+        "date": "2026-03-02",
+        "portfolio_value": 1.031325,
+        "weekly_return": 0.000144,
+        "regime": 4,
+        "decay_value": 0.9848,
+        "n_trades": 4,
+        "is_crisis": true
+      },
+      {
+        "date": "2026-03-03",
+        "portfolio_value": 1.035577,
+        "weekly_return": 0.004123,
+        "regime": 4,
+        "decay_value": 0.9848,
+        "n_trades": 4,
+        "is_crisis": true
+      },
+      {
+        "date": "2026-03-04",
+        "portfolio_value": 1.032165,
+        "weekly_return": -0.003295,
+        "regime": 4,
+        "decay_value": 0.9848,
+        "n_trades": 4,
+        "is_crisis": true
+      },
+      {
+        "date": "2026-03-05",
+        "portfolio_value": 1.036932,
+        "weekly_return": 0.004618,
+        "regime": 4,
+        "decay_value": 0.9848,
         "n_trades": 4,
         "is_crisis": true
       },
@@ -95,11 +401,83 @@ export const MOCK_DATA: any = {
         "is_crisis": true
       },
       {
+        "date": "2026-03-09",
+        "portfolio_value": 1.040605,
+        "weekly_return": -0.00635,
+        "regime": 4,
+        "decay_value": 0.9884,
+        "n_trades": 4,
+        "is_crisis": true
+      },
+      {
+        "date": "2026-03-10",
+        "portfolio_value": 1.043049,
+        "weekly_return": 0.002349,
+        "regime": 4,
+        "decay_value": 0.9884,
+        "n_trades": 4,
+        "is_crisis": true
+      },
+      {
+        "date": "2026-03-11",
+        "portfolio_value": 1.041003,
+        "weekly_return": -0.001962,
+        "regime": 4,
+        "decay_value": 0.9884,
+        "n_trades": 4,
+        "is_crisis": true
+      },
+      {
+        "date": "2026-03-12",
+        "portfolio_value": 1.047043,
+        "weekly_return": 0.005802,
+        "regime": 4,
+        "decay_value": 0.9884,
+        "n_trades": 4,
+        "is_crisis": true
+      },
+      {
         "date": "2026-03-13",
         "portfolio_value": 1.048817,
         "weekly_return": 0.001491,
         "regime": 4,
         "decay_value": 0.9884,
+        "n_trades": 4,
+        "is_crisis": true
+      },
+      {
+        "date": "2026-03-16",
+        "portfolio_value": 1.04323,
+        "weekly_return": -0.005327,
+        "regime": 4,
+        "decay_value": 0.967,
+        "n_trades": 4,
+        "is_crisis": true
+      },
+      {
+        "date": "2026-03-17",
+        "portfolio_value": 1.041837,
+        "weekly_return": -0.001335,
+        "regime": 4,
+        "decay_value": 0.967,
+        "n_trades": 4,
+        "is_crisis": true
+      },
+      {
+        "date": "2026-03-18",
+        "portfolio_value": 1.048355,
+        "weekly_return": 0.006256,
+        "regime": 4,
+        "decay_value": 0.967,
+        "n_trades": 4,
+        "is_crisis": true
+      },
+      {
+        "date": "2026-03-19",
+        "portfolio_value": 1.046852,
+        "weekly_return": -0.001434,
+        "regime": 4,
+        "decay_value": 0.967,
         "n_trades": 4,
         "is_crisis": true
       },
@@ -113,11 +491,119 @@ export const MOCK_DATA: any = {
         "is_crisis": true
       },
       {
+        "date": "2026-03-23",
+        "portfolio_value": 1.048389,
+        "weekly_return": -0.004779,
+        "regime": 4,
+        "decay_value": 0.9591,
+        "n_trades": 4,
+        "is_crisis": true
+      },
+      {
+        "date": "2026-03-24",
+        "portfolio_value": 1.049687,
+        "weekly_return": 0.001238,
+        "regime": 4,
+        "decay_value": 0.9591,
+        "n_trades": 4,
+        "is_crisis": true
+      },
+      {
+        "date": "2026-03-25",
+        "portfolio_value": 1.047513,
+        "weekly_return": -0.002071,
+        "regime": 4,
+        "decay_value": 0.9591,
+        "n_trades": 4,
+        "is_crisis": true
+      },
+      {
+        "date": "2026-03-26",
+        "portfolio_value": 1.054046,
+        "weekly_return": 0.006237,
+        "regime": 4,
+        "decay_value": 0.9591,
+        "n_trades": 4,
+        "is_crisis": true
+      },
+      {
         "date": "2026-03-27",
         "portfolio_value": 1.061073,
         "weekly_return": 0.007261,
         "regime": 4,
         "decay_value": 0.9591,
+        "n_trades": 4,
+        "is_crisis": true
+      },
+      {
+        "date": "2026-03-30",
+        "portfolio_value": 1.06198,
+        "weekly_return": 0.000855,
+        "regime": 4,
+        "decay_value": 0.9503,
+        "n_trades": 4,
+        "is_crisis": true
+      },
+      {
+        "date": "2026-03-31",
+        "portfolio_value": 1.051893,
+        "weekly_return": -0.009498,
+        "regime": 4,
+        "decay_value": 0.9503,
+        "n_trades": 4,
+        "is_crisis": true
+      },
+      {
+        "date": "2026-04-01",
+        "portfolio_value": 1.049471,
+        "weekly_return": -0.002303,
+        "regime": 4,
+        "decay_value": 0.9503,
+        "n_trades": 4,
+        "is_crisis": true
+      },
+      {
+        "date": "2026-04-02",
+        "portfolio_value": 1.049095,
+        "weekly_return": -0.000358,
+        "regime": 4,
+        "decay_value": 0.9503,
+        "n_trades": 4,
+        "is_crisis": true
+      },
+      {
+        "date": "2026-04-06",
+        "portfolio_value": 1.047166,
+        "weekly_return": -0.001839,
+        "regime": 4,
+        "decay_value": 0.9503,
+        "n_trades": 4,
+        "is_crisis": true
+      },
+      {
+        "date": "2026-04-07",
+        "portfolio_value": 1.048634,
+        "weekly_return": 0.001402,
+        "regime": 4,
+        "decay_value": 0.9503,
+        "n_trades": 4,
+        "is_crisis": true
+      },
+      {
+        "date": "2026-04-08",
+        "portfolio_value": 1.039753,
+        "weekly_return": -0.008469,
+        "regime": 4,
+        "decay_value": 0.9503,
+        "n_trades": 4,
+        "is_crisis": true
+      },
+      {
+        "date": "2026-04-09",
+        "portfolio_value": 1.037319,
+        "weekly_return": -0.002341,
+        "regime": 4,
+        "decay_value": 0.9503,
         "n_trades": 4,
         "is_crisis": true
       },
@@ -131,11 +617,83 @@ export const MOCK_DATA: any = {
         "is_crisis": true
       },
       {
+        "date": "2026-04-13",
+        "portfolio_value": 1.034177,
+        "weekly_return": -0.003666,
+        "regime": 4,
+        "decay_value": 0.9505,
+        "n_trades": 4,
+        "is_crisis": true
+      },
+      {
+        "date": "2026-04-14",
+        "portfolio_value": 1.031145,
+        "weekly_return": -0.002932,
+        "regime": 4,
+        "decay_value": 0.9505,
+        "n_trades": 4,
+        "is_crisis": true
+      },
+      {
+        "date": "2026-04-15",
+        "portfolio_value": 1.030261,
+        "weekly_return": -0.000857,
+        "regime": 4,
+        "decay_value": 0.9505,
+        "n_trades": 4,
+        "is_crisis": true
+      },
+      {
+        "date": "2026-04-16",
+        "portfolio_value": 1.02969,
+        "weekly_return": -0.000554,
+        "regime": 4,
+        "decay_value": 0.9505,
+        "n_trades": 4,
+        "is_crisis": true
+      },
+      {
         "date": "2026-04-17",
         "portfolio_value": 1.026884,
         "weekly_return": -0.010692,
         "regime": 4,
         "decay_value": 0.9505,
+        "n_trades": 4,
+        "is_crisis": true
+      },
+      {
+        "date": "2026-04-20",
+        "portfolio_value": 1.027764,
+        "weekly_return": 0.000857,
+        "regime": 4,
+        "decay_value": 0.9239,
+        "n_trades": 4,
+        "is_crisis": true
+      },
+      {
+        "date": "2026-04-21",
+        "portfolio_value": 1.029715,
+        "weekly_return": 0.001898,
+        "regime": 4,
+        "decay_value": 0.9239,
+        "n_trades": 4,
+        "is_crisis": true
+      },
+      {
+        "date": "2026-04-22",
+        "portfolio_value": 1.027358,
+        "weekly_return": -0.002289,
+        "regime": 4,
+        "decay_value": 0.9239,
+        "n_trades": 4,
+        "is_crisis": true
+      },
+      {
+        "date": "2026-04-23",
+        "portfolio_value": 1.027972,
+        "weekly_return": 0.000598,
+        "regime": 4,
+        "decay_value": 0.9239,
         "n_trades": 4,
         "is_crisis": true
       },
@@ -149,11 +707,83 @@ export const MOCK_DATA: any = {
         "is_crisis": true
       },
       {
+        "date": "2026-04-27",
+        "portfolio_value": 1.026821,
+        "weekly_return": -6.2e-05,
+        "regime": 0,
+        "decay_value": 0.9141,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-04-28",
+        "portfolio_value": 1.03013,
+        "weekly_return": 0.003223,
+        "regime": 0,
+        "decay_value": 0.9141,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-04-29",
+        "portfolio_value": 1.027255,
+        "weekly_return": -0.002791,
+        "regime": 0,
+        "decay_value": 0.9141,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-04-30",
+        "portfolio_value": 1.03122,
+        "weekly_return": 0.00386,
+        "regime": 0,
+        "decay_value": 0.9141,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
         "date": "2026-05-01",
         "portfolio_value": 1.035707,
         "weekly_return": 0.008591,
         "regime": 0,
         "decay_value": 0.9141,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-05-04",
+        "portfolio_value": 1.035699,
+        "weekly_return": -8e-06,
+        "regime": 0,
+        "decay_value": 0.9173,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-05-05",
+        "portfolio_value": 1.042844,
+        "weekly_return": 0.006899,
+        "regime": 0,
+        "decay_value": 0.9173,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-05-06",
+        "portfolio_value": 1.051324,
+        "weekly_return": 0.008132,
+        "regime": 0,
+        "decay_value": 0.9173,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-05-07",
+        "portfolio_value": 1.050363,
+        "weekly_return": -0.000914,
+        "regime": 0,
+        "decay_value": 0.9173,
         "n_trades": 1,
         "is_crisis": false
       },
@@ -167,11 +797,83 @@ export const MOCK_DATA: any = {
         "is_crisis": false
       },
       {
+        "date": "2026-05-11",
+        "portfolio_value": 1.058462,
+        "weekly_return": 0.000361,
+        "regime": 0,
+        "decay_value": 0.9033,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-05-12",
+        "portfolio_value": 1.057876,
+        "weekly_return": -0.000554,
+        "regime": 0,
+        "decay_value": 0.9033,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-05-13",
+        "portfolio_value": 1.061456,
+        "weekly_return": 0.003384,
+        "regime": 0,
+        "decay_value": 0.9033,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-05-14",
+        "portfolio_value": 1.063776,
+        "weekly_return": 0.002186,
+        "regime": 0,
+        "decay_value": 0.9033,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
         "date": "2026-05-15",
         "portfolio_value": 1.060089,
         "weekly_return": 0.001898,
         "regime": 0,
         "decay_value": 0.9033,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-05-18",
+        "portfolio_value": 1.058828,
+        "weekly_return": -0.00119,
+        "regime": 0,
+        "decay_value": 0.9201,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-05-19",
+        "portfolio_value": 1.054226,
+        "weekly_return": -0.004346,
+        "regime": 0,
+        "decay_value": 0.9201,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-05-20",
+        "portfolio_value": 1.063089,
+        "weekly_return": 0.008407,
+        "regime": 0,
+        "decay_value": 0.9201,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-05-21",
+        "portfolio_value": 1.065956,
+        "weekly_return": 0.002697,
+        "regime": 0,
+        "decay_value": 0.9201,
         "n_trades": 1,
         "is_crisis": false
       },
@@ -185,11 +887,74 @@ export const MOCK_DATA: any = {
         "is_crisis": false
       },
       {
+        "date": "2026-05-26",
+        "portfolio_value": 1.073837,
+        "weekly_return": 0.004875,
+        "regime": 1,
+        "decay_value": 0.929,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-05-27",
+        "portfolio_value": 1.076484,
+        "weekly_return": 0.002465,
+        "regime": 1,
+        "decay_value": 0.929,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-05-28",
+        "portfolio_value": 1.080905,
+        "weekly_return": 0.004107,
+        "regime": 1,
+        "decay_value": 0.929,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
         "date": "2026-05-29",
         "portfolio_value": 1.083059,
         "weekly_return": 0.013505,
         "regime": 1,
         "decay_value": 0.929,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-06-01",
+        "portfolio_value": 1.078749,
+        "weekly_return": -0.003979,
+        "regime": 1,
+        "decay_value": 0.9499,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-06-02",
+        "portfolio_value": 1.074509,
+        "weekly_return": -0.00393,
+        "regime": 1,
+        "decay_value": 0.9499,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-06-03",
+        "portfolio_value": 1.067386,
+        "weekly_return": -0.006629,
+        "regime": 1,
+        "decay_value": 0.9499,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-06-04",
+        "portfolio_value": 1.065532,
+        "weekly_return": -0.001737,
+        "regime": 1,
+        "decay_value": 0.9499,
         "n_trades": 1,
         "is_crisis": false
       },
@@ -203,11 +968,119 @@ export const MOCK_DATA: any = {
         "is_crisis": false
       },
       {
+        "date": "2026-06-08",
+        "portfolio_value": 1.053583,
+        "weekly_return": -0.000994,
+        "regime": 1,
+        "decay_value": 0.944,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-06-09",
+        "portfolio_value": 1.057019,
+        "weekly_return": 0.003261,
+        "regime": 1,
+        "decay_value": 0.944,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-06-10",
+        "portfolio_value": 1.054606,
+        "weekly_return": -0.002283,
+        "regime": 1,
+        "decay_value": 0.944,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-06-11",
+        "portfolio_value": 1.063599,
+        "weekly_return": 0.008527,
+        "regime": 1,
+        "decay_value": 0.944,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
         "date": "2026-06-12",
         "portfolio_value": 1.062941,
         "weekly_return": 0.00788,
         "regime": 1,
         "decay_value": 0.944,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-06-15",
+        "portfolio_value": 1.059058,
+        "weekly_return": -0.003653,
+        "regime": 0,
+        "decay_value": 0.9726,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-06-16",
+        "portfolio_value": 1.056638,
+        "weekly_return": -0.002285,
+        "regime": 0,
+        "decay_value": 0.9726,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-06-17",
+        "portfolio_value": 1.049537,
+        "weekly_return": -0.00672,
+        "regime": 0,
+        "decay_value": 0.9726,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-06-18",
+        "portfolio_value": 1.048774,
+        "weekly_return": -0.000727,
+        "regime": 0,
+        "decay_value": 0.9726,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-06-22",
+        "portfolio_value": 1.042258,
+        "weekly_return": -0.006213,
+        "regime": 0,
+        "decay_value": 0.9726,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-06-23",
+        "portfolio_value": 1.039838,
+        "weekly_return": -0.002322,
+        "regime": 0,
+        "decay_value": 0.9726,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-06-24",
+        "portfolio_value": 1.041025,
+        "weekly_return": 0.001142,
+        "regime": 0,
+        "decay_value": 0.9726,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-06-25",
+        "portfolio_value": 1.038215,
+        "weekly_return": -0.002699,
+        "regime": 0,
+        "decay_value": 0.9726,
         "n_trades": 1,
         "is_crisis": false
       },
@@ -221,11 +1094,119 @@ export const MOCK_DATA: any = {
         "is_crisis": false
       },
       {
+        "date": "2026-06-29",
+        "portfolio_value": 1.03611,
+        "weekly_return": 0.00153,
+        "regime": 0,
+        "decay_value": 0.9725,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-06-30",
+        "portfolio_value": 1.029852,
+        "weekly_return": -0.00604,
+        "regime": 0,
+        "decay_value": 0.9725,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-07-01",
+        "portfolio_value": 1.027384,
+        "weekly_return": -0.002396,
+        "regime": 0,
+        "decay_value": 0.9725,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-07-02",
+        "portfolio_value": 1.028785,
+        "weekly_return": 0.001364,
+        "regime": 0,
+        "decay_value": 0.9725,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-07-06",
+        "portfolio_value": 1.028763,
+        "weekly_return": -2.1e-05,
+        "regime": 0,
+        "decay_value": 0.9725,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-07-07",
+        "portfolio_value": 1.020967,
+        "weekly_return": -0.007578,
+        "regime": 0,
+        "decay_value": 0.9725,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-07-08",
+        "portfolio_value": 1.018669,
+        "weekly_return": -0.002251,
+        "regime": 0,
+        "decay_value": 0.9725,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-07-09",
+        "portfolio_value": 1.018742,
+        "weekly_return": 7.2e-05,
+        "regime": 0,
+        "decay_value": 0.9725,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
         "date": "2026-07-10",
         "portfolio_value": 1.016066,
         "weekly_return": -0.017845,
         "regime": 0,
         "decay_value": 0.9725,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-07-13",
+        "portfolio_value": 1.012038,
+        "weekly_return": -0.003964,
+        "regime": 0,
+        "decay_value": 0.9775,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-07-14",
+        "portfolio_value": 1.014522,
+        "weekly_return": 0.002454,
+        "regime": 0,
+        "decay_value": 0.9775,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-07-15",
+        "portfolio_value": 1.016679,
+        "weekly_return": 0.002126,
+        "regime": 0,
+        "decay_value": 0.9775,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-07-16",
+        "portfolio_value": 1.01569,
+        "weekly_return": -0.000973,
+        "regime": 0,
+        "decay_value": 0.9775,
         "n_trades": 1,
         "is_crisis": false
       },
@@ -239,11 +1220,83 @@ export const MOCK_DATA: any = {
         "is_crisis": false
       },
       {
+        "date": "2026-07-20",
+        "portfolio_value": 1.013989,
+        "weekly_return": -0.002621,
+        "regime": 0,
+        "decay_value": 0.9806,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-07-21",
+        "portfolio_value": 1.012083,
+        "weekly_return": -0.00188,
+        "regime": 0,
+        "decay_value": 0.9806,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-07-22",
+        "portfolio_value": 1.010393,
+        "weekly_return": -0.00167,
+        "regime": 0,
+        "decay_value": 0.9806,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-07-23",
+        "portfolio_value": 1.00827,
+        "weekly_return": -0.002101,
+        "regime": 0,
+        "decay_value": 0.9806,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
         "date": "2026-07-24",
         "portfolio_value": 1.010806,
         "weekly_return": -0.005752,
         "regime": 0,
         "decay_value": 0.9806,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-07-27",
+        "portfolio_value": 1.01587,
+        "weekly_return": 0.00501,
+        "regime": 0,
+        "decay_value": 0.9807,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-07-28",
+        "portfolio_value": 1.021259,
+        "weekly_return": 0.005305,
+        "regime": 0,
+        "decay_value": 0.9807,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-07-29",
+        "portfolio_value": 1.019369,
+        "weekly_return": -0.001851,
+        "regime": 0,
+        "decay_value": 0.9807,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-07-30",
+        "portfolio_value": 1.022151,
+        "weekly_return": 0.002729,
+        "regime": 0,
+        "decay_value": 0.9807,
         "n_trades": 1,
         "is_crisis": false
       },
@@ -257,11 +1310,83 @@ export const MOCK_DATA: any = {
         "is_crisis": false
       },
       {
+        "date": "2026-08-03",
+        "portfolio_value": 1.027262,
+        "weekly_return": 0.00547,
+        "regime": 0,
+        "decay_value": 0.9874,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-08-04",
+        "portfolio_value": 1.035521,
+        "weekly_return": 0.00804,
+        "regime": 0,
+        "decay_value": 0.9874,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-08-05",
+        "portfolio_value": 1.039698,
+        "weekly_return": 0.004034,
+        "regime": 0,
+        "decay_value": 0.9874,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-08-06",
+        "portfolio_value": 1.039244,
+        "weekly_return": -0.000437,
+        "regime": 0,
+        "decay_value": 0.9874,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
         "date": "2026-08-07",
         "portfolio_value": 1.045186,
         "weekly_return": 0.023014,
         "regime": 0,
         "decay_value": 0.9874,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-08-10",
+        "portfolio_value": 1.041703,
+        "weekly_return": -0.003332,
+        "regime": 0,
+        "decay_value": 0.9902,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-08-11",
+        "portfolio_value": 1.044053,
+        "weekly_return": 0.002256,
+        "regime": 0,
+        "decay_value": 0.9902,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-08-12",
+        "portfolio_value": 1.046178,
+        "weekly_return": 0.002035,
+        "regime": 0,
+        "decay_value": 0.9902,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-08-13",
+        "portfolio_value": 1.051109,
+        "weekly_return": 0.004713,
+        "regime": 0,
+        "decay_value": 0.9902,
         "n_trades": 1,
         "is_crisis": false
       },
@@ -275,11 +1400,83 @@ export const MOCK_DATA: any = {
         "is_crisis": false
       },
       {
+        "date": "2026-08-17",
+        "portfolio_value": 1.044717,
+        "weekly_return": -0.004375,
+        "regime": 0,
+        "decay_value": 0.9864,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-08-18",
+        "portfolio_value": 1.043396,
+        "weekly_return": -0.001264,
+        "regime": 0,
+        "decay_value": 0.9864,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-08-19",
+        "portfolio_value": 1.046136,
+        "weekly_return": 0.002626,
+        "regime": 0,
+        "decay_value": 0.9864,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-08-20",
+        "portfolio_value": 1.039515,
+        "weekly_return": -0.006329,
+        "regime": 0,
+        "decay_value": 0.9864,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
         "date": "2026-08-21",
         "portfolio_value": 1.035149,
         "weekly_return": -0.013493,
         "regime": 0,
         "decay_value": 0.9864,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-08-24",
+        "portfolio_value": 1.03817,
+        "weekly_return": 0.002918,
+        "regime": 0,
+        "decay_value": 0.987,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-08-25",
+        "portfolio_value": 1.044648,
+        "weekly_return": 0.00624,
+        "regime": 0,
+        "decay_value": 0.987,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-08-26",
+        "portfolio_value": 1.043431,
+        "weekly_return": -0.001165,
+        "regime": 0,
+        "decay_value": 0.987,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-08-27",
+        "portfolio_value": 1.043329,
+        "weekly_return": -9.8e-05,
+        "regime": 0,
+        "decay_value": 0.987,
         "n_trades": 1,
         "is_crisis": false
       },
@@ -293,11 +1490,74 @@ export const MOCK_DATA: any = {
         "is_crisis": false
       },
       {
+        "date": "2026-08-31",
+        "portfolio_value": 1.038577,
+        "weekly_return": -0.001362,
+        "regime": 0,
+        "decay_value": 0.9901,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-09-01",
+        "portfolio_value": 1.033169,
+        "weekly_return": -0.005207,
+        "regime": 0,
+        "decay_value": 0.9901,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-09-02",
+        "portfolio_value": 1.034399,
+        "weekly_return": 0.001191,
+        "regime": 0,
+        "decay_value": 0.9901,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-09-03",
+        "portfolio_value": 1.035826,
+        "weekly_return": 0.00138,
+        "regime": 0,
+        "decay_value": 0.9901,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
         "date": "2026-09-04",
         "portfolio_value": 1.035583,
         "weekly_return": -0.00424,
         "regime": 0,
         "decay_value": 0.9901,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-09-08",
+        "portfolio_value": 1.034259,
+        "weekly_return": -0.001279,
+        "regime": 0,
+        "decay_value": 0.9883,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-09-09",
+        "portfolio_value": 1.031267,
+        "weekly_return": -0.002893,
+        "regime": 0,
+        "decay_value": 0.9883,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-09-10",
+        "portfolio_value": 1.020616,
+        "weekly_return": -0.010328,
+        "regime": 0,
+        "decay_value": 0.9883,
         "n_trades": 1,
         "is_crisis": false
       },
@@ -311,11 +1571,83 @@ export const MOCK_DATA: any = {
         "is_crisis": false
       },
       {
+        "date": "2026-09-14",
+        "portfolio_value": 1.017776,
+        "weekly_return": -0.001103,
+        "regime": 0,
+        "decay_value": 0.9874,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-09-15",
+        "portfolio_value": 1.016652,
+        "weekly_return": -0.001104,
+        "regime": 0,
+        "decay_value": 0.9874,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-09-16",
+        "portfolio_value": 1.017384,
+        "weekly_return": 0.00072,
+        "regime": 0,
+        "decay_value": 0.9874,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-09-17",
+        "portfolio_value": 1.02339,
+        "weekly_return": 0.005903,
+        "regime": 0,
+        "decay_value": 0.9874,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
         "date": "2026-09-18",
         "portfolio_value": 1.017968,
         "weekly_return": -0.000915,
         "regime": 0,
         "decay_value": 0.9874,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-09-21",
+        "portfolio_value": 1.023651,
+        "weekly_return": 0.005583,
+        "regime": 0,
+        "decay_value": 0.9764,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-09-22",
+        "portfolio_value": 1.029931,
+        "weekly_return": 0.006135,
+        "regime": 0,
+        "decay_value": 0.9764,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-09-23",
+        "portfolio_value": 1.024595,
+        "weekly_return": -0.005181,
+        "regime": 0,
+        "decay_value": 0.9764,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-09-24",
+        "portfolio_value": 1.023712,
+        "weekly_return": -0.000862,
+        "regime": 0,
+        "decay_value": 0.9764,
         "n_trades": 1,
         "is_crisis": false
       },
@@ -329,11 +1661,83 @@ export const MOCK_DATA: any = {
         "is_crisis": false
       },
       {
+        "date": "2026-09-28",
+        "portfolio_value": 1.024618,
+        "weekly_return": -0.005778,
+        "regime": 0,
+        "decay_value": 0.9723,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-09-29",
+        "portfolio_value": 1.025453,
+        "weekly_return": 0.000815,
+        "regime": 0,
+        "decay_value": 0.9723,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-09-30",
+        "portfolio_value": 1.024591,
+        "weekly_return": -0.000841,
+        "regime": 0,
+        "decay_value": 0.9723,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-10-01",
+        "portfolio_value": 1.028923,
+        "weekly_return": 0.004228,
+        "regime": 0,
+        "decay_value": 0.9723,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
         "date": "2026-10-02",
         "portfolio_value": 1.028352,
         "weekly_return": -0.002155,
         "regime": 0,
         "decay_value": 0.9723,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-10-05",
+        "portfolio_value": 1.028355,
+        "weekly_return": 3e-06,
+        "regime": 0,
+        "decay_value": 0.9691,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-10-06",
+        "portfolio_value": 1.032284,
+        "weekly_return": 0.003821,
+        "regime": 0,
+        "decay_value": 0.9691,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-10-07",
+        "portfolio_value": 1.033557,
+        "weekly_return": 0.001233,
+        "regime": 0,
+        "decay_value": 0.9691,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-10-08",
+        "portfolio_value": 1.038987,
+        "weekly_return": 0.005254,
+        "regime": 0,
+        "decay_value": 0.9691,
         "n_trades": 1,
         "is_crisis": false
       },
@@ -347,11 +1751,83 @@ export const MOCK_DATA: any = {
         "is_crisis": false
       },
       {
+        "date": "2026-10-12",
+        "portfolio_value": 1.033849,
+        "weekly_return": -0.005832,
+        "regime": 0,
+        "decay_value": 0.9874,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-10-13",
+        "portfolio_value": 1.028715,
+        "weekly_return": -0.004966,
+        "regime": 0,
+        "decay_value": 0.9874,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-10-14",
+        "portfolio_value": 1.024279,
+        "weekly_return": -0.004312,
+        "regime": 0,
+        "decay_value": 0.9874,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-10-15",
+        "portfolio_value": 1.02531,
+        "weekly_return": 0.001007,
+        "regime": 0,
+        "decay_value": 0.9874,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
         "date": "2026-10-16",
         "portfolio_value": 1.01971,
         "weekly_return": -0.019429,
         "regime": 0,
         "decay_value": 0.9874,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-10-19",
+        "portfolio_value": 1.014287,
+        "weekly_return": -0.005318,
+        "regime": 0,
+        "decay_value": 0.9855,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-10-20",
+        "portfolio_value": 1.014615,
+        "weekly_return": 0.000323,
+        "regime": 0,
+        "decay_value": 0.9855,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-10-21",
+        "portfolio_value": 1.012801,
+        "weekly_return": -0.001788,
+        "regime": 0,
+        "decay_value": 0.9855,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-10-22",
+        "portfolio_value": 1.022151,
+        "weekly_return": 0.009232,
+        "regime": 0,
+        "decay_value": 0.9855,
         "n_trades": 1,
         "is_crisis": false
       },
@@ -365,6 +1841,42 @@ export const MOCK_DATA: any = {
         "is_crisis": false
       },
       {
+        "date": "2026-10-26",
+        "portfolio_value": 1.017457,
+        "weekly_return": 0.002035,
+        "regime": 0,
+        "decay_value": 0.9813,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-10-27",
+        "portfolio_value": 1.020598,
+        "weekly_return": 0.003087,
+        "regime": 0,
+        "decay_value": 0.9813,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-10-28",
+        "portfolio_value": 1.018753,
+        "weekly_return": -0.001808,
+        "regime": 0,
+        "decay_value": 0.9813,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-10-29",
+        "portfolio_value": 1.020623,
+        "weekly_return": 0.001836,
+        "regime": 0,
+        "decay_value": 0.9813,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
         "date": "2026-10-30",
         "portfolio_value": 1.021516,
         "weekly_return": 0.006032,
@@ -374,11 +1886,83 @@ export const MOCK_DATA: any = {
         "is_crisis": false
       },
       {
+        "date": "2026-11-02",
+        "portfolio_value": 1.022597,
+        "weekly_return": 0.001058,
+        "regime": 4,
+        "decay_value": 0.9818,
+        "n_trades": 4,
+        "is_crisis": true
+      },
+      {
+        "date": "2026-11-03",
+        "portfolio_value": 1.021167,
+        "weekly_return": -0.001398,
+        "regime": 4,
+        "decay_value": 0.9818,
+        "n_trades": 4,
+        "is_crisis": true
+      },
+      {
+        "date": "2026-11-04",
+        "portfolio_value": 1.014254,
+        "weekly_return": -0.00677,
+        "regime": 4,
+        "decay_value": 0.9818,
+        "n_trades": 4,
+        "is_crisis": true
+      },
+      {
+        "date": "2026-11-05",
+        "portfolio_value": 1.035477,
+        "weekly_return": 0.020925,
+        "regime": 4,
+        "decay_value": 0.9818,
+        "n_trades": 4,
+        "is_crisis": true
+      },
+      {
         "date": "2026-11-06",
         "portfolio_value": 1.03375,
         "weekly_return": 0.011977,
         "regime": 4,
         "decay_value": 0.9818,
+        "n_trades": 4,
+        "is_crisis": true
+      },
+      {
+        "date": "2026-11-09",
+        "portfolio_value": 1.022193,
+        "weekly_return": -0.01118,
+        "regime": 4,
+        "decay_value": 0.9758,
+        "n_trades": 4,
+        "is_crisis": true
+      },
+      {
+        "date": "2026-11-10",
+        "portfolio_value": 1.022921,
+        "weekly_return": 0.000712,
+        "regime": 4,
+        "decay_value": 0.9758,
+        "n_trades": 4,
+        "is_crisis": true
+      },
+      {
+        "date": "2026-11-11",
+        "portfolio_value": 1.017631,
+        "weekly_return": -0.005171,
+        "regime": 4,
+        "decay_value": 0.9758,
+        "n_trades": 4,
+        "is_crisis": true
+      },
+      {
+        "date": "2026-11-12",
+        "portfolio_value": 1.020253,
+        "weekly_return": 0.002577,
+        "regime": 4,
+        "decay_value": 0.9758,
         "n_trades": 4,
         "is_crisis": true
       },
@@ -392,11 +1976,74 @@ export const MOCK_DATA: any = {
         "is_crisis": true
       },
       {
+        "date": "2026-11-16",
+        "portfolio_value": 1.030101,
+        "weekly_return": 0.007602,
+        "regime": 4,
+        "decay_value": 0.9847,
+        "n_trades": 4,
+        "is_crisis": true
+      },
+      {
+        "date": "2026-11-17",
+        "portfolio_value": 1.035933,
+        "weekly_return": 0.005662,
+        "regime": 4,
+        "decay_value": 0.9847,
+        "n_trades": 4,
+        "is_crisis": true
+      },
+      {
+        "date": "2026-11-18",
+        "portfolio_value": 1.033929,
+        "weekly_return": -0.001934,
+        "regime": 4,
+        "decay_value": 0.9847,
+        "n_trades": 4,
+        "is_crisis": true
+      },
+      {
+        "date": "2026-11-19",
+        "portfolio_value": 1.044429,
+        "weekly_return": 0.010155,
+        "regime": 4,
+        "decay_value": 0.9847,
+        "n_trades": 4,
+        "is_crisis": true
+      },
+      {
         "date": "2026-11-20",
         "portfolio_value": 1.059523,
         "weekly_return": 0.036382,
         "regime": 4,
         "decay_value": 0.9847,
+        "n_trades": 4,
+        "is_crisis": true
+      },
+      {
+        "date": "2026-11-23",
+        "portfolio_value": 1.044893,
+        "weekly_return": -0.013808,
+        "regime": 4,
+        "decay_value": 0.9875,
+        "n_trades": 4,
+        "is_crisis": true
+      },
+      {
+        "date": "2026-11-24",
+        "portfolio_value": 1.045233,
+        "weekly_return": 0.000325,
+        "regime": 4,
+        "decay_value": 0.9875,
+        "n_trades": 4,
+        "is_crisis": true
+      },
+      {
+        "date": "2026-11-25",
+        "portfolio_value": 1.047464,
+        "weekly_return": 0.002134,
+        "regime": 4,
+        "decay_value": 0.9875,
         "n_trades": 4,
         "is_crisis": true
       },
@@ -410,11 +2057,83 @@ export const MOCK_DATA: any = {
         "is_crisis": true
       },
       {
+        "date": "2026-11-30",
+        "portfolio_value": 1.036974,
+        "weekly_return": -0.003644,
+        "regime": 4,
+        "decay_value": 0.9664,
+        "n_trades": 4,
+        "is_crisis": true
+      },
+      {
+        "date": "2026-12-01",
+        "portfolio_value": 1.031548,
+        "weekly_return": -0.005233,
+        "regime": 4,
+        "decay_value": 0.9664,
+        "n_trades": 4,
+        "is_crisis": true
+      },
+      {
+        "date": "2026-12-02",
+        "portfolio_value": 1.030456,
+        "weekly_return": -0.001059,
+        "regime": 4,
+        "decay_value": 0.9664,
+        "n_trades": 4,
+        "is_crisis": true
+      },
+      {
+        "date": "2026-12-03",
+        "portfolio_value": 1.030183,
+        "weekly_return": -0.000265,
+        "regime": 4,
+        "decay_value": 0.9664,
+        "n_trades": 4,
+        "is_crisis": true
+      },
+      {
         "date": "2026-12-04",
         "portfolio_value": 1.03569,
         "weekly_return": -0.004878,
         "regime": 4,
         "decay_value": 0.9664,
+        "n_trades": 4,
+        "is_crisis": true
+      },
+      {
+        "date": "2026-12-07",
+        "portfolio_value": 1.04063,
+        "weekly_return": 0.00477,
+        "regime": 4,
+        "decay_value": 0.9588,
+        "n_trades": 4,
+        "is_crisis": true
+      },
+      {
+        "date": "2026-12-08",
+        "portfolio_value": 1.037818,
+        "weekly_return": -0.002702,
+        "regime": 4,
+        "decay_value": 0.9588,
+        "n_trades": 4,
+        "is_crisis": true
+      },
+      {
+        "date": "2026-12-09",
+        "portfolio_value": 1.035817,
+        "weekly_return": -0.001928,
+        "regime": 4,
+        "decay_value": 0.9588,
+        "n_trades": 4,
+        "is_crisis": true
+      },
+      {
+        "date": "2026-12-10",
+        "portfolio_value": 1.047893,
+        "weekly_return": 0.011658,
+        "regime": 4,
+        "decay_value": 0.9588,
         "n_trades": 4,
         "is_crisis": true
       },
@@ -432,7 +2151,7 @@ export const MOCK_DATA: any = {
     "sharpe": 0.572,
     "max_drawdown": -0.0667,
     "calmar": 0.7745,
-    "total_return": 0.0456,
+    "total_return": 0.045572,
     "n_crisis_weeks": 14,
     "n_normal_weeks": 32,
     "spy_series": [
@@ -441,184 +2160,948 @@ export const MOCK_DATA: any = {
         "value": 1.0
       },
       {
+        "date": "2026-01-05",
+        "value": 1.00666
+      },
+      {
+        "date": "2026-01-06",
+        "value": 1.012647
+      },
+      {
+        "date": "2026-01-07",
+        "value": 1.009383
+      },
+      {
+        "date": "2026-01-08",
+        "value": 1.00928
+      },
+      {
         "date": "2026-01-09",
         "value": 1.015955
+      },
+      {
+        "date": "2026-01-12",
+        "value": 1.01755
+      },
+      {
+        "date": "2026-01-13",
+        "value": 1.015516
+      },
+      {
+        "date": "2026-01-14",
+        "value": 1.010524
+      },
+      {
+        "date": "2026-01-15",
+        "value": 1.013276
       },
       {
         "date": "2026-01-16",
         "value": 1.012427
       },
       {
+        "date": "2026-01-20",
+        "value": 0.991817
+      },
+      {
+        "date": "2026-01-21",
+        "value": 1.003264
+      },
+      {
+        "date": "2026-01-22",
+        "value": 1.008504
+      },
+      {
         "date": "2026-01-23",
         "value": 1.00887
+      },
+      {
+        "date": "2026-01-26",
+        "value": 1.013993
+      },
+      {
+        "date": "2026-01-27",
+        "value": 1.018033
+      },
+      {
+        "date": "2026-01-28",
+        "value": 1.017931
+      },
+      {
+        "date": "2026-01-29",
+        "value": 1.015911
       },
       {
         "date": "2026-01-30",
         "value": 1.012881
       },
       {
+        "date": "2026-02-02",
+        "value": 1.017916
+      },
+      {
+        "date": "2026-02-03",
+        "value": 1.009309
+      },
+      {
+        "date": "2026-02-04",
+        "value": 1.00442
+      },
+      {
+        "date": "2026-02-05",
+        "value": 0.991876
+      },
+      {
         "date": "2026-02-06",
         "value": 1.010905
+      },
+      {
+        "date": "2026-02-09",
+        "value": 1.015779
+      },
+      {
+        "date": "2026-02-10",
+        "value": 1.013101
+      },
+      {
+        "date": "2026-02-11",
+        "value": 1.012866
+      },
+      {
+        "date": "2026-02-12",
+        "value": 0.997219
       },
       {
         "date": "2026-02-13",
         "value": 0.997921
       },
       {
+        "date": "2026-02-17",
+        "value": 0.999531
+      },
+      {
+        "date": "2026-02-18",
+        "value": 1.004566
+      },
+      {
+        "date": "2026-02-19",
+        "value": 1.001917
+      },
+      {
         "date": "2026-02-20",
         "value": 1.009163
+      },
+      {
+        "date": "2026-02-23",
+        "value": 0.998858
+      },
+      {
+        "date": "2026-02-24",
+        "value": 1.006118
+      },
+      {
+        "date": "2026-02-25",
+        "value": 1.014608
+      },
+      {
+        "date": "2026-02-26",
+        "value": 1.008973
       },
       {
         "date": "2026-02-27",
         "value": 1.004128
       },
       {
+        "date": "2026-03-02",
+        "value": 1.004699
+      },
+      {
+        "date": "2026-03-03",
+        "value": 0.995843
+      },
+      {
+        "date": "2026-03-04",
+        "value": 1.002869
+      },
+      {
+        "date": "2026-03-05",
+        "value": 0.997278
+      },
+      {
         "date": "2026-03-06",
         "value": 0.984206
+      },
+      {
+        "date": "2026-03-09",
+        "value": 0.992828
+      },
+      {
+        "date": "2026-03-10",
+        "value": 0.991232
+      },
+      {
+        "date": "2026-03-11",
+        "value": 0.989988
+      },
+      {
+        "date": "2026-03-12",
+        "value": 0.974955
       },
       {
         "date": "2026-03-13",
         "value": 0.969437
       },
       {
+        "date": "2026-03-16",
+        "value": 0.979303
+      },
+      {
+        "date": "2026-03-17",
+        "value": 0.981879
+      },
+      {
+        "date": "2026-03-18",
+        "value": 0.968178
+      },
+      {
+        "date": "2026-03-19",
+        "value": 0.965792
+      },
+      {
         "date": "2026-03-20",
         "value": 0.951946
+      },
+      {
+        "date": "2026-03-23",
+        "value": 0.961941
+      },
+      {
+        "date": "2026-03-24",
+        "value": 0.958712
+      },
+      {
+        "date": "2026-03-25",
+        "value": 0.964055
+      },
+      {
+        "date": "2026-03-26",
+        "value": 0.946838
       },
       {
         "date": "2026-03-27",
         "value": 0.930693
       },
       {
+        "date": "2026-03-30",
+        "value": 0.927581
+      },
+      {
+        "date": "2026-03-31",
+        "value": 0.954544
+      },
+      {
+        "date": "2026-04-01",
+        "value": 0.961736
+      },
+      {
+        "date": "2026-04-02",
+        "value": 0.962602
+      },
+      {
+        "date": "2026-04-06",
+        "value": 0.967152
+      },
+      {
+        "date": "2026-04-07",
+        "value": 0.967578
+      },
+      {
+        "date": "2026-04-08",
+        "value": 0.992222
+      },
+      {
+        "date": "2026-04-09",
+        "value": 0.997946
+      },
+      {
         "date": "2026-04-10",
         "value": 0.997286
+      },
+      {
+        "date": "2026-04-13",
+        "value": 1.007032
+      },
+      {
+        "date": "2026-04-14",
+        "value": 1.019302
+      },
+      {
+        "date": "2026-04-15",
+        "value": 1.027346
+      },
+      {
+        "date": "2026-04-16",
+        "value": 1.02987
       },
       {
         "date": "2026-04-17",
         "value": 1.042317
       },
       {
+        "date": "2026-04-20",
+        "value": 1.040233
+      },
+      {
+        "date": "2026-04-21",
+        "value": 1.033422
+      },
+      {
+        "date": "2026-04-22",
+        "value": 1.043887
+      },
+      {
+        "date": "2026-04-23",
+        "value": 1.039836
+      },
+      {
         "date": "2026-04-24",
         "value": 1.047894
+      },
+      {
+        "date": "2026-04-27",
+        "value": 1.049699
+      },
+      {
+        "date": "2026-04-28",
+        "value": 1.044592
+      },
+      {
+        "date": "2026-04-29",
+        "value": 1.04443
+      },
+      {
+        "date": "2026-04-30",
+        "value": 1.054822
       },
       {
         "date": "2026-05-01",
         "value": 1.057743
       },
       {
+        "date": "2026-05-04",
+        "value": 1.053868
+      },
+      {
+        "date": "2026-05-05",
+        "value": 1.062322
+      },
+      {
+        "date": "2026-05-06",
+        "value": 1.077088
+      },
+      {
+        "date": "2026-05-07",
+        "value": 1.073786
+      },
+      {
         "date": "2026-05-08",
         "value": 1.082651
+      },
+      {
+        "date": "2026-05-11",
+        "value": 1.085117
+      },
+      {
+        "date": "2026-05-12",
+        "value": 1.083473
+      },
+      {
+        "date": "2026-05-13",
+        "value": 1.089535
+      },
+      {
+        "date": "2026-05-14",
+        "value": 1.098136
       },
       {
         "date": "2026-05-15",
         "value": 1.084926
       },
       {
+        "date": "2026-05-18",
+        "value": 1.084163
+      },
+      {
+        "date": "2026-05-19",
+        "value": 1.076941
+      },
+      {
+        "date": "2026-05-20",
+        "value": 1.087979
+      },
+      {
+        "date": "2026-05-21",
+        "value": 1.090136
+      },
+      {
         "date": "2026-05-22",
         "value": 1.094422
+      },
+      {
+        "date": "2026-05-26",
+        "value": 1.101687
+      },
+      {
+        "date": "2026-05-27",
+        "value": 1.101497
+      },
+      {
+        "date": "2026-05-28",
+        "value": 1.107573
       },
       {
         "date": "2026-05-29",
         "value": 1.110333
       },
       {
+        "date": "2026-06-01",
+        "value": 1.113357
+      },
+      {
+        "date": "2026-06-02",
+        "value": 1.114868
+      },
+      {
+        "date": "2026-06-03",
+        "value": 1.107045
+      },
+      {
+        "date": "2026-06-04",
+        "value": 1.111228
+      },
+      {
         "date": "2026-06-05",
         "value": 1.082548
+      },
+      {
+        "date": "2026-06-08",
+        "value": 1.084999
+      },
+      {
+        "date": "2026-06-09",
+        "value": 1.081814
+      },
+      {
+        "date": "2026-06-10",
+        "value": 1.064759
+      },
+      {
+        "date": "2026-06-11",
+        "value": 1.082856
       },
       {
         "date": "2026-06-12",
         "value": 1.088712
       },
       {
+        "date": "2026-06-15",
+        "value": 1.10791
+      },
+      {
+        "date": "2026-06-16",
+        "value": 1.101305
+      },
+      {
+        "date": "2026-06-17",
+        "value": 1.087552
+      },
+      {
+        "date": "2026-06-18",
+        "value": 1.09886
+      },
+      {
+        "date": "2026-06-22",
+        "value": 1.095402
+      },
+      {
+        "date": "2026-06-23",
+        "value": 1.079494
+      },
+      {
+        "date": "2026-06-24",
+        "value": 1.078994
+      },
+      {
+        "date": "2026-06-25",
+        "value": 1.080554
+      },
+      {
         "date": "2026-06-26",
         "value": 1.07274
+      },
+      {
+        "date": "2026-06-29",
+        "value": 1.090413
+      },
+      {
+        "date": "2026-06-30",
+        "value": 1.098904
+      },
+      {
+        "date": "2026-07-01",
+        "value": 1.097418
+      },
+      {
+        "date": "2026-07-02",
+        "value": 1.095976
+      },
+      {
+        "date": "2026-07-06",
+        "value": 1.105541
+      },
+      {
+        "date": "2026-07-07",
+        "value": 1.100287
+      },
+      {
+        "date": "2026-07-08",
+        "value": 1.096888
+      },
+      {
+        "date": "2026-07-09",
+        "value": 1.106174
       },
       {
         "date": "2026-07-10",
         "value": 1.110942
       },
       {
+        "date": "2026-07-13",
+        "value": 1.102436
+      },
+      {
+        "date": "2026-07-14",
+        "value": 1.106351
+      },
+      {
+        "date": "2026-07-15",
+        "value": 1.110736
+      },
+      {
+        "date": "2026-07-16",
+        "value": 1.104717
+      },
+      {
         "date": "2026-07-17",
         "value": 1.093783
+      },
+      {
+        "date": "2026-07-20",
+        "value": 1.092017
+      },
+      {
+        "date": "2026-07-21",
+        "value": 1.101126
+      },
+      {
+        "date": "2026-07-22",
+        "value": 1.099846
+      },
+      {
+        "date": "2026-07-23",
+        "value": 1.086263
       },
       {
         "date": "2026-07-24",
         "value": 1.087367
       },
       {
+        "date": "2026-07-27",
+        "value": 1.087603
+      },
+      {
+        "date": "2026-07-28",
+        "value": 1.090207
+      },
+      {
+        "date": "2026-07-29",
+        "value": 1.073432
+      },
+      {
+        "date": "2026-07-30",
+        "value": 1.091428
+      },
+      {
         "date": "2026-07-31",
         "value": 1.099287
+      },
+      {
+        "date": "2026-08-03",
+        "value": 1.114944
+      },
+      {
+        "date": "2026-08-04",
+        "value": 1.135045
+      },
+      {
+        "date": "2026-08-05",
+        "value": 1.132779
+      },
+      {
+        "date": "2026-08-06",
+        "value": 1.130969
       },
       {
         "date": "2026-08-07",
         "value": 1.137886
       },
       {
+        "date": "2026-08-10",
+        "value": 1.137548
+      },
+      {
+        "date": "2026-08-11",
+        "value": 1.133913
+      },
+      {
+        "date": "2026-08-12",
+        "value": 1.136753
+      },
+      {
+        "date": "2026-08-13",
+        "value": 1.144685
+      },
+      {
         "date": "2026-08-14",
         "value": 1.142418
+      },
+      {
+        "date": "2026-08-17",
+        "value": 1.137017
+      },
+      {
+        "date": "2026-08-18",
+        "value": 1.129336
+      },
+      {
+        "date": "2026-08-19",
+        "value": 1.131705
+      },
+      {
+        "date": "2026-08-20",
+        "value": 1.122199
       },
       {
         "date": "2026-08-21",
         "value": 1.12679
       },
       {
+        "date": "2026-08-24",
+        "value": 1.123479
+      },
+      {
+        "date": "2026-08-25",
+        "value": 1.12707
+      },
+      {
+        "date": "2026-08-26",
+        "value": 1.12732
+      },
+      {
+        "date": "2026-08-27",
+        "value": 1.134707
+      },
+      {
         "date": "2026-08-28",
         "value": 1.132132
+      },
+      {
+        "date": "2026-08-31",
+        "value": 1.128747
+      },
+      {
+        "date": "2026-09-01",
+        "value": 1.120992
+      },
+      {
+        "date": "2026-09-02",
+        "value": 1.125966
+      },
+      {
+        "date": "2026-09-03",
+        "value": 1.137753
       },
       {
         "date": "2026-09-04",
         "value": 1.133368
       },
       {
+        "date": "2026-09-08",
+        "value": 1.127143
+      },
+      {
+        "date": "2026-09-09",
+        "value": 1.121905
+      },
+      {
+        "date": "2026-09-10",
+        "value": 1.11518
+      },
+      {
         "date": "2026-09-11",
         "value": 1.124686
+      },
+      {
+        "date": "2026-09-14",
+        "value": 1.119668
+      },
+      {
+        "date": "2026-09-15",
+        "value": 1.114532
+      },
+      {
+        "date": "2026-09-16",
+        "value": 1.109617
+      },
+      {
+        "date": "2026-09-17",
+        "value": 1.122199
       },
       {
         "date": "2026-09-18",
         "value": 1.123643
       },
       {
+        "date": "2026-09-21",
+        "value": 1.141065
+      },
+      {
+        "date": "2026-09-22",
+        "value": 1.140888
+      },
+      {
+        "date": "2026-09-23",
+        "value": 1.132671
+      },
+      {
+        "date": "2026-09-24",
+        "value": 1.131742
+      },
+      {
         "date": "2026-09-25",
         "value": 1.137894
+      },
+      {
+        "date": "2026-09-28",
+        "value": 1.129426
+      },
+      {
+        "date": "2026-09-29",
+        "value": 1.127346
+      },
+      {
+        "date": "2026-09-30",
+        "value": 1.12503
+      },
+      {
+        "date": "2026-10-01",
+        "value": 1.127037
       },
       {
         "date": "2026-10-02",
         "value": 1.135371
       },
       {
+        "date": "2026-10-05",
+        "value": 1.143027
+      },
+      {
+        "date": "2026-10-06",
+        "value": 1.149312
+      },
+      {
+        "date": "2026-10-07",
+        "value": 1.146553
+      },
+      {
+        "date": "2026-10-08",
+        "value": 1.1417
+      },
+      {
         "date": "2026-10-09",
         "value": 1.148544
+      },
+      {
+        "date": "2026-10-12",
+        "value": 1.147851
+      },
+      {
+        "date": "2026-10-13",
+        "value": 1.147718
+      },
+      {
+        "date": "2026-10-14",
+        "value": 1.135311
+      },
+      {
+        "date": "2026-10-15",
+        "value": 1.138542
       },
       {
         "date": "2026-10-16",
         "value": 1.125944
       },
       {
+        "date": "2026-10-19",
+        "value": 1.130709
+      },
+      {
+        "date": "2026-10-20",
+        "value": 1.1345
+      },
+      {
+        "date": "2026-10-21",
+        "value": 1.14046
+      },
+      {
+        "date": "2026-10-22",
+        "value": 1.126991
+      },
+      {
         "date": "2026-10-23",
         "value": 1.121106
+      },
+      {
+        "date": "2026-10-26",
+        "value": 1.129072
+      },
+      {
+        "date": "2026-10-27",
+        "value": 1.135401
+      },
+      {
+        "date": "2026-10-28",
+        "value": 1.13931
+      },
+      {
+        "date": "2026-10-29",
+        "value": 1.134958
       },
       {
         "date": "2026-10-30",
         "value": 1.114836
       },
       {
+        "date": "2026-11-02",
+        "value": 1.109496
+      },
+      {
+        "date": "2026-11-03",
+        "value": 1.112815
+      },
+      {
+        "date": "2026-11-04",
+        "value": 1.131196
+      },
+      {
+        "date": "2026-11-05",
+        "value": 1.08132
+      },
+      {
         "date": "2026-11-06",
         "value": 1.084698
+      },
+      {
+        "date": "2026-11-09",
+        "value": 1.110366
+      },
+      {
+        "date": "2026-11-10",
+        "value": 1.10628
+      },
+      {
+        "date": "2026-11-11",
+        "value": 1.12087
+      },
+      {
+        "date": "2026-11-12",
+        "value": 1.116902
       },
       {
         "date": "2026-11-13",
         "value": 1.112845
       },
       {
+        "date": "2026-11-16",
+        "value": 1.091573
+      },
+      {
+        "date": "2026-11-17",
+        "value": 1.080494
+      },
+      {
+        "date": "2026-11-18",
+        "value": 1.077189
+      },
+      {
+        "date": "2026-11-19",
+        "value": 1.05605
+      },
+      {
         "date": "2026-11-20",
         "value": 1.017606
+      },
+      {
+        "date": "2026-11-23",
+        "value": 1.06552
+      },
+      {
+        "date": "2026-11-24",
+        "value": 1.060343
+      },
+      {
+        "date": "2026-11-25",
+        "value": 1.057274
       },
       {
         "date": "2026-11-27",
         "value": 1.074416
       },
       {
+        "date": "2026-11-30",
+        "value": 1.081202
+      },
+      {
+        "date": "2026-12-01",
+        "value": 1.090245
+      },
+      {
+        "date": "2026-12-02",
+        "value": 1.089965
+      },
+      {
+        "date": "2026-12-03",
+        "value": 1.090437
+      },
+      {
         "date": "2026-12-04",
         "value": 1.074062
+      },
+      {
+        "date": "2026-12-07",
+        "value": 1.063824
+      },
+      {
+        "date": "2026-12-08",
+        "value": 1.068574
+      },
+      {
+        "date": "2026-12-09",
+        "value": 1.06915
+      },
+      {
+        "date": "2026-12-10",
+        "value": 1.037802
       },
       {
         "date": "2026-12-11",
@@ -645,9 +3128,81 @@ export const MOCK_DATA: any = {
         "is_crisis": false
       },
       {
+        "date": "2026-01-05",
+        "portfolio_value": 1.003948,
+        "weekly_return": 0.003948,
+        "regime": 2,
+        "decay_value": 0.9698,
+        "n_trades": 0,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-01-06",
+        "portfolio_value": 1.005083,
+        "weekly_return": 0.001131,
+        "regime": 2,
+        "decay_value": 0.9698,
+        "n_trades": 0,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-01-07",
+        "portfolio_value": 1.006943,
+        "weekly_return": 0.001851,
+        "regime": 2,
+        "decay_value": 0.9698,
+        "n_trades": 0,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-01-08",
+        "portfolio_value": 1.005263,
+        "weekly_return": -0.001668,
+        "regime": 2,
+        "decay_value": 0.9698,
+        "n_trades": 0,
+        "is_crisis": false
+      },
+      {
         "date": "2026-01-09",
         "portfolio_value": 1.010029,
         "weekly_return": 0.010029,
+        "regime": 2,
+        "decay_value": 0.9698,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-01-12",
+        "portfolio_value": 1.00868,
+        "weekly_return": -0.001336,
+        "regime": 2,
+        "decay_value": 0.9698,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-01-13",
+        "portfolio_value": 1.010709,
+        "weekly_return": 0.002012,
+        "regime": 2,
+        "decay_value": 0.9698,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-01-14",
+        "portfolio_value": 1.013103,
+        "weekly_return": 0.002369,
+        "regime": 2,
+        "decay_value": 0.9698,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-01-15",
+        "portfolio_value": 1.011663,
+        "weekly_return": -0.001421,
         "regime": 2,
         "decay_value": 0.9698,
         "n_trades": 1,
@@ -663,9 +3218,72 @@ export const MOCK_DATA: any = {
         "is_crisis": false
       },
       {
+        "date": "2026-01-20",
+        "portfolio_value": 1.002212,
+        "weekly_return": -0.006314,
+        "regime": 2,
+        "decay_value": 0.9704,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-01-21",
+        "portfolio_value": 1.007976,
+        "weekly_return": 0.005751,
+        "regime": 2,
+        "decay_value": 0.9704,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-01-22",
+        "portfolio_value": 1.009636,
+        "weekly_return": 0.001647,
+        "regime": 2,
+        "decay_value": 0.9704,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
         "date": "2026-01-23",
         "portfolio_value": 1.010018,
         "weekly_return": 0.001426,
+        "regime": 0,
+        "decay_value": 0.9631,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-01-26",
+        "portfolio_value": 1.012574,
+        "weekly_return": 0.002531,
+        "regime": 0,
+        "decay_value": 0.9631,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-01-27",
+        "portfolio_value": 1.014045,
+        "weekly_return": 0.001453,
+        "regime": 0,
+        "decay_value": 0.9631,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-01-28",
+        "portfolio_value": 1.011369,
+        "weekly_return": -0.002639,
+        "regime": 0,
+        "decay_value": 0.9631,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-01-29",
+        "portfolio_value": 1.006773,
+        "weekly_return": -0.004544,
         "regime": 0,
         "decay_value": 0.9631,
         "n_trades": 1,
@@ -681,9 +3299,81 @@ export const MOCK_DATA: any = {
         "is_crisis": false
       },
       {
+        "date": "2026-02-02",
+        "portfolio_value": 1.001193,
+        "weekly_return": 2.7e-05,
+        "regime": 0,
+        "decay_value": 0.9633,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-02-03",
+        "portfolio_value": 1.002602,
+        "weekly_return": 0.001407,
+        "regime": 0,
+        "decay_value": 0.9633,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-02-04",
+        "portfolio_value": 1.002284,
+        "weekly_return": -0.000317,
+        "regime": 0,
+        "decay_value": 0.9633,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-02-05",
+        "portfolio_value": 1.008055,
+        "weekly_return": 0.005758,
+        "regime": 0,
+        "decay_value": 0.9633,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
         "date": "2026-02-06",
         "portfolio_value": 1.009555,
         "weekly_return": 0.008379,
+        "regime": 0,
+        "decay_value": 0.9802,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-02-09",
+        "portfolio_value": 1.011604,
+        "weekly_return": 0.00203,
+        "regime": 0,
+        "decay_value": 0.9802,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-02-10",
+        "portfolio_value": 1.016026,
+        "weekly_return": 0.004371,
+        "regime": 0,
+        "decay_value": 0.9802,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-02-11",
+        "portfolio_value": 1.016979,
+        "weekly_return": 0.000938,
+        "regime": 0,
+        "decay_value": 0.9802,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-02-12",
+        "portfolio_value": 1.023776,
+        "weekly_return": 0.006684,
         "regime": 0,
         "decay_value": 0.9802,
         "n_trades": 1,
@@ -699,9 +3389,72 @@ export const MOCK_DATA: any = {
         "is_crisis": false
       },
       {
+        "date": "2026-02-17",
+        "portfolio_value": 1.029203,
+        "weekly_return": 0.0,
+        "regime": 0,
+        "decay_value": 0.984,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-02-18",
+        "portfolio_value": 1.029203,
+        "weekly_return": 0.0,
+        "regime": 0,
+        "decay_value": 0.984,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-02-19",
+        "portfolio_value": 1.029203,
+        "weekly_return": 0.0,
+        "regime": 0,
+        "decay_value": 0.984,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
         "date": "2026-02-20",
         "portfolio_value": 1.029203,
         "weekly_return": 0.0,
+        "regime": 0,
+        "decay_value": 0.9823,
+        "n_trades": 0,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-02-23",
+        "portfolio_value": 1.033171,
+        "weekly_return": 0.003855,
+        "regime": 0,
+        "decay_value": 0.9823,
+        "n_trades": 0,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-02-24",
+        "portfolio_value": 1.030004,
+        "weekly_return": -0.003065,
+        "regime": 0,
+        "decay_value": 0.9823,
+        "n_trades": 0,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-02-25",
+        "portfolio_value": 1.026644,
+        "weekly_return": -0.003262,
+        "regime": 0,
+        "decay_value": 0.9823,
+        "n_trades": 0,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-02-26",
+        "portfolio_value": 1.027804,
+        "weekly_return": 0.00113,
         "regime": 0,
         "decay_value": 0.9823,
         "n_trades": 0,
@@ -717,9 +3470,81 @@ export const MOCK_DATA: any = {
         "is_crisis": true
       },
       {
+        "date": "2026-03-02",
+        "portfolio_value": 1.031325,
+        "weekly_return": 0.000144,
+        "regime": 4,
+        "decay_value": 0.9851,
+        "n_trades": 4,
+        "is_crisis": true
+      },
+      {
+        "date": "2026-03-03",
+        "portfolio_value": 1.035577,
+        "weekly_return": 0.004123,
+        "regime": 4,
+        "decay_value": 0.9851,
+        "n_trades": 4,
+        "is_crisis": true
+      },
+      {
+        "date": "2026-03-04",
+        "portfolio_value": 1.032165,
+        "weekly_return": -0.003295,
+        "regime": 4,
+        "decay_value": 0.9851,
+        "n_trades": 4,
+        "is_crisis": true
+      },
+      {
+        "date": "2026-03-05",
+        "portfolio_value": 1.036932,
+        "weekly_return": 0.004618,
+        "regime": 4,
+        "decay_value": 0.9851,
+        "n_trades": 4,
+        "is_crisis": true
+      },
+      {
         "date": "2026-03-06",
         "portfolio_value": 1.047255,
         "weekly_return": 0.015592,
+        "regime": 4,
+        "decay_value": 0.9848,
+        "n_trades": 4,
+        "is_crisis": true
+      },
+      {
+        "date": "2026-03-09",
+        "portfolio_value": 1.040605,
+        "weekly_return": -0.00635,
+        "regime": 4,
+        "decay_value": 0.9848,
+        "n_trades": 4,
+        "is_crisis": true
+      },
+      {
+        "date": "2026-03-10",
+        "portfolio_value": 1.043049,
+        "weekly_return": 0.002349,
+        "regime": 4,
+        "decay_value": 0.9848,
+        "n_trades": 4,
+        "is_crisis": true
+      },
+      {
+        "date": "2026-03-11",
+        "portfolio_value": 1.041003,
+        "weekly_return": -0.001962,
+        "regime": 4,
+        "decay_value": 0.9848,
+        "n_trades": 4,
+        "is_crisis": true
+      },
+      {
+        "date": "2026-03-12",
+        "portfolio_value": 1.047043,
+        "weekly_return": 0.005802,
         "regime": 4,
         "decay_value": 0.9848,
         "n_trades": 4,
@@ -735,9 +3560,81 @@ export const MOCK_DATA: any = {
         "is_crisis": true
       },
       {
+        "date": "2026-03-16",
+        "portfolio_value": 1.04323,
+        "weekly_return": -0.005327,
+        "regime": 4,
+        "decay_value": 0.9884,
+        "n_trades": 4,
+        "is_crisis": true
+      },
+      {
+        "date": "2026-03-17",
+        "portfolio_value": 1.041837,
+        "weekly_return": -0.001335,
+        "regime": 4,
+        "decay_value": 0.9884,
+        "n_trades": 4,
+        "is_crisis": true
+      },
+      {
+        "date": "2026-03-18",
+        "portfolio_value": 1.048355,
+        "weekly_return": 0.006256,
+        "regime": 4,
+        "decay_value": 0.9884,
+        "n_trades": 4,
+        "is_crisis": true
+      },
+      {
+        "date": "2026-03-19",
+        "portfolio_value": 1.046852,
+        "weekly_return": -0.001434,
+        "regime": 4,
+        "decay_value": 0.9884,
+        "n_trades": 4,
+        "is_crisis": true
+      },
+      {
         "date": "2026-03-20",
         "portfolio_value": 1.053423,
         "weekly_return": 0.004392,
+        "regime": 4,
+        "decay_value": 0.967,
+        "n_trades": 4,
+        "is_crisis": true
+      },
+      {
+        "date": "2026-03-23",
+        "portfolio_value": 1.048389,
+        "weekly_return": -0.004779,
+        "regime": 4,
+        "decay_value": 0.967,
+        "n_trades": 4,
+        "is_crisis": true
+      },
+      {
+        "date": "2026-03-24",
+        "portfolio_value": 1.049687,
+        "weekly_return": 0.001238,
+        "regime": 4,
+        "decay_value": 0.967,
+        "n_trades": 4,
+        "is_crisis": true
+      },
+      {
+        "date": "2026-03-25",
+        "portfolio_value": 1.047513,
+        "weekly_return": -0.002071,
+        "regime": 4,
+        "decay_value": 0.967,
+        "n_trades": 4,
+        "is_crisis": true
+      },
+      {
+        "date": "2026-03-26",
+        "portfolio_value": 1.054046,
+        "weekly_return": 0.006237,
         "regime": 4,
         "decay_value": 0.967,
         "n_trades": 4,
@@ -753,9 +3650,117 @@ export const MOCK_DATA: any = {
         "is_crisis": true
       },
       {
+        "date": "2026-03-30",
+        "portfolio_value": 1.06198,
+        "weekly_return": 0.000855,
+        "regime": 4,
+        "decay_value": 0.9591,
+        "n_trades": 4,
+        "is_crisis": true
+      },
+      {
+        "date": "2026-03-31",
+        "portfolio_value": 1.051893,
+        "weekly_return": -0.009498,
+        "regime": 4,
+        "decay_value": 0.9591,
+        "n_trades": 4,
+        "is_crisis": true
+      },
+      {
+        "date": "2026-04-01",
+        "portfolio_value": 1.049471,
+        "weekly_return": -0.002303,
+        "regime": 4,
+        "decay_value": 0.9591,
+        "n_trades": 4,
+        "is_crisis": true
+      },
+      {
+        "date": "2026-04-02",
+        "portfolio_value": 1.049095,
+        "weekly_return": -0.000358,
+        "regime": 4,
+        "decay_value": 0.9591,
+        "n_trades": 4,
+        "is_crisis": true
+      },
+      {
+        "date": "2026-04-06",
+        "portfolio_value": 1.047166,
+        "weekly_return": -0.001839,
+        "regime": 4,
+        "decay_value": 0.9591,
+        "n_trades": 4,
+        "is_crisis": true
+      },
+      {
+        "date": "2026-04-07",
+        "portfolio_value": 1.048634,
+        "weekly_return": 0.001402,
+        "regime": 4,
+        "decay_value": 0.9591,
+        "n_trades": 4,
+        "is_crisis": true
+      },
+      {
+        "date": "2026-04-08",
+        "portfolio_value": 1.039753,
+        "weekly_return": -0.008469,
+        "regime": 4,
+        "decay_value": 0.9591,
+        "n_trades": 4,
+        "is_crisis": true
+      },
+      {
+        "date": "2026-04-09",
+        "portfolio_value": 1.037319,
+        "weekly_return": -0.002341,
+        "regime": 4,
+        "decay_value": 0.9591,
+        "n_trades": 4,
+        "is_crisis": true
+      },
+      {
         "date": "2026-04-10",
         "portfolio_value": 1.037982,
         "weekly_return": -0.021761,
+        "regime": 4,
+        "decay_value": 0.9503,
+        "n_trades": 4,
+        "is_crisis": true
+      },
+      {
+        "date": "2026-04-13",
+        "portfolio_value": 1.034177,
+        "weekly_return": -0.003666,
+        "regime": 4,
+        "decay_value": 0.9503,
+        "n_trades": 4,
+        "is_crisis": true
+      },
+      {
+        "date": "2026-04-14",
+        "portfolio_value": 1.031145,
+        "weekly_return": -0.002932,
+        "regime": 4,
+        "decay_value": 0.9503,
+        "n_trades": 4,
+        "is_crisis": true
+      },
+      {
+        "date": "2026-04-15",
+        "portfolio_value": 1.030261,
+        "weekly_return": -0.000857,
+        "regime": 4,
+        "decay_value": 0.9503,
+        "n_trades": 4,
+        "is_crisis": true
+      },
+      {
+        "date": "2026-04-16",
+        "portfolio_value": 1.02969,
+        "weekly_return": -0.000554,
         "regime": 4,
         "decay_value": 0.9503,
         "n_trades": 4,
@@ -771,9 +3776,81 @@ export const MOCK_DATA: any = {
         "is_crisis": true
       },
       {
+        "date": "2026-04-20",
+        "portfolio_value": 1.027764,
+        "weekly_return": 0.000857,
+        "regime": 4,
+        "decay_value": 0.9505,
+        "n_trades": 4,
+        "is_crisis": true
+      },
+      {
+        "date": "2026-04-21",
+        "portfolio_value": 1.029715,
+        "weekly_return": 0.001898,
+        "regime": 4,
+        "decay_value": 0.9505,
+        "n_trades": 4,
+        "is_crisis": true
+      },
+      {
+        "date": "2026-04-22",
+        "portfolio_value": 1.027358,
+        "weekly_return": -0.002289,
+        "regime": 4,
+        "decay_value": 0.9505,
+        "n_trades": 4,
+        "is_crisis": true
+      },
+      {
+        "date": "2026-04-23",
+        "portfolio_value": 1.027972,
+        "weekly_return": 0.000598,
+        "regime": 4,
+        "decay_value": 0.9505,
+        "n_trades": 4,
+        "is_crisis": true
+      },
+      {
         "date": "2026-04-24",
         "portfolio_value": 1.026885,
         "weekly_return": 1e-06,
+        "regime": 4,
+        "decay_value": 0.9239,
+        "n_trades": 4,
+        "is_crisis": true
+      },
+      {
+        "date": "2026-04-27",
+        "portfolio_value": 1.026821,
+        "weekly_return": -6.2e-05,
+        "regime": 4,
+        "decay_value": 0.9239,
+        "n_trades": 4,
+        "is_crisis": true
+      },
+      {
+        "date": "2026-04-28",
+        "portfolio_value": 1.03013,
+        "weekly_return": 0.003223,
+        "regime": 4,
+        "decay_value": 0.9239,
+        "n_trades": 4,
+        "is_crisis": true
+      },
+      {
+        "date": "2026-04-29",
+        "portfolio_value": 1.027255,
+        "weekly_return": -0.002791,
+        "regime": 4,
+        "decay_value": 0.9239,
+        "n_trades": 4,
+        "is_crisis": true
+      },
+      {
+        "date": "2026-04-30",
+        "portfolio_value": 1.03122,
+        "weekly_return": 0.00386,
         "regime": 4,
         "decay_value": 0.9239,
         "n_trades": 4,
@@ -789,9 +3866,81 @@ export const MOCK_DATA: any = {
         "is_crisis": false
       },
       {
+        "date": "2026-05-04",
+        "portfolio_value": 1.035699,
+        "weekly_return": -8e-06,
+        "regime": 0,
+        "decay_value": 0.9141,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-05-05",
+        "portfolio_value": 1.042844,
+        "weekly_return": 0.006899,
+        "regime": 0,
+        "decay_value": 0.9141,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-05-06",
+        "portfolio_value": 1.051324,
+        "weekly_return": 0.008132,
+        "regime": 0,
+        "decay_value": 0.9141,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-05-07",
+        "portfolio_value": 1.050363,
+        "weekly_return": -0.000914,
+        "regime": 0,
+        "decay_value": 0.9141,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
         "date": "2026-05-08",
         "portfolio_value": 1.05808,
         "weekly_return": 0.021602,
+        "regime": 0,
+        "decay_value": 0.9173,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-05-11",
+        "portfolio_value": 1.058462,
+        "weekly_return": 0.000361,
+        "regime": 0,
+        "decay_value": 0.9173,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-05-12",
+        "portfolio_value": 1.057876,
+        "weekly_return": -0.000554,
+        "regime": 0,
+        "decay_value": 0.9173,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-05-13",
+        "portfolio_value": 1.061456,
+        "weekly_return": 0.003384,
+        "regime": 0,
+        "decay_value": 0.9173,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-05-14",
+        "portfolio_value": 1.063776,
+        "weekly_return": 0.002186,
         "regime": 0,
         "decay_value": 0.9173,
         "n_trades": 1,
@@ -807,9 +3956,72 @@ export const MOCK_DATA: any = {
         "is_crisis": false
       },
       {
+        "date": "2026-05-18",
+        "portfolio_value": 1.058828,
+        "weekly_return": -0.00119,
+        "regime": 0,
+        "decay_value": 0.9033,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-05-19",
+        "portfolio_value": 1.054226,
+        "weekly_return": -0.004346,
+        "regime": 0,
+        "decay_value": 0.9033,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-05-20",
+        "portfolio_value": 1.063089,
+        "weekly_return": 0.008407,
+        "regime": 0,
+        "decay_value": 0.9033,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-05-21",
+        "portfolio_value": 1.065956,
+        "weekly_return": 0.002697,
+        "regime": 0,
+        "decay_value": 0.9033,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
         "date": "2026-05-22",
         "portfolio_value": 1.068627,
         "weekly_return": 0.008054,
+        "regime": 0,
+        "decay_value": 0.9201,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-05-26",
+        "portfolio_value": 1.073837,
+        "weekly_return": 0.004875,
+        "regime": 0,
+        "decay_value": 0.9201,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-05-27",
+        "portfolio_value": 1.076484,
+        "weekly_return": 0.002465,
+        "regime": 0,
+        "decay_value": 0.9201,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-05-28",
+        "portfolio_value": 1.080905,
+        "weekly_return": 0.004107,
         "regime": 0,
         "decay_value": 0.9201,
         "n_trades": 1,
@@ -825,9 +4037,81 @@ export const MOCK_DATA: any = {
         "is_crisis": false
       },
       {
+        "date": "2026-06-01",
+        "portfolio_value": 1.078749,
+        "weekly_return": -0.003979,
+        "regime": 1,
+        "decay_value": 0.929,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-06-02",
+        "portfolio_value": 1.074509,
+        "weekly_return": -0.00393,
+        "regime": 1,
+        "decay_value": 0.929,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-06-03",
+        "portfolio_value": 1.067386,
+        "weekly_return": -0.006629,
+        "regime": 1,
+        "decay_value": 0.929,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-06-04",
+        "portfolio_value": 1.065532,
+        "weekly_return": -0.001737,
+        "regime": 1,
+        "decay_value": 0.929,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
         "date": "2026-06-05",
         "portfolio_value": 1.054631,
         "weekly_return": -0.026248,
+        "regime": 1,
+        "decay_value": 0.9499,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-06-08",
+        "portfolio_value": 1.053583,
+        "weekly_return": -0.000994,
+        "regime": 1,
+        "decay_value": 0.9499,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-06-09",
+        "portfolio_value": 1.057019,
+        "weekly_return": 0.003261,
+        "regime": 1,
+        "decay_value": 0.9499,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-06-10",
+        "portfolio_value": 1.054606,
+        "weekly_return": -0.002283,
+        "regime": 1,
+        "decay_value": 0.9499,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-06-11",
+        "portfolio_value": 1.063599,
+        "weekly_return": 0.008527,
         "regime": 1,
         "decay_value": 0.9499,
         "n_trades": 1,
@@ -843,9 +4127,153 @@ export const MOCK_DATA: any = {
         "is_crisis": false
       },
       {
+        "date": "2026-06-15",
+        "portfolio_value": 1.059058,
+        "weekly_return": -0.003653,
+        "regime": 1,
+        "decay_value": 0.944,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-06-16",
+        "portfolio_value": 1.056638,
+        "weekly_return": -0.002285,
+        "regime": 1,
+        "decay_value": 0.944,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-06-17",
+        "portfolio_value": 1.049537,
+        "weekly_return": -0.00672,
+        "regime": 1,
+        "decay_value": 0.944,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-06-18",
+        "portfolio_value": 1.048774,
+        "weekly_return": -0.000727,
+        "regime": 1,
+        "decay_value": 0.944,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-06-22",
+        "portfolio_value": 1.042258,
+        "weekly_return": -0.006213,
+        "regime": 1,
+        "decay_value": 0.944,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-06-23",
+        "portfolio_value": 1.039838,
+        "weekly_return": -0.002322,
+        "regime": 1,
+        "decay_value": 0.944,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-06-24",
+        "portfolio_value": 1.041025,
+        "weekly_return": 0.001142,
+        "regime": 1,
+        "decay_value": 0.944,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-06-25",
+        "portfolio_value": 1.038215,
+        "weekly_return": -0.002699,
+        "regime": 1,
+        "decay_value": 0.944,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
         "date": "2026-06-26",
         "portfolio_value": 1.034527,
         "weekly_return": -0.026732,
+        "regime": 0,
+        "decay_value": 0.9726,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-06-29",
+        "portfolio_value": 1.03611,
+        "weekly_return": 0.00153,
+        "regime": 0,
+        "decay_value": 0.9726,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-06-30",
+        "portfolio_value": 1.029852,
+        "weekly_return": -0.00604,
+        "regime": 0,
+        "decay_value": 0.9726,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-07-01",
+        "portfolio_value": 1.027384,
+        "weekly_return": -0.002396,
+        "regime": 0,
+        "decay_value": 0.9726,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-07-02",
+        "portfolio_value": 1.028785,
+        "weekly_return": 0.001364,
+        "regime": 0,
+        "decay_value": 0.9726,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-07-06",
+        "portfolio_value": 1.028763,
+        "weekly_return": -2.1e-05,
+        "regime": 0,
+        "decay_value": 0.9726,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-07-07",
+        "portfolio_value": 1.020967,
+        "weekly_return": -0.007578,
+        "regime": 0,
+        "decay_value": 0.9726,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-07-08",
+        "portfolio_value": 1.018669,
+        "weekly_return": -0.002251,
+        "regime": 0,
+        "decay_value": 0.9726,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-07-09",
+        "portfolio_value": 1.018742,
+        "weekly_return": 7.2e-05,
         "regime": 0,
         "decay_value": 0.9726,
         "n_trades": 1,
@@ -861,9 +4289,81 @@ export const MOCK_DATA: any = {
         "is_crisis": false
       },
       {
+        "date": "2026-07-13",
+        "portfolio_value": 1.012038,
+        "weekly_return": -0.003964,
+        "regime": 0,
+        "decay_value": 0.9725,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-07-14",
+        "portfolio_value": 1.014522,
+        "weekly_return": 0.002454,
+        "regime": 0,
+        "decay_value": 0.9725,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-07-15",
+        "portfolio_value": 1.016679,
+        "weekly_return": 0.002126,
+        "regime": 0,
+        "decay_value": 0.9725,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-07-16",
+        "portfolio_value": 1.01569,
+        "weekly_return": -0.000973,
+        "regime": 0,
+        "decay_value": 0.9725,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
         "date": "2026-07-17",
         "portfolio_value": 1.016654,
         "weekly_return": 0.000579,
+        "regime": 0,
+        "decay_value": 0.9775,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-07-20",
+        "portfolio_value": 1.013989,
+        "weekly_return": -0.002621,
+        "regime": 0,
+        "decay_value": 0.9775,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-07-21",
+        "portfolio_value": 1.012083,
+        "weekly_return": -0.00188,
+        "regime": 0,
+        "decay_value": 0.9775,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-07-22",
+        "portfolio_value": 1.010393,
+        "weekly_return": -0.00167,
+        "regime": 0,
+        "decay_value": 0.9775,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-07-23",
+        "portfolio_value": 1.00827,
+        "weekly_return": -0.002101,
         "regime": 0,
         "decay_value": 0.9775,
         "n_trades": 1,
@@ -879,9 +4379,81 @@ export const MOCK_DATA: any = {
         "is_crisis": false
       },
       {
+        "date": "2026-07-27",
+        "portfolio_value": 1.01587,
+        "weekly_return": 0.00501,
+        "regime": 0,
+        "decay_value": 0.9806,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-07-28",
+        "portfolio_value": 1.021259,
+        "weekly_return": 0.005305,
+        "regime": 0,
+        "decay_value": 0.9806,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-07-29",
+        "portfolio_value": 1.019369,
+        "weekly_return": -0.001851,
+        "regime": 0,
+        "decay_value": 0.9806,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-07-30",
+        "portfolio_value": 1.022151,
+        "weekly_return": 0.002729,
+        "regime": 0,
+        "decay_value": 0.9806,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
         "date": "2026-07-31",
         "portfolio_value": 1.021673,
         "weekly_return": 0.010751,
+        "regime": 0,
+        "decay_value": 0.9807,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-08-03",
+        "portfolio_value": 1.027262,
+        "weekly_return": 0.00547,
+        "regime": 0,
+        "decay_value": 0.9807,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-08-04",
+        "portfolio_value": 1.035521,
+        "weekly_return": 0.00804,
+        "regime": 0,
+        "decay_value": 0.9807,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-08-05",
+        "portfolio_value": 1.039698,
+        "weekly_return": 0.004034,
+        "regime": 0,
+        "decay_value": 0.9807,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-08-06",
+        "portfolio_value": 1.039244,
+        "weekly_return": -0.000437,
         "regime": 0,
         "decay_value": 0.9807,
         "n_trades": 1,
@@ -897,9 +4469,81 @@ export const MOCK_DATA: any = {
         "is_crisis": false
       },
       {
+        "date": "2026-08-10",
+        "portfolio_value": 1.041703,
+        "weekly_return": -0.003332,
+        "regime": 0,
+        "decay_value": 0.9874,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-08-11",
+        "portfolio_value": 1.044053,
+        "weekly_return": 0.002256,
+        "regime": 0,
+        "decay_value": 0.9874,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-08-12",
+        "portfolio_value": 1.046178,
+        "weekly_return": 0.002035,
+        "regime": 0,
+        "decay_value": 0.9874,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-08-13",
+        "portfolio_value": 1.051109,
+        "weekly_return": 0.004713,
+        "regime": 0,
+        "decay_value": 0.9874,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
         "date": "2026-08-14",
         "portfolio_value": 1.049308,
         "weekly_return": 0.003944,
+        "regime": 0,
+        "decay_value": 0.9902,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-08-17",
+        "portfolio_value": 1.044717,
+        "weekly_return": -0.004375,
+        "regime": 0,
+        "decay_value": 0.9902,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-08-18",
+        "portfolio_value": 1.043396,
+        "weekly_return": -0.001264,
+        "regime": 0,
+        "decay_value": 0.9902,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-08-19",
+        "portfolio_value": 1.046136,
+        "weekly_return": 0.002626,
+        "regime": 0,
+        "decay_value": 0.9902,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-08-20",
+        "portfolio_value": 1.039515,
+        "weekly_return": -0.006329,
         "regime": 0,
         "decay_value": 0.9902,
         "n_trades": 1,
@@ -915,9 +4559,81 @@ export const MOCK_DATA: any = {
         "is_crisis": false
       },
       {
+        "date": "2026-08-24",
+        "portfolio_value": 1.03817,
+        "weekly_return": 0.002918,
+        "regime": 0,
+        "decay_value": 0.9864,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-08-25",
+        "portfolio_value": 1.044648,
+        "weekly_return": 0.00624,
+        "regime": 0,
+        "decay_value": 0.9864,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-08-26",
+        "portfolio_value": 1.043431,
+        "weekly_return": -0.001165,
+        "regime": 0,
+        "decay_value": 0.9864,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-08-27",
+        "portfolio_value": 1.043329,
+        "weekly_return": -9.8e-05,
+        "regime": 0,
+        "decay_value": 0.9864,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
         "date": "2026-08-28",
         "portfolio_value": 1.039993,
         "weekly_return": 0.004679,
+        "regime": 0,
+        "decay_value": 0.987,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-08-31",
+        "portfolio_value": 1.038577,
+        "weekly_return": -0.001362,
+        "regime": 0,
+        "decay_value": 0.987,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-09-01",
+        "portfolio_value": 1.033169,
+        "weekly_return": -0.005207,
+        "regime": 0,
+        "decay_value": 0.987,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-09-02",
+        "portfolio_value": 1.034399,
+        "weekly_return": 0.001191,
+        "regime": 0,
+        "decay_value": 0.987,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-09-03",
+        "portfolio_value": 1.035826,
+        "weekly_return": 0.00138,
         "regime": 0,
         "decay_value": 0.987,
         "n_trades": 1,
@@ -933,9 +4649,72 @@ export const MOCK_DATA: any = {
         "is_crisis": false
       },
       {
+        "date": "2026-09-08",
+        "portfolio_value": 1.034259,
+        "weekly_return": -0.001279,
+        "regime": 0,
+        "decay_value": 0.9901,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-09-09",
+        "portfolio_value": 1.031267,
+        "weekly_return": -0.002893,
+        "regime": 0,
+        "decay_value": 0.9901,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-09-10",
+        "portfolio_value": 1.020616,
+        "weekly_return": -0.010328,
+        "regime": 0,
+        "decay_value": 0.9901,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
         "date": "2026-09-11",
         "portfolio_value": 1.0189,
         "weekly_return": -0.016109,
+        "regime": 0,
+        "decay_value": 0.9883,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-09-14",
+        "portfolio_value": 1.017776,
+        "weekly_return": -0.001103,
+        "regime": 0,
+        "decay_value": 0.9883,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-09-15",
+        "portfolio_value": 1.016652,
+        "weekly_return": -0.001104,
+        "regime": 0,
+        "decay_value": 0.9883,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-09-16",
+        "portfolio_value": 1.017384,
+        "weekly_return": 0.00072,
+        "regime": 0,
+        "decay_value": 0.9883,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-09-17",
+        "portfolio_value": 1.02339,
+        "weekly_return": 0.005903,
         "regime": 0,
         "decay_value": 0.9883,
         "n_trades": 1,
@@ -951,9 +4730,81 @@ export const MOCK_DATA: any = {
         "is_crisis": false
       },
       {
+        "date": "2026-09-21",
+        "portfolio_value": 1.023651,
+        "weekly_return": 0.005583,
+        "regime": 0,
+        "decay_value": 0.9874,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-09-22",
+        "portfolio_value": 1.029931,
+        "weekly_return": 0.006135,
+        "regime": 0,
+        "decay_value": 0.9874,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-09-23",
+        "portfolio_value": 1.024595,
+        "weekly_return": -0.005181,
+        "regime": 0,
+        "decay_value": 0.9874,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-09-24",
+        "portfolio_value": 1.023712,
+        "weekly_return": -0.000862,
+        "regime": 0,
+        "decay_value": 0.9874,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
         "date": "2026-09-25",
         "portfolio_value": 1.030573,
         "weekly_return": 0.012383,
+        "regime": 0,
+        "decay_value": 0.9764,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-09-28",
+        "portfolio_value": 1.024618,
+        "weekly_return": -0.005778,
+        "regime": 0,
+        "decay_value": 0.9764,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-09-29",
+        "portfolio_value": 1.025453,
+        "weekly_return": 0.000815,
+        "regime": 0,
+        "decay_value": 0.9764,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-09-30",
+        "portfolio_value": 1.024591,
+        "weekly_return": -0.000841,
+        "regime": 0,
+        "decay_value": 0.9764,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-10-01",
+        "portfolio_value": 1.028923,
+        "weekly_return": 0.004228,
         "regime": 0,
         "decay_value": 0.9764,
         "n_trades": 1,
@@ -969,9 +4820,81 @@ export const MOCK_DATA: any = {
         "is_crisis": false
       },
       {
+        "date": "2026-10-05",
+        "portfolio_value": 1.028355,
+        "weekly_return": 3e-06,
+        "regime": 0,
+        "decay_value": 0.9723,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-10-06",
+        "portfolio_value": 1.032284,
+        "weekly_return": 0.003821,
+        "regime": 0,
+        "decay_value": 0.9723,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-10-07",
+        "portfolio_value": 1.033557,
+        "weekly_return": 0.001233,
+        "regime": 0,
+        "decay_value": 0.9723,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-10-08",
+        "portfolio_value": 1.038987,
+        "weekly_return": 0.005254,
+        "regime": 0,
+        "decay_value": 0.9723,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
         "date": "2026-10-09",
         "portfolio_value": 1.039914,
         "weekly_return": 0.011244,
+        "regime": 0,
+        "decay_value": 0.9691,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-10-12",
+        "portfolio_value": 1.033849,
+        "weekly_return": -0.005832,
+        "regime": 0,
+        "decay_value": 0.9691,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-10-13",
+        "portfolio_value": 1.028715,
+        "weekly_return": -0.004966,
+        "regime": 0,
+        "decay_value": 0.9691,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-10-14",
+        "portfolio_value": 1.024279,
+        "weekly_return": -0.004312,
+        "regime": 0,
+        "decay_value": 0.9691,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-10-15",
+        "portfolio_value": 1.02531,
+        "weekly_return": 0.001007,
         "regime": 0,
         "decay_value": 0.9691,
         "n_trades": 1,
@@ -987,9 +4910,81 @@ export const MOCK_DATA: any = {
         "is_crisis": false
       },
       {
+        "date": "2026-10-19",
+        "portfolio_value": 1.014287,
+        "weekly_return": -0.005318,
+        "regime": 0,
+        "decay_value": 0.9874,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-10-20",
+        "portfolio_value": 1.014615,
+        "weekly_return": 0.000323,
+        "regime": 0,
+        "decay_value": 0.9874,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-10-21",
+        "portfolio_value": 1.012801,
+        "weekly_return": -0.001788,
+        "regime": 0,
+        "decay_value": 0.9874,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-10-22",
+        "portfolio_value": 1.022151,
+        "weekly_return": 0.009232,
+        "regime": 0,
+        "decay_value": 0.9874,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
         "date": "2026-10-23",
         "portfolio_value": 1.015391,
         "weekly_return": -0.004235,
+        "regime": 0,
+        "decay_value": 0.9855,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-10-26",
+        "portfolio_value": 1.017457,
+        "weekly_return": 0.002035,
+        "regime": 0,
+        "decay_value": 0.9855,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-10-27",
+        "portfolio_value": 1.020598,
+        "weekly_return": 0.003087,
+        "regime": 0,
+        "decay_value": 0.9855,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-10-28",
+        "portfolio_value": 1.018753,
+        "weekly_return": -0.001808,
+        "regime": 0,
+        "decay_value": 0.9855,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-10-29",
+        "portfolio_value": 1.020623,
+        "weekly_return": 0.001836,
         "regime": 0,
         "decay_value": 0.9855,
         "n_trades": 1,
@@ -1005,9 +5000,81 @@ export const MOCK_DATA: any = {
         "is_crisis": false
       },
       {
+        "date": "2026-11-02",
+        "portfolio_value": 1.022597,
+        "weekly_return": 0.001058,
+        "regime": 0,
+        "decay_value": 0.9813,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-11-03",
+        "portfolio_value": 1.021167,
+        "weekly_return": -0.001398,
+        "regime": 0,
+        "decay_value": 0.9813,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-11-04",
+        "portfolio_value": 1.014254,
+        "weekly_return": -0.00677,
+        "regime": 0,
+        "decay_value": 0.9813,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
+        "date": "2026-11-05",
+        "portfolio_value": 1.035477,
+        "weekly_return": 0.020925,
+        "regime": 0,
+        "decay_value": 0.9813,
+        "n_trades": 1,
+        "is_crisis": false
+      },
+      {
         "date": "2026-11-06",
         "portfolio_value": 1.03375,
         "weekly_return": 0.011977,
+        "regime": 4,
+        "decay_value": 0.9818,
+        "n_trades": 4,
+        "is_crisis": true
+      },
+      {
+        "date": "2026-11-09",
+        "portfolio_value": 1.022193,
+        "weekly_return": -0.01118,
+        "regime": 4,
+        "decay_value": 0.9818,
+        "n_trades": 4,
+        "is_crisis": true
+      },
+      {
+        "date": "2026-11-10",
+        "portfolio_value": 1.022921,
+        "weekly_return": 0.000712,
+        "regime": 4,
+        "decay_value": 0.9818,
+        "n_trades": 4,
+        "is_crisis": true
+      },
+      {
+        "date": "2026-11-11",
+        "portfolio_value": 1.017631,
+        "weekly_return": -0.005171,
+        "regime": 4,
+        "decay_value": 0.9818,
+        "n_trades": 4,
+        "is_crisis": true
+      },
+      {
+        "date": "2026-11-12",
+        "portfolio_value": 1.020253,
+        "weekly_return": 0.002577,
         "regime": 4,
         "decay_value": 0.9818,
         "n_trades": 4,
@@ -1023,9 +5090,72 @@ export const MOCK_DATA: any = {
         "is_crisis": true
       },
       {
+        "date": "2026-11-16",
+        "portfolio_value": 1.030101,
+        "weekly_return": 0.007602,
+        "regime": 4,
+        "decay_value": 0.9758,
+        "n_trades": 4,
+        "is_crisis": true
+      },
+      {
+        "date": "2026-11-17",
+        "portfolio_value": 1.035933,
+        "weekly_return": 0.005662,
+        "regime": 4,
+        "decay_value": 0.9758,
+        "n_trades": 4,
+        "is_crisis": true
+      },
+      {
+        "date": "2026-11-18",
+        "portfolio_value": 1.033929,
+        "weekly_return": -0.001934,
+        "regime": 4,
+        "decay_value": 0.9758,
+        "n_trades": 4,
+        "is_crisis": true
+      },
+      {
+        "date": "2026-11-19",
+        "portfolio_value": 1.044429,
+        "weekly_return": 0.010155,
+        "regime": 4,
+        "decay_value": 0.9758,
+        "n_trades": 4,
+        "is_crisis": true
+      },
+      {
         "date": "2026-11-20",
         "portfolio_value": 1.059523,
         "weekly_return": 0.036382,
+        "regime": 4,
+        "decay_value": 0.9847,
+        "n_trades": 4,
+        "is_crisis": true
+      },
+      {
+        "date": "2026-11-23",
+        "portfolio_value": 1.044893,
+        "weekly_return": -0.013808,
+        "regime": 4,
+        "decay_value": 0.9847,
+        "n_trades": 4,
+        "is_crisis": true
+      },
+      {
+        "date": "2026-11-24",
+        "portfolio_value": 1.045233,
+        "weekly_return": 0.000325,
+        "regime": 4,
+        "decay_value": 0.9847,
+        "n_trades": 4,
+        "is_crisis": true
+      },
+      {
+        "date": "2026-11-25",
+        "portfolio_value": 1.047464,
+        "weekly_return": 0.002134,
         "regime": 4,
         "decay_value": 0.9847,
         "n_trades": 4,
@@ -1041,9 +5171,81 @@ export const MOCK_DATA: any = {
         "is_crisis": true
       },
       {
+        "date": "2026-11-30",
+        "portfolio_value": 1.036974,
+        "weekly_return": -0.003644,
+        "regime": 4,
+        "decay_value": 0.9875,
+        "n_trades": 4,
+        "is_crisis": true
+      },
+      {
+        "date": "2026-12-01",
+        "portfolio_value": 1.031548,
+        "weekly_return": -0.005233,
+        "regime": 4,
+        "decay_value": 0.9875,
+        "n_trades": 4,
+        "is_crisis": true
+      },
+      {
+        "date": "2026-12-02",
+        "portfolio_value": 1.030456,
+        "weekly_return": -0.001059,
+        "regime": 4,
+        "decay_value": 0.9875,
+        "n_trades": 4,
+        "is_crisis": true
+      },
+      {
+        "date": "2026-12-03",
+        "portfolio_value": 1.030183,
+        "weekly_return": -0.000265,
+        "regime": 4,
+        "decay_value": 0.9875,
+        "n_trades": 4,
+        "is_crisis": true
+      },
+      {
         "date": "2026-12-04",
         "portfolio_value": 1.03569,
         "weekly_return": -0.004878,
+        "regime": 4,
+        "decay_value": 0.9664,
+        "n_trades": 4,
+        "is_crisis": true
+      },
+      {
+        "date": "2026-12-07",
+        "portfolio_value": 1.04063,
+        "weekly_return": 0.00477,
+        "regime": 4,
+        "decay_value": 0.9664,
+        "n_trades": 4,
+        "is_crisis": true
+      },
+      {
+        "date": "2026-12-08",
+        "portfolio_value": 1.037818,
+        "weekly_return": -0.002702,
+        "regime": 4,
+        "decay_value": 0.9664,
+        "n_trades": 4,
+        "is_crisis": true
+      },
+      {
+        "date": "2026-12-09",
+        "portfolio_value": 1.035817,
+        "weekly_return": -0.001928,
+        "regime": 4,
+        "decay_value": 0.9664,
+        "n_trades": 4,
+        "is_crisis": true
+      },
+      {
+        "date": "2026-12-10",
+        "portfolio_value": 1.047893,
+        "weekly_return": 0.011658,
         "regime": 4,
         "decay_value": 0.9664,
         "n_trades": 4,
@@ -1269,184 +5471,948 @@ export const MOCK_DATA: any = {
         "value": 1.0
       },
       {
+        "date": "2026-01-05",
+        "value": 1.004998
+      },
+      {
+        "date": "2026-01-06",
+        "value": 1.007182
+      },
+      {
+        "date": "2026-01-07",
+        "value": 1.010093
+      },
+      {
+        "date": "2026-01-08",
+        "value": 1.009463
+      },
+      {
         "date": "2026-01-09",
         "value": 1.015278
+      },
+      {
+        "date": "2026-01-12",
+        "value": 1.015489
+      },
+      {
+        "date": "2026-01-13",
+        "value": 1.019094
+      },
+      {
+        "date": "2026-01-14",
+        "value": 1.023067
+      },
+      {
+        "date": "2026-01-15",
+        "value": 1.023186
       },
       {
         "date": "2026-01-16",
         "value": 1.021653
       },
       {
+        "date": "2026-01-20",
+        "value": 1.014627
+      },
+      {
+        "date": "2026-01-21",
+        "value": 1.01989
+      },
+      {
+        "date": "2026-01-22",
+        "value": 1.020995
+      },
+      {
         "date": "2026-01-23",
         "value": 1.020807
+      },
+      {
+        "date": "2026-01-26",
+        "value": 1.025164
+      },
+      {
+        "date": "2026-01-27",
+        "value": 1.028425
+      },
+      {
+        "date": "2026-01-28",
+        "value": 1.027495
+      },
+      {
+        "date": "2026-01-29",
+        "value": 1.024624
       },
       {
         "date": "2026-01-30",
         "value": 1.020732
       },
       {
+        "date": "2026-02-02",
+        "value": 1.021373
+      },
+      {
+        "date": "2026-02-03",
+        "value": 1.023422
+      },
+      {
+        "date": "2026-02-04",
+        "value": 1.02371
+      },
+      {
+        "date": "2026-02-05",
+        "value": 1.030207
+      },
+      {
         "date": "2026-02-06",
         "value": 1.032349
+      },
+      {
+        "date": "2026-02-09",
+        "value": 1.029362
+      },
+      {
+        "date": "2026-02-10",
+        "value": 1.028802
+      },
+      {
+        "date": "2026-02-11",
+        "value": 1.024695
+      },
+      {
+        "date": "2026-02-12",
+        "value": 1.026563
       },
       {
         "date": "2026-02-13",
         "value": 1.027031
       },
       {
+        "date": "2026-02-17",
+        "value": 1.028947
+      },
+      {
+        "date": "2026-02-18",
+        "value": 1.030862
+      },
+      {
+        "date": "2026-02-19",
+        "value": 1.032778
+      },
+      {
         "date": "2026-02-20",
         "value": 1.034694
+      },
+      {
+        "date": "2026-02-23",
+        "value": 1.038683
+      },
+      {
+        "date": "2026-02-24",
+        "value": 1.035499
+      },
+      {
+        "date": "2026-02-25",
+        "value": 1.032122
+      },
+      {
+        "date": "2026-02-26",
+        "value": 1.033288
       },
       {
         "date": "2026-02-27",
         "value": 1.036679
       },
       {
+        "date": "2026-03-02",
+        "value": 1.036828
+      },
+      {
+        "date": "2026-03-03",
+        "value": 1.041102
+      },
+      {
+        "date": "2026-03-04",
+        "value": 1.037673
+      },
+      {
+        "date": "2026-03-05",
+        "value": 1.042465
+      },
+      {
         "date": "2026-03-06",
         "value": 1.052843
+      },
+      {
+        "date": "2026-03-09",
+        "value": 1.046158
+      },
+      {
+        "date": "2026-03-10",
+        "value": 1.048614
+      },
+      {
+        "date": "2026-03-11",
+        "value": 1.046558
+      },
+      {
+        "date": "2026-03-12",
+        "value": 1.05263
       },
       {
         "date": "2026-03-13",
         "value": 1.054413
       },
       {
+        "date": "2026-03-16",
+        "value": 1.048796
+      },
+      {
+        "date": "2026-03-17",
+        "value": 1.047396
+      },
+      {
+        "date": "2026-03-18",
+        "value": 1.053948
+      },
+      {
+        "date": "2026-03-19",
+        "value": 1.052438
+      },
+      {
         "date": "2026-03-20",
         "value": 1.059044
+      },
+      {
+        "date": "2026-03-23",
+        "value": 1.053983
+      },
+      {
+        "date": "2026-03-24",
+        "value": 1.055287
+      },
+      {
+        "date": "2026-03-25",
+        "value": 1.053102
+      },
+      {
+        "date": "2026-03-26",
+        "value": 1.059669
       },
       {
         "date": "2026-03-27",
         "value": 1.066734
       },
       {
+        "date": "2026-03-30",
+        "value": 1.067646
+      },
+      {
+        "date": "2026-03-31",
+        "value": 1.057505
+      },
+      {
+        "date": "2026-04-01",
+        "value": 1.05507
+      },
+      {
+        "date": "2026-04-02",
+        "value": 1.054692
+      },
+      {
+        "date": "2026-04-06",
+        "value": 1.052753
+      },
+      {
+        "date": "2026-04-07",
+        "value": 1.054229
+      },
+      {
+        "date": "2026-04-08",
+        "value": 1.0453
+      },
+      {
+        "date": "2026-04-09",
+        "value": 1.042853
+      },
+      {
         "date": "2026-04-10",
         "value": 1.04352
+      },
+      {
+        "date": "2026-04-13",
+        "value": 1.039695
+      },
+      {
+        "date": "2026-04-14",
+        "value": 1.036646
+      },
+      {
+        "date": "2026-04-15",
+        "value": 1.035758
+      },
+      {
+        "date": "2026-04-16",
+        "value": 1.035184
       },
       {
         "date": "2026-04-17",
         "value": 1.032363
       },
       {
+        "date": "2026-04-20",
+        "value": 1.033247
+      },
+      {
+        "date": "2026-04-21",
+        "value": 1.035209
+      },
+      {
+        "date": "2026-04-22",
+        "value": 1.03284
+      },
+      {
+        "date": "2026-04-23",
+        "value": 1.033456
+      },
+      {
         "date": "2026-04-24",
         "value": 1.032364
+      },
+      {
+        "date": "2026-04-27",
+        "value": 1.030529
+      },
+      {
+        "date": "2026-04-28",
+        "value": 1.032086
+      },
+      {
+        "date": "2026-04-29",
+        "value": 1.027426
+      },
+      {
+        "date": "2026-04-30",
+        "value": 1.029642
       },
       {
         "date": "2026-05-01",
         "value": 1.032382
       },
       {
+        "date": "2026-05-04",
+        "value": 1.030207
+      },
+      {
+        "date": "2026-05-05",
+        "value": 1.035163
+      },
+      {
+        "date": "2026-05-06",
+        "value": 1.041449
+      },
+      {
+        "date": "2026-05-07",
+        "value": 1.038323
+      },
+      {
         "date": "2026-05-08",
         "value": 1.043849
+      },
+      {
+        "date": "2026-05-11",
+        "value": 1.042344
+      },
+      {
+        "date": "2026-05-12",
+        "value": 1.039882
+      },
+      {
+        "date": "2026-05-13",
+        "value": 1.041532
+      },
+      {
+        "date": "2026-05-14",
+        "value": 1.041938
       },
       {
         "date": "2026-05-15",
         "value": 1.036418
       },
       {
+        "date": "2026-05-18",
+        "value": 1.035876
+      },
+      {
+        "date": "2026-05-19",
+        "value": 1.032067
+      },
+      {
+        "date": "2026-05-20",
+        "value": 1.041422
+      },
+      {
+        "date": "2026-05-21",
+        "value": 1.044916
+      },
+      {
         "date": "2026-05-22",
         "value": 1.048218
+      },
+      {
+        "date": "2026-05-26",
+        "value": 1.051608
+      },
+      {
+        "date": "2026-05-27",
+        "value": 1.052483
+      },
+      {
+        "date": "2026-05-28",
+        "value": 1.055099
       },
       {
         "date": "2026-05-29",
         "value": 1.055491
       },
       {
+        "date": "2026-06-01",
+        "value": 1.055024
+      },
+      {
+        "date": "2026-06-02",
+        "value": 1.054625
+      },
+      {
+        "date": "2026-06-03",
+        "value": 1.051416
+      },
+      {
+        "date": "2026-06-04",
+        "value": 1.053342
+      },
+      {
         "date": "2026-06-05",
         "value": 1.046452
+      },
+      {
+        "date": "2026-06-08",
+        "value": 1.045464
+      },
+      {
+        "date": "2026-06-09",
+        "value": 1.048925
+      },
+      {
+        "date": "2026-06-10",
+        "value": 1.046583
+      },
+      {
+        "date": "2026-06-11",
+        "value": 1.055558
       },
       {
         "date": "2026-06-12",
         "value": 1.054957
       },
       {
+        "date": "2026-06-15",
+        "value": 1.054522
+      },
+      {
+        "date": "2026-06-16",
+        "value": 1.055539
+      },
+      {
+        "date": "2026-06-17",
+        "value": 1.051911
+      },
+      {
+        "date": "2026-06-18",
+        "value": 1.054573
+      },
+      {
+        "date": "2026-06-22",
+        "value": 1.051526
+      },
+      {
+        "date": "2026-06-23",
+        "value": 1.052542
+      },
+      {
+        "date": "2026-06-24",
+        "value": 1.05714
+      },
+      {
+        "date": "2026-06-25",
+        "value": 1.05777
+      },
+      {
         "date": "2026-06-26",
         "value": 1.057529
+      },
+      {
+        "date": "2026-06-29",
+        "value": 1.063382
+      },
+      {
+        "date": "2026-06-30",
+        "value": 1.061218
+      },
+      {
+        "date": "2026-07-01",
+        "value": 1.062929
+      },
+      {
+        "date": "2026-07-02",
+        "value": 1.068595
+      },
+      {
+        "date": "2026-07-06",
+        "value": 1.072807
+      },
+      {
+        "date": "2026-07-07",
+        "value": 1.069071
+      },
+      {
+        "date": "2026-07-08",
+        "value": 1.070957
+      },
+      {
+        "date": "2026-07-09",
+        "value": 1.075266
       },
       {
         "date": "2026-07-10",
         "value": 1.076764
       },
       {
+        "date": "2026-07-13",
+        "value": 1.070234
+      },
+      {
+        "date": "2026-07-14",
+        "value": 1.070604
+      },
+      {
+        "date": "2026-07-15",
+        "value": 1.070628
+      },
+      {
+        "date": "2026-07-16",
+        "value": 1.067318
+      },
+      {
         "date": "2026-07-17",
         "value": 1.066078
+      },
+      {
+        "date": "2026-07-20",
+        "value": 1.063491
+      },
+      {
+        "date": "2026-07-21",
+        "value": 1.061698
+      },
+      {
+        "date": "2026-07-22",
+        "value": 1.060134
+      },
+      {
+        "date": "2026-07-23",
+        "value": 1.058114
       },
       {
         "date": "2026-07-24",
         "value": 1.06098
       },
       {
+        "date": "2026-07-27",
+        "value": 1.064705
+      },
+      {
+        "date": "2026-07-28",
+        "value": 1.068773
+      },
+      {
+        "date": "2026-07-29",
+        "value": 1.065199
+      },
+      {
+        "date": "2026-07-30",
+        "value": 1.066529
+      },
+      {
         "date": "2026-07-31",
         "value": 1.064438
+      },
+      {
+        "date": "2026-08-03",
+        "value": 1.070685
+      },
+      {
+        "date": "2026-08-04",
+        "value": 1.079712
+      },
+      {
+        "date": "2026-08-05",
+        "value": 1.084487
+      },
+      {
+        "date": "2026-08-06",
+        "value": 1.084437
       },
       {
         "date": "2026-08-07",
         "value": 1.091051
       },
       {
+        "date": "2026-08-10",
+        "value": 1.087179
+      },
+      {
+        "date": "2026-08-11",
+        "value": 1.089397
+      },
+      {
+        "date": "2026-08-12",
+        "value": 1.09138
+      },
+      {
+        "date": "2026-08-13",
+        "value": 1.096291
+      },
+      {
         "date": "2026-08-14",
         "value": 1.094176
+      },
+      {
+        "date": "2026-08-17",
+        "value": 1.091795
+      },
+      {
+        "date": "2026-08-18",
+        "value": 1.092825
+      },
+      {
+        "date": "2026-08-19",
+        "value": 1.098088
+      },
+      {
+        "date": "2026-08-20",
+        "value": 1.09359
       },
       {
         "date": "2026-08-21",
         "value": 1.091444
       },
       {
+        "date": "2026-08-24",
+        "value": 1.093494
+      },
+      {
+        "date": "2026-08-25",
+        "value": 1.099189
+      },
+      {
+        "date": "2026-08-26",
+        "value": 1.096771
+      },
+      {
+        "date": "2026-08-27",
+        "value": 1.095529
+      },
+      {
         "date": "2026-08-28",
         "value": 1.090876
+      },
+      {
+        "date": "2026-08-31",
+        "value": 1.089504
+      },
+      {
+        "date": "2026-09-01",
+        "value": 1.083943
+      },
+      {
+        "date": "2026-09-02",
+        "value": 1.085346
+      },
+      {
+        "date": "2026-09-03",
+        "value": 1.086955
       },
       {
         "date": "2026-09-04",
         "value": 1.086813
       },
       {
+        "date": "2026-09-08",
+        "value": 1.085211
+      },
+      {
+        "date": "2026-09-09",
+        "value": 1.081857
+      },
+      {
+        "date": "2026-09-10",
+        "value": 1.070466
+      },
+      {
         "date": "2026-09-11",
         "value": 1.068452
+      },
+      {
+        "date": "2026-09-14",
+        "value": 1.065945
+      },
+      {
+        "date": "2026-09-15",
+        "value": 1.063439
+      },
+      {
+        "date": "2026-09-16",
+        "value": 1.062878
+      },
+      {
+        "date": "2026-09-17",
+        "value": 1.067848
       },
       {
         "date": "2026-09-18",
         "value": 1.060835
       },
       {
+        "date": "2026-09-21",
+        "value": 1.062639
+      },
+      {
+        "date": "2026-09-22",
+        "value": 1.065066
+      },
+      {
+        "date": "2026-09-23",
+        "value": 1.055387
+      },
+      {
+        "date": "2026-09-24",
+        "value": 1.050349
+      },
+      {
         "date": "2026-09-25",
         "value": 1.053381
+      },
+      {
+        "date": "2026-09-28",
+        "value": 1.045144
+      },
+      {
+        "date": "2026-09-29",
+        "value": 1.043848
+      },
+      {
+        "date": "2026-09-30",
+        "value": 1.040817
+      },
+      {
+        "date": "2026-10-01",
+        "value": 1.043095
       },
       {
         "date": "2026-10-02",
         "value": 1.040361
       },
       {
+        "date": "2026-10-05",
+        "value": 1.039479
+      },
+      {
+        "date": "2026-10-06",
+        "value": 1.04257
+      },
+      {
+        "date": "2026-10-07",
+        "value": 1.042974
+      },
+      {
+        "date": "2026-10-08",
+        "value": 1.047583
+      },
+      {
         "date": "2026-10-09",
         "value": 1.047636
+      },
+      {
+        "date": "2026-10-12",
+        "value": 1.045358
+      },
+      {
+        "date": "2026-10-13",
+        "value": 1.044018
+      },
+      {
+        "date": "2026-10-14",
+        "value": 1.043381
+      },
+      {
+        "date": "2026-10-15",
+        "value": 1.048252
       },
       {
         "date": "2026-10-16",
         "value": 1.046443
       },
       {
+        "date": "2026-10-19",
+        "value": 1.041979
+      },
+      {
+        "date": "2026-10-20",
+        "value": 1.043417
+      },
+      {
+        "date": "2026-10-21",
+        "value": 1.042656
+      },
+      {
+        "date": "2026-10-22",
+        "value": 1.053353
+      },
+      {
         "date": "2026-10-23",
         "value": 1.047516
+      },
+      {
+        "date": "2026-10-26",
+        "value": 1.04965
+      },
+      {
+        "date": "2026-10-27",
+        "value": 1.052894
+      },
+      {
+        "date": "2026-10-28",
+        "value": 1.050993
+      },
+      {
+        "date": "2026-10-29",
+        "value": 1.052925
       },
       {
         "date": "2026-10-30",
         "value": 1.053849
       },
       {
+        "date": "2026-11-02",
+        "value": 1.054965
+      },
+      {
+        "date": "2026-11-03",
+        "value": 1.053489
+      },
+      {
+        "date": "2026-11-04",
+        "value": 1.046357
+      },
+      {
+        "date": "2026-11-05",
+        "value": 1.068252
+      },
+      {
         "date": "2026-11-06",
         "value": 1.066471
+      },
+      {
+        "date": "2026-11-09",
+        "value": 1.054548
+      },
+      {
+        "date": "2026-11-10",
+        "value": 1.055298
+      },
+      {
+        "date": "2026-11-11",
+        "value": 1.049841
+      },
+      {
+        "date": "2026-11-12",
+        "value": 1.052545
       },
       {
         "date": "2026-11-13",
         "value": 1.054687
       },
       {
+        "date": "2026-11-16",
+        "value": 1.062705
+      },
+      {
+        "date": "2026-11-17",
+        "value": 1.068722
+      },
+      {
+        "date": "2026-11-18",
+        "value": 1.066655
+      },
+      {
+        "date": "2026-11-19",
+        "value": 1.077487
+      },
+      {
         "date": "2026-11-20",
         "value": 1.093059
+      },
+      {
+        "date": "2026-11-23",
+        "value": 1.077965
+      },
+      {
+        "date": "2026-11-24",
+        "value": 1.078317
+      },
+      {
+        "date": "2026-11-25",
+        "value": 1.080618
       },
       {
         "date": "2026-11-27",
         "value": 1.073709
       },
       {
+        "date": "2026-11-30",
+        "value": 1.069796
+      },
+      {
+        "date": "2026-12-01",
+        "value": 1.064198
+      },
+      {
+        "date": "2026-12-02",
+        "value": 1.063071
+      },
+      {
+        "date": "2026-12-03",
+        "value": 1.06279
+      },
+      {
         "date": "2026-12-04",
         "value": 1.068471
+      },
+      {
+        "date": "2026-12-07",
+        "value": 1.073568
+      },
+      {
+        "date": "2026-12-08",
+        "value": 1.070667
+      },
+      {
+        "date": "2026-12-09",
+        "value": 1.068602
+      },
+      {
+        "date": "2026-12-10",
+        "value": 1.08106
       },
       {
         "date": "2026-12-11",
@@ -1466,184 +6432,948 @@ export const MOCK_DATA: any = {
         "value": 1.0
       },
       {
+        "date": "2026-01-05",
+        "value": 1.00491
+      },
+      {
+        "date": "2026-01-06",
+        "value": 1.007006
+      },
+      {
+        "date": "2026-01-07",
+        "value": 1.009828
+      },
+      {
+        "date": "2026-01-08",
+        "value": 1.00911
+      },
+      {
         "date": "2026-01-09",
         "value": 1.014837
+      },
+      {
+        "date": "2026-01-12",
+        "value": 1.015012
+      },
+      {
+        "date": "2026-01-13",
+        "value": 1.018581
+      },
+      {
+        "date": "2026-01-14",
+        "value": 1.022517
+      },
+      {
+        "date": "2026-01-15",
+        "value": 1.022601
       },
       {
         "date": "2026-01-16",
         "value": 1.021033
       },
       {
+        "date": "2026-01-20",
+        "value": 1.013735
+      },
+      {
+        "date": "2026-01-21",
+        "value": 1.018719
+      },
+      {
+        "date": "2026-01-22",
+        "value": 1.019547
+      },
+      {
         "date": "2026-01-23",
         "value": 1.019083
+      },
+      {
+        "date": "2026-01-26",
+        "value": 1.023809
+      },
+      {
+        "date": "2026-01-27",
+        "value": 1.02744
+      },
+      {
+        "date": "2026-01-28",
+        "value": 1.026888
+      },
+      {
+        "date": "2026-01-29",
+        "value": 1.024398
       },
       {
         "date": "2026-01-30",
         "value": 1.020888
       },
       {
+        "date": "2026-02-02",
+        "value": 1.020663
+      },
+      {
+        "date": "2026-02-03",
+        "value": 1.021846
+      },
+      {
+        "date": "2026-02-04",
+        "value": 1.021269
+      },
+      {
+        "date": "2026-02-05",
+        "value": 1.026901
+      },
+      {
         "date": "2026-02-06",
         "value": 1.028177
+      },
+      {
+        "date": "2026-02-09",
+        "value": 1.028515
+      },
+      {
+        "date": "2026-02-10",
+        "value": 1.031272
+      },
+      {
+        "date": "2026-02-11",
+        "value": 1.030494
+      },
+      {
+        "date": "2026-02-12",
+        "value": 1.035669
       },
       {
         "date": "2026-02-13",
         "value": 1.039448
       },
       {
+        "date": "2026-02-17",
+        "value": 1.039471
+      },
+      {
+        "date": "2026-02-18",
+        "value": 1.039494
+      },
+      {
+        "date": "2026-02-19",
+        "value": 1.039518
+      },
+      {
         "date": "2026-02-20",
         "value": 1.039541
+      },
+      {
+        "date": "2026-02-23",
+        "value": 1.043549
+      },
+      {
+        "date": "2026-02-24",
+        "value": 1.04035
+      },
+      {
+        "date": "2026-02-25",
+        "value": 1.036957
+      },
+      {
+        "date": "2026-02-26",
+        "value": 1.038129
       },
       {
         "date": "2026-02-27",
         "value": 1.041536
       },
       {
+        "date": "2026-03-02",
+        "value": 1.041685
+      },
+      {
+        "date": "2026-03-03",
+        "value": 1.04598
+      },
+      {
+        "date": "2026-03-04",
+        "value": 1.042534
+      },
+      {
+        "date": "2026-03-05",
+        "value": 1.047349
+      },
+      {
         "date": "2026-03-06",
         "value": 1.057775
+      },
+      {
+        "date": "2026-03-09",
+        "value": 1.051058
+      },
+      {
+        "date": "2026-03-10",
+        "value": 1.053527
+      },
+      {
+        "date": "2026-03-11",
+        "value": 1.051461
+      },
+      {
+        "date": "2026-03-12",
+        "value": 1.057561
       },
       {
         "date": "2026-03-13",
         "value": 1.059353
       },
       {
+        "date": "2026-03-16",
+        "value": 1.05371
+      },
+      {
+        "date": "2026-03-17",
+        "value": 1.052303
+      },
+      {
+        "date": "2026-03-18",
+        "value": 1.058886
+      },
+      {
+        "date": "2026-03-19",
+        "value": 1.057369
+      },
+      {
         "date": "2026-03-20",
         "value": 1.064006
+      },
+      {
+        "date": "2026-03-23",
+        "value": 1.058921
+      },
+      {
+        "date": "2026-03-24",
+        "value": 1.060232
+      },
+      {
+        "date": "2026-03-25",
+        "value": 1.058036
+      },
+      {
+        "date": "2026-03-26",
+        "value": 1.064634
       },
       {
         "date": "2026-03-27",
         "value": 1.071732
       },
       {
+        "date": "2026-03-30",
+        "value": 1.072648
+      },
+      {
+        "date": "2026-03-31",
+        "value": 1.06246
+      },
+      {
+        "date": "2026-04-01",
+        "value": 1.060013
+      },
+      {
+        "date": "2026-04-02",
+        "value": 1.059634
+      },
+      {
+        "date": "2026-04-06",
+        "value": 1.057686
+      },
+      {
+        "date": "2026-04-07",
+        "value": 1.059168
+      },
+      {
+        "date": "2026-04-08",
+        "value": 1.050197
+      },
+      {
+        "date": "2026-04-09",
+        "value": 1.047739
+      },
+      {
         "date": "2026-04-10",
         "value": 1.048409
+      },
+      {
+        "date": "2026-04-13",
+        "value": 1.044566
+      },
+      {
+        "date": "2026-04-14",
+        "value": 1.041503
+      },
+      {
+        "date": "2026-04-15",
+        "value": 1.040611
+      },
+      {
+        "date": "2026-04-16",
+        "value": 1.040034
       },
       {
         "date": "2026-04-17",
         "value": 1.0372
       },
       {
+        "date": "2026-04-20",
+        "value": 1.038089
+      },
+      {
+        "date": "2026-04-21",
+        "value": 1.040059
+      },
+      {
+        "date": "2026-04-22",
+        "value": 1.037679
+      },
+      {
+        "date": "2026-04-23",
+        "value": 1.038299
+      },
+      {
         "date": "2026-04-24",
         "value": 1.037201
+      },
+      {
+        "date": "2026-04-27",
+        "value": 1.035903
+      },
+      {
+        "date": "2026-04-28",
+        "value": 1.038011
+      },
+      {
+        "date": "2026-04-29",
+        "value": 1.033874
+      },
+      {
+        "date": "2026-04-30",
+        "value": 1.036645
       },
       {
         "date": "2026-05-01",
         "value": 1.039943
       },
       {
+        "date": "2026-05-04",
+        "value": 1.03829
+      },
+      {
+        "date": "2026-05-05",
+        "value": 1.04382
+      },
+      {
+        "date": "2026-05-06",
+        "value": 1.050689
+      },
+      {
+        "date": "2026-05-07",
+        "value": 1.048079
+      },
+      {
         "date": "2026-05-08",
         "value": 1.054183
+      },
+      {
+        "date": "2026-05-11",
+        "value": 1.0521
+      },
+      {
+        "date": "2026-05-12",
+        "value": 1.049051
+      },
+      {
+        "date": "2026-05-13",
+        "value": 1.050154
+      },
+      {
+        "date": "2026-05-14",
+        "value": 1.050002
       },
       {
         "date": "2026-05-15",
         "value": 1.043864
       },
       {
+        "date": "2026-05-18",
+        "value": 1.043995
+      },
+      {
+        "date": "2026-05-19",
+        "value": 1.040836
+      },
+      {
+        "date": "2026-05-20",
+        "value": 1.050935
+      },
+      {
+        "date": "2026-05-21",
+        "value": 1.055131
+      },
+      {
         "date": "2026-05-22",
         "value": 1.059133
+      },
+      {
+        "date": "2026-05-26",
+        "value": 1.062979
+      },
+      {
+        "date": "2026-05-27",
+        "value": 1.064283
+      },
+      {
+        "date": "2026-05-28",
+        "value": 1.067347
       },
       {
         "date": "2026-05-29",
         "value": 1.068163
       },
       {
+        "date": "2026-06-01",
+        "value": 1.067375
+      },
+      {
+        "date": "2026-06-02",
+        "value": 1.066656
+      },
+      {
+        "date": "2026-06-03",
+        "value": 1.063094
+      },
+      {
+        "date": "2026-06-04",
+        "value": 1.064728
+      },
+      {
         "date": "2026-06-05",
         "value": 1.05744
+      },
+      {
+        "date": "2026-06-08",
+        "value": 1.05713
+      },
+      {
+        "date": "2026-06-09",
+        "value": 1.061317
+      },
+      {
+        "date": "2026-06-10",
+        "value": 1.059639
+      },
+      {
+        "date": "2026-06-11",
+        "value": 1.069398
       },
       {
         "date": "2026-06-12",
         "value": 1.069479
       },
       {
+        "date": "2026-06-15",
+        "value": 1.068416
+      },
+      {
+        "date": "2026-06-16",
+        "value": 1.068825
+      },
+      {
+        "date": "2026-06-17",
+        "value": 1.064525
+      },
+      {
+        "date": "2026-06-18",
+        "value": 1.066601
+      },
+      {
+        "date": "2026-06-22",
+        "value": 1.06289
+      },
+      {
+        "date": "2026-06-23",
+        "value": 1.063298
+      },
+      {
+        "date": "2026-06-24",
+        "value": 1.067337
+      },
+      {
+        "date": "2026-06-25",
+        "value": 1.067354
+      },
+      {
         "date": "2026-06-26",
         "value": 1.066487
+      },
+      {
+        "date": "2026-06-29",
+        "value": 1.070338
+      },
+      {
+        "date": "2026-06-30",
+        "value": 1.066104
+      },
+      {
+        "date": "2026-07-01",
+        "value": 1.065779
+      },
+      {
+        "date": "2026-07-02",
+        "value": 1.069441
+      },
+      {
+        "date": "2026-07-06",
+        "value": 1.071636
+      },
+      {
+        "date": "2026-07-07",
+        "value": 1.065818
+      },
+      {
+        "date": "2026-07-08",
+        "value": 1.065668
+      },
+      {
+        "date": "2026-07-09",
+        "value": 1.067962
       },
       {
         "date": "2026-07-10",
         "value": 1.067421
       },
       {
+        "date": "2026-07-13",
+        "value": 1.062585
+      },
+      {
+        "date": "2026-07-14",
+        "value": 1.06459
+      },
+      {
+        "date": "2026-07-15",
+        "value": 1.066252
+      },
+      {
+        "date": "2026-07-16",
+        "value": 1.064609
+      },
+      {
         "date": "2026-07-17",
         "value": 1.065017
+      },
+      {
+        "date": "2026-07-20",
+        "value": 1.062856
+      },
+      {
+        "date": "2026-07-21",
+        "value": 1.061489
+      },
+      {
+        "date": "2026-07-22",
+        "value": 1.060349
+      },
+      {
+        "date": "2026-07-23",
+        "value": 1.058755
       },
       {
         "date": "2026-07-24",
         "value": 1.062041
       },
       {
+        "date": "2026-07-27",
+        "value": 1.066874
+      },
+      {
+        "date": "2026-07-28",
+        "value": 1.07205
+      },
+      {
+        "date": "2026-07-29",
+        "value": 1.069576
+      },
+      {
+        "date": "2026-07-30",
+        "value": 1.072012
+      },
+      {
         "date": "2026-07-31",
         "value": 1.071023
+      },
+      {
+        "date": "2026-08-03",
+        "value": 1.075047
+      },
+      {
+        "date": "2026-08-04",
+        "value": 1.081868
+      },
+      {
+        "date": "2026-08-05",
+        "value": 1.084412
+      },
+      {
+        "date": "2026-08-06",
+        "value": 1.082099
       },
       {
         "date": "2026-08-07",
         "value": 1.086493
       },
       {
+        "date": "2026-08-10",
+        "value": 1.082672
+      },
+      {
+        "date": "2026-08-11",
+        "value": 1.084914
+      },
+      {
+        "date": "2026-08-12",
+        "value": 1.086923
+      },
+      {
+        "date": "2026-08-13",
+        "value": 1.091847
+      },
+      {
         "date": "2026-08-14",
         "value": 1.089775
+      },
+      {
+        "date": "2026-08-17",
+        "value": 1.088303
+      },
+      {
+        "date": "2026-08-18",
+        "value": 1.090227
+      },
+      {
+        "date": "2026-08-19",
+        "value": 1.096368
+      },
+      {
+        "date": "2026-08-20",
+        "value": 1.092787
       },
       {
         "date": "2026-08-21",
         "value": 1.091549
       },
       {
+        "date": "2026-08-24",
+        "value": 1.092987
+      },
+      {
+        "date": "2026-08-25",
+        "value": 1.09807
+      },
+      {
+        "date": "2026-08-26",
+        "value": 1.095039
+      },
+      {
+        "date": "2026-08-27",
+        "value": 1.093184
+      },
+      {
         "date": "2026-08-28",
         "value": 1.087919
+      },
+      {
+        "date": "2026-08-31",
+        "value": 1.087616
+      },
+      {
+        "date": "2026-09-01",
+        "value": 1.083136
+      },
+      {
+        "date": "2026-09-02",
+        "value": 1.0856
+      },
+      {
+        "date": "2026-09-03",
+        "value": 1.08827
       },
       {
         "date": "2026-09-04",
         "value": 1.089193
       },
       {
+        "date": "2026-09-08",
+        "value": 1.088153
+      },
+      {
+        "date": "2026-09-09",
+        "value": 1.085358
+      },
+      {
+        "date": "2026-09-10",
+        "value": 1.074509
+      },
+      {
         "date": "2026-09-11",
         "value": 1.073056
+      },
+      {
+        "date": "2026-09-14",
+        "value": 1.07182
+      },
+      {
+        "date": "2026-09-15",
+        "value": 1.070585
+      },
+      {
+        "date": "2026-09-16",
+        "value": 1.071303
+      },
+      {
+        "date": "2026-09-17",
+        "value": 1.077577
       },
       {
         "date": "2026-09-18",
         "value": 1.071815
       },
       {
+        "date": "2026-09-21",
+        "value": 1.077104
+      },
+      {
+        "date": "2026-09-22",
+        "value": 1.083022
+      },
+      {
+        "date": "2026-09-23",
+        "value": 1.076709
+      },
+      {
+        "date": "2026-09-24",
+        "value": 1.075084
+      },
+      {
         "date": "2026-09-25",
         "value": 1.081614
+      },
+      {
+        "date": "2026-09-28",
+        "value": 1.075554
+      },
+      {
+        "date": "2026-09-29",
+        "value": 1.07662
+      },
+      {
+        "date": "2026-09-30",
+        "value": 1.075904
+      },
+      {
+        "date": "2026-10-01",
+        "value": 1.08064
       },
       {
         "date": "2026-10-02",
         "value": 1.08023
       },
       {
+        "date": "2026-10-05",
+        "value": 1.079734
+      },
+      {
+        "date": "2026-10-06",
+        "value": 1.083362
+      },
+      {
+        "date": "2026-10-07",
+        "value": 1.0842
+      },
+      {
+        "date": "2026-10-08",
+        "value": 1.089406
+      },
+      {
         "date": "2026-10-09",
         "value": 1.08988
+      },
+      {
+        "date": "2026-10-12",
+        "value": 1.084887
+      },
+      {
+        "date": "2026-10-13",
+        "value": 1.080869
+      },
+      {
+        "date": "2026-10-14",
+        "value": 1.077582
+      },
+      {
+        "date": "2026-10-15",
+        "value": 1.080026
       },
       {
         "date": "2026-10-16",
         "value": 1.07552
       },
       {
+        "date": "2026-10-19",
+        "value": 1.071352
+      },
+      {
+        "date": "2026-10-20",
+        "value": 1.07325
+      },
+      {
+        "date": "2026-10-21",
+        "value": 1.072889
+      },
+      {
+        "date": "2026-10-22",
+        "value": 1.084303
+      },
+      {
         "date": "2026-10-23",
         "value": 1.078724
+      },
+      {
+        "date": "2026-10-26",
+        "value": 1.08032
+      },
+      {
+        "date": "2026-10-27",
+        "value": 1.083059
+      },
+      {
+        "date": "2026-10-28",
+        "value": 1.0805
+      },
+      {
+        "date": "2026-10-29",
+        "value": 1.081888
       },
       {
         "date": "2026-10-30",
         "value": 1.082238
       },
       {
+        "date": "2026-11-02",
+        "value": 1.083384
+      },
+      {
+        "date": "2026-11-03",
+        "value": 1.081869
+      },
+      {
+        "date": "2026-11-04",
+        "value": 1.074544
+      },
+      {
+        "date": "2026-11-05",
+        "value": 1.097029
+      },
+      {
         "date": "2026-11-06",
         "value": 1.0952
+      },
+      {
+        "date": "2026-11-09",
+        "value": 1.082956
+      },
+      {
+        "date": "2026-11-10",
+        "value": 1.083727
+      },
+      {
+        "date": "2026-11-11",
+        "value": 1.078123
+      },
+      {
+        "date": "2026-11-12",
+        "value": 1.0809
       },
       {
         "date": "2026-11-13",
         "value": 1.0831
       },
       {
+        "date": "2026-11-16",
+        "value": 1.091334
+      },
+      {
+        "date": "2026-11-17",
+        "value": 1.097513
+      },
+      {
+        "date": "2026-11-18",
+        "value": 1.09539
+      },
+      {
+        "date": "2026-11-19",
+        "value": 1.106514
+      },
+      {
         "date": "2026-11-20",
         "value": 1.122505
+      },
+      {
+        "date": "2026-11-23",
+        "value": 1.107005
+      },
+      {
+        "date": "2026-11-24",
+        "value": 1.107365
+      },
+      {
+        "date": "2026-11-25",
+        "value": 1.109728
       },
       {
         "date": "2026-11-27",
         "value": 1.102633
       },
       {
+        "date": "2026-11-30",
+        "value": 1.098615
+      },
+      {
+        "date": "2026-12-01",
+        "value": 1.092866
+      },
+      {
+        "date": "2026-12-02",
+        "value": 1.091709
+      },
+      {
+        "date": "2026-12-03",
+        "value": 1.09142
+      },
+      {
         "date": "2026-12-04",
         "value": 1.097254
+      },
+      {
+        "date": "2026-12-07",
+        "value": 1.102488
+      },
+      {
+        "date": "2026-12-08",
+        "value": 1.099509
+      },
+      {
+        "date": "2026-12-09",
+        "value": 1.097389
+      },
+      {
+        "date": "2026-12-10",
+        "value": 1.110183
       },
       {
         "date": "2026-12-11",
@@ -1663,184 +7393,948 @@ export const MOCK_DATA: any = {
         "value": 1.0
       },
       {
+        "date": "2026-01-05",
+        "value": 1.005355
+      },
+      {
+        "date": "2026-01-06",
+        "value": 1.007896
+      },
+      {
+        "date": "2026-01-07",
+        "value": 1.011164
+      },
+      {
+        "date": "2026-01-08",
+        "value": 1.010891
+      },
+      {
         "date": "2026-01-09",
         "value": 1.017063
+      },
+      {
+        "date": "2026-01-12",
+        "value": 1.016911
+      },
+      {
+        "date": "2026-01-13",
+        "value": 1.02016
+      },
+      {
+        "date": "2026-01-14",
+        "value": 1.023777
+      },
+      {
+        "date": "2026-01-15",
+        "value": 1.023533
       },
       {
         "date": "2026-01-16",
         "value": 1.021635
       },
       {
+        "date": "2026-01-20",
+        "value": 1.014999
+      },
+      {
+        "date": "2026-01-21",
+        "value": 1.020652
+      },
+      {
+        "date": "2026-01-22",
+        "value": 1.022147
+      },
+      {
         "date": "2026-01-23",
         "value": 1.022349
+      },
+      {
+        "date": "2026-01-26",
+        "value": 1.027465
+      },
+      {
+        "date": "2026-01-27",
+        "value": 1.031484
+      },
+      {
+        "date": "2026-01-28",
+        "value": 1.031304
+      },
+      {
+        "date": "2026-01-29",
+        "value": 1.029182
       },
       {
         "date": "2026-01-30",
         "value": 1.026036
       },
       {
+        "date": "2026-02-02",
+        "value": 1.0245
+      },
+      {
+        "date": "2026-02-03",
+        "value": 1.02438
+      },
+      {
+        "date": "2026-02-04",
+        "value": 1.02249
+      },
+      {
+        "date": "2026-02-05",
+        "value": 1.02684
+      },
+      {
         "date": "2026-02-06",
         "value": 1.026813
+      },
+      {
+        "date": "2026-02-09",
+        "value": 1.025197
+      },
+      {
+        "date": "2026-02-10",
+        "value": 1.025997
+      },
+      {
+        "date": "2026-02-11",
+        "value": 1.023266
+      },
+      {
+        "date": "2026-02-12",
+        "value": 1.02648
       },
       {
         "date": "2026-02-13",
         "value": 1.028301
       },
       {
+        "date": "2026-02-17",
+        "value": 1.029603
+      },
+      {
+        "date": "2026-02-18",
+        "value": 1.030906
+      },
+      {
+        "date": "2026-02-19",
+        "value": 1.032209
+      },
+      {
         "date": "2026-02-20",
         "value": 1.033511
+      },
+      {
+        "date": "2026-02-23",
+        "value": 1.037496
+      },
+      {
+        "date": "2026-02-24",
+        "value": 1.034315
+      },
+      {
+        "date": "2026-02-25",
+        "value": 1.030942
+      },
+      {
+        "date": "2026-02-26",
+        "value": 1.032107
       },
       {
         "date": "2026-02-27",
         "value": 1.035494
       },
       {
+        "date": "2026-03-02",
+        "value": 1.035642
+      },
+      {
+        "date": "2026-03-03",
+        "value": 1.039912
+      },
+      {
+        "date": "2026-03-04",
+        "value": 1.036487
+      },
+      {
+        "date": "2026-03-05",
+        "value": 1.041274
+      },
+      {
         "date": "2026-03-06",
         "value": 1.05164
+      },
+      {
+        "date": "2026-03-09",
+        "value": 1.044962
+      },
+      {
+        "date": "2026-03-10",
+        "value": 1.047416
+      },
+      {
+        "date": "2026-03-11",
+        "value": 1.045362
+      },
+      {
+        "date": "2026-03-12",
+        "value": 1.051427
       },
       {
         "date": "2026-03-13",
         "value": 1.053208
       },
       {
+        "date": "2026-03-16",
+        "value": 1.047598
+      },
+      {
+        "date": "2026-03-17",
+        "value": 1.046199
+      },
+      {
+        "date": "2026-03-18",
+        "value": 1.052744
+      },
+      {
+        "date": "2026-03-19",
+        "value": 1.051236
+      },
+      {
         "date": "2026-03-20",
         "value": 1.057834
+      },
+      {
+        "date": "2026-03-23",
+        "value": 1.052778
+      },
+      {
+        "date": "2026-03-24",
+        "value": 1.054081
+      },
+      {
+        "date": "2026-03-25",
+        "value": 1.051899
+      },
+      {
+        "date": "2026-03-26",
+        "value": 1.058458
       },
       {
         "date": "2026-03-27",
         "value": 1.065515
       },
       {
+        "date": "2026-03-30",
+        "value": 1.066426
+      },
+      {
+        "date": "2026-03-31",
+        "value": 1.056297
+      },
+      {
+        "date": "2026-04-01",
+        "value": 1.053865
+      },
+      {
+        "date": "2026-04-02",
+        "value": 1.053487
+      },
+      {
+        "date": "2026-04-06",
+        "value": 1.05155
+      },
+      {
+        "date": "2026-04-07",
+        "value": 1.053024
+      },
+      {
+        "date": "2026-04-08",
+        "value": 1.044106
+      },
+      {
+        "date": "2026-04-09",
+        "value": 1.041662
+      },
+      {
         "date": "2026-04-10",
         "value": 1.042328
+      },
+      {
+        "date": "2026-04-13",
+        "value": 1.038507
+      },
+      {
+        "date": "2026-04-14",
+        "value": 1.035462
+      },
+      {
+        "date": "2026-04-15",
+        "value": 1.034575
+      },
+      {
+        "date": "2026-04-16",
+        "value": 1.034001
       },
       {
         "date": "2026-04-17",
         "value": 1.031183
       },
       {
+        "date": "2026-04-20",
+        "value": 1.032066
+      },
+      {
+        "date": "2026-04-21",
+        "value": 1.034026
+      },
+      {
+        "date": "2026-04-22",
+        "value": 1.031659
+      },
+      {
+        "date": "2026-04-23",
+        "value": 1.032275
+      },
+      {
         "date": "2026-04-24",
         "value": 1.031184
+      },
+      {
+        "date": "2026-04-27",
+        "value": 1.029466
+      },
+      {
+        "date": "2026-04-28",
+        "value": 1.031135
+      },
+      {
+        "date": "2026-04-29",
+        "value": 1.026595
+      },
+      {
+        "date": "2026-04-30",
+        "value": 1.028922
       },
       {
         "date": "2026-05-01",
         "value": 1.031774
       },
       {
+        "date": "2026-05-04",
+        "value": 1.029372
+      },
+      {
+        "date": "2026-05-05",
+        "value": 1.034096
+      },
+      {
+        "date": "2026-05-06",
+        "value": 1.040151
+      },
+      {
+        "date": "2026-05-07",
+        "value": 1.036799
+      },
+      {
         "date": "2026-05-08",
         "value": 1.042093
+      },
+      {
+        "date": "2026-05-11",
+        "value": 1.040341
+      },
+      {
+        "date": "2026-05-12",
+        "value": 1.037634
+      },
+      {
+        "date": "2026-05-13",
+        "value": 1.03903
+      },
+      {
+        "date": "2026-05-14",
+        "value": 1.039187
       },
       {
         "date": "2026-05-15",
         "value": 1.033426
       },
       {
+        "date": "2026-05-18",
+        "value": 1.033529
+      },
+      {
+        "date": "2026-05-19",
+        "value": 1.030375
+      },
+      {
+        "date": "2026-05-20",
+        "value": 1.040346
+      },
+      {
+        "date": "2026-05-21",
+        "value": 1.044473
+      },
+      {
         "date": "2026-05-22",
         "value": 1.048409
+      },
+      {
+        "date": "2026-05-26",
+        "value": 1.052858
+      },
+      {
+        "date": "2026-05-27",
+        "value": 1.054792
+      },
+      {
+        "date": "2026-05-28",
+        "value": 1.058468
       },
       {
         "date": "2026-05-29",
         "value": 1.059918
       },
       {
+        "date": "2026-06-01",
+        "value": 1.058039
+      },
+      {
+        "date": "2026-06-02",
+        "value": 1.056229
+      },
+      {
+        "date": "2026-06-03",
+        "value": 1.051597
+      },
+      {
+        "date": "2026-06-04",
+        "value": 1.052122
+      },
+      {
         "date": "2026-06-05",
         "value": 1.043793
+      },
+      {
+        "date": "2026-06-08",
+        "value": 1.043483
+      },
+      {
+        "date": "2026-06-09",
+        "value": 1.047612
+      },
+      {
+        "date": "2026-06-10",
+        "value": 1.045951
+      },
+      {
+        "date": "2026-06-11",
+        "value": 1.05558
       },
       {
         "date": "2026-06-12",
         "value": 1.055656
       },
       {
+        "date": "2026-06-15",
+        "value": 1.055216
+      },
+      {
+        "date": "2026-06-16",
+        "value": 1.056228
+      },
+      {
+        "date": "2026-06-17",
+        "value": 1.052592
+      },
+      {
+        "date": "2026-06-18",
+        "value": 1.055251
+      },
+      {
+        "date": "2026-06-22",
+        "value": 1.052196
+      },
+      {
+        "date": "2026-06-23",
+        "value": 1.053208
+      },
+      {
+        "date": "2026-06-24",
+        "value": 1.057804
+      },
+      {
+        "date": "2026-06-25",
+        "value": 1.058429
+      },
+      {
         "date": "2026-06-26",
         "value": 1.058182
+      },
+      {
+        "date": "2026-06-29",
+        "value": 1.063027
+      },
+      {
+        "date": "2026-06-30",
+        "value": 1.059852
+      },
+      {
+        "date": "2026-07-01",
+        "value": 1.060553
+      },
+      {
+        "date": "2026-07-02",
+        "value": 1.065211
+      },
+      {
+        "date": "2026-07-06",
+        "value": 1.068415
+      },
+      {
+        "date": "2026-07-07",
+        "value": 1.063666
+      },
+      {
+        "date": "2026-07-08",
+        "value": 1.064542
+      },
+      {
+        "date": "2026-07-09",
+        "value": 1.067843
       },
       {
         "date": "2026-07-10",
         "value": 1.068331
       },
       {
+        "date": "2026-07-13",
+        "value": 1.061122
+      },
+      {
+        "date": "2026-07-14",
+        "value": 1.060759
+      },
+      {
+        "date": "2026-07-15",
+        "value": 1.060054
+      },
+      {
+        "date": "2026-07-16",
+        "value": 1.05604
+      },
+      {
         "date": "2026-07-17",
         "value": 1.05408
+      },
+      {
+        "date": "2026-07-20",
+        "value": 1.052438
+      },
+      {
+        "date": "2026-07-21",
+        "value": 1.051582
+      },
+      {
+        "date": "2026-07-22",
+        "value": 1.050951
+      },
+      {
+        "date": "2026-07-23",
+        "value": 1.049871
       },
       {
         "date": "2026-07-24",
         "value": 1.053621
       },
       {
+        "date": "2026-07-27",
+        "value": 1.057473
+      },
+      {
+        "date": "2026-07-28",
+        "value": 1.061665
+      },
+      {
+        "date": "2026-07-29",
+        "value": 1.058269
+      },
+      {
+        "date": "2026-07-30",
+        "value": 1.059743
+      },
+      {
         "date": "2026-07-31",
         "value": 1.057819
+      },
+      {
+        "date": "2026-08-03",
+        "value": 1.06269
+      },
+      {
+        "date": "2026-08-04",
+        "value": 1.070325
+      },
+      {
+        "date": "2026-08-05",
+        "value": 1.073734
+      },
+      {
+        "date": "2026-08-06",
+        "value": 1.072347
       },
       {
         "date": "2026-08-07",
         "value": 1.077583
       },
       {
+        "date": "2026-08-10",
+        "value": 1.074089
+      },
+      {
+        "date": "2026-08-11",
+        "value": 1.07661
+      },
+      {
+        "date": "2026-08-12",
+        "value": 1.078899
+      },
+      {
+        "date": "2026-08-13",
+        "value": 1.084079
+      },
+      {
         "date": "2026-08-14",
         "value": 1.08232
+      },
+      {
+        "date": "2026-08-17",
+        "value": 1.07859
+      },
+      {
+        "date": "2026-08-18",
+        "value": 1.078233
+      },
+      {
+        "date": "2026-08-19",
+        "value": 1.082065
+      },
+      {
+        "date": "2026-08-20",
+        "value": 1.076241
       },
       {
         "date": "2026-08-21",
         "value": 1.072743
       },
       {
+        "date": "2026-08-24",
+        "value": 1.075453
+      },
+      {
+        "date": "2026-08-25",
+        "value": 1.081746
+      },
+      {
+        "date": "2026-08-26",
+        "value": 1.080064
+      },
+      {
+        "date": "2026-08-27",
+        "value": 1.079539
+      },
+      {
         "date": "2026-08-28",
         "value": 1.075661
+      },
+      {
+        "date": "2026-08-31",
+        "value": 1.074923
+      },
+      {
+        "date": "2026-09-01",
+        "value": 1.070055
+      },
+      {
+        "date": "2026-09-02",
+        "value": 1.072053
+      },
+      {
+        "date": "2026-09-03",
+        "value": 1.074254
       },
       {
         "date": "2026-09-04",
         "value": 1.074729
       },
       {
+        "date": "2026-09-08",
+        "value": 1.074244
+      },
+      {
+        "date": "2026-09-09",
+        "value": 1.072026
+      },
+      {
+        "date": "2026-09-10",
+        "value": 1.061861
+      },
+      {
         "date": "2026-09-11",
         "value": 1.060968
+      },
+      {
+        "date": "2026-09-14",
+        "value": 1.059046
+      },
+      {
+        "date": "2026-09-15",
+        "value": 1.057124
+      },
+      {
+        "date": "2026-09-16",
+        "value": 1.057134
+      },
+      {
+        "date": "2026-09-17",
+        "value": 1.062636
       },
       {
         "date": "2026-09-18",
         "value": 1.056239
       },
       {
+        "date": "2026-09-21",
+        "value": 1.059306
+      },
+      {
+        "date": "2026-09-22",
+        "value": 1.062993
+      },
+      {
+        "date": "2026-09-23",
+        "value": 1.054627
+      },
+      {
+        "date": "2026-09-24",
+        "value": 1.050881
+      },
+      {
         "date": "2026-09-25",
         "value": 1.055171
+      },
+      {
+        "date": "2026-09-28",
+        "value": 1.047768
+      },
+      {
+        "date": "2026-09-29",
+        "value": 1.047318
+      },
+      {
+        "date": "2026-09-30",
+        "value": 1.045129
+      },
+      {
+        "date": "2026-10-01",
+        "value": 1.048259
       },
       {
         "date": "2026-10-02",
         "value": 1.046368
       },
       {
+        "date": "2026-10-05",
+        "value": 1.045189
+      },
+      {
+        "date": "2026-10-06",
+        "value": 1.048005
+      },
+      {
+        "date": "2026-10-07",
+        "value": 1.048119
+      },
+      {
+        "date": "2026-10-08",
+        "value": 1.052463
+      },
+      {
         "date": "2026-10-09",
         "value": 1.052224
+      },
+      {
+        "date": "2026-10-12",
+        "value": 1.049888
+      },
+      {
+        "date": "2026-10-13",
+        "value": 1.048494
+      },
+      {
+        "date": "2026-10-14",
+        "value": 1.047806
+      },
+      {
+        "date": "2026-10-15",
+        "value": 1.052649
       },
       {
         "date": "2026-10-16",
         "value": 1.050784
       },
       {
+        "date": "2026-10-19",
+        "value": 1.047161
+      },
+      {
+        "date": "2026-10-20",
+        "value": 1.049464
+      },
+      {
+        "date": "2026-10-21",
+        "value": 1.049559
+      },
+      {
+        "date": "2026-10-22",
+        "value": 1.06116
+      },
+      {
         "date": "2026-10-23",
         "value": 1.056158
+      },
+      {
+        "date": "2026-10-26",
+        "value": 1.058175
+      },
+      {
+        "date": "2026-10-27",
+        "value": 1.06131
+      },
+      {
+        "date": "2026-10-28",
+        "value": 1.059259
+      },
+      {
+        "date": "2026-10-29",
+        "value": 1.061073
       },
       {
         "date": "2026-10-30",
         "value": 1.061869
       },
       {
+        "date": "2026-11-02",
+        "value": 1.062993
+      },
+      {
+        "date": "2026-11-03",
+        "value": 1.061507
+      },
+      {
+        "date": "2026-11-04",
+        "value": 1.05432
+      },
+      {
+        "date": "2026-11-05",
+        "value": 1.076382
+      },
+      {
         "date": "2026-11-06",
         "value": 1.074587
+      },
+      {
+        "date": "2026-11-09",
+        "value": 1.062573
+      },
+      {
+        "date": "2026-11-10",
+        "value": 1.06333
+      },
+      {
+        "date": "2026-11-11",
+        "value": 1.057831
+      },
+      {
+        "date": "2026-11-12",
+        "value": 1.060556
       },
       {
         "date": "2026-11-13",
         "value": 1.062714
       },
       {
+        "date": "2026-11-16",
+        "value": 1.070793
+      },
+      {
+        "date": "2026-11-17",
+        "value": 1.076856
+      },
+      {
+        "date": "2026-11-18",
+        "value": 1.074773
+      },
+      {
+        "date": "2026-11-19",
+        "value": 1.085688
+      },
+      {
         "date": "2026-11-20",
         "value": 1.101378
+      },
+      {
+        "date": "2026-11-23",
+        "value": 1.086169
+      },
+      {
+        "date": "2026-11-24",
+        "value": 1.086523
+      },
+      {
+        "date": "2026-11-25",
+        "value": 1.088842
       },
       {
         "date": "2026-11-27",
         "value": 1.08188
       },
       {
+        "date": "2026-11-30",
+        "value": 1.077937
+      },
+      {
+        "date": "2026-12-01",
+        "value": 1.072297
+      },
+      {
+        "date": "2026-12-02",
+        "value": 1.071162
+      },
+      {
+        "date": "2026-12-03",
+        "value": 1.070879
+      },
+      {
         "date": "2026-12-04",
         "value": 1.076603
+      },
+      {
+        "date": "2026-12-07",
+        "value": 1.081738
+      },
+      {
+        "date": "2026-12-08",
+        "value": 1.078815
+      },
+      {
+        "date": "2026-12-09",
+        "value": 1.076734
+      },
+      {
+        "date": "2026-12-10",
+        "value": 1.089287
       },
       {
         "date": "2026-12-11",
@@ -1860,184 +8354,948 @@ export const MOCK_DATA: any = {
         "value": 1.0
       },
       {
+        "date": "2026-01-05",
+        "value": 1.005355
+      },
+      {
+        "date": "2026-01-06",
+        "value": 1.007896
+      },
+      {
+        "date": "2026-01-07",
+        "value": 1.011164
+      },
+      {
+        "date": "2026-01-08",
+        "value": 1.010891
+      },
+      {
         "date": "2026-01-09",
         "value": 1.017063
+      },
+      {
+        "date": "2026-01-12",
+        "value": 1.016911
+      },
+      {
+        "date": "2026-01-13",
+        "value": 1.02016
+      },
+      {
+        "date": "2026-01-14",
+        "value": 1.023777
+      },
+      {
+        "date": "2026-01-15",
+        "value": 1.023533
       },
       {
         "date": "2026-01-16",
         "value": 1.021635
       },
       {
+        "date": "2026-01-20",
+        "value": 1.014999
+      },
+      {
+        "date": "2026-01-21",
+        "value": 1.020652
+      },
+      {
+        "date": "2026-01-22",
+        "value": 1.022147
+      },
+      {
         "date": "2026-01-23",
         "value": 1.022349
+      },
+      {
+        "date": "2026-01-26",
+        "value": 1.027465
+      },
+      {
+        "date": "2026-01-27",
+        "value": 1.031484
+      },
+      {
+        "date": "2026-01-28",
+        "value": 1.031304
+      },
+      {
+        "date": "2026-01-29",
+        "value": 1.029182
       },
       {
         "date": "2026-01-30",
         "value": 1.026036
       },
       {
+        "date": "2026-02-02",
+        "value": 1.0245
+      },
+      {
+        "date": "2026-02-03",
+        "value": 1.02438
+      },
+      {
+        "date": "2026-02-04",
+        "value": 1.02249
+      },
+      {
+        "date": "2026-02-05",
+        "value": 1.02684
+      },
+      {
         "date": "2026-02-06",
         "value": 1.026813
+      },
+      {
+        "date": "2026-02-09",
+        "value": 1.025197
+      },
+      {
+        "date": "2026-02-10",
+        "value": 1.025997
+      },
+      {
+        "date": "2026-02-11",
+        "value": 1.023266
+      },
+      {
+        "date": "2026-02-12",
+        "value": 1.02648
       },
       {
         "date": "2026-02-13",
         "value": 1.028301
       },
       {
+        "date": "2026-02-17",
+        "value": 1.029603
+      },
+      {
+        "date": "2026-02-18",
+        "value": 1.030906
+      },
+      {
+        "date": "2026-02-19",
+        "value": 1.032209
+      },
+      {
         "date": "2026-02-20",
         "value": 1.033511
+      },
+      {
+        "date": "2026-02-23",
+        "value": 1.037496
+      },
+      {
+        "date": "2026-02-24",
+        "value": 1.034315
+      },
+      {
+        "date": "2026-02-25",
+        "value": 1.030942
+      },
+      {
+        "date": "2026-02-26",
+        "value": 1.032107
       },
       {
         "date": "2026-02-27",
         "value": 1.035494
       },
       {
+        "date": "2026-03-02",
+        "value": 1.035642
+      },
+      {
+        "date": "2026-03-03",
+        "value": 1.039912
+      },
+      {
+        "date": "2026-03-04",
+        "value": 1.036487
+      },
+      {
+        "date": "2026-03-05",
+        "value": 1.041274
+      },
+      {
         "date": "2026-03-06",
         "value": 1.05164
+      },
+      {
+        "date": "2026-03-09",
+        "value": 1.044962
+      },
+      {
+        "date": "2026-03-10",
+        "value": 1.047416
+      },
+      {
+        "date": "2026-03-11",
+        "value": 1.045362
+      },
+      {
+        "date": "2026-03-12",
+        "value": 1.051427
       },
       {
         "date": "2026-03-13",
         "value": 1.053208
       },
       {
+        "date": "2026-03-16",
+        "value": 1.047598
+      },
+      {
+        "date": "2026-03-17",
+        "value": 1.046199
+      },
+      {
+        "date": "2026-03-18",
+        "value": 1.052744
+      },
+      {
+        "date": "2026-03-19",
+        "value": 1.051236
+      },
+      {
         "date": "2026-03-20",
         "value": 1.057834
+      },
+      {
+        "date": "2026-03-23",
+        "value": 1.052778
+      },
+      {
+        "date": "2026-03-24",
+        "value": 1.054081
+      },
+      {
+        "date": "2026-03-25",
+        "value": 1.051899
+      },
+      {
+        "date": "2026-03-26",
+        "value": 1.058458
       },
       {
         "date": "2026-03-27",
         "value": 1.065515
       },
       {
+        "date": "2026-03-30",
+        "value": 1.066426
+      },
+      {
+        "date": "2026-03-31",
+        "value": 1.056297
+      },
+      {
+        "date": "2026-04-01",
+        "value": 1.053865
+      },
+      {
+        "date": "2026-04-02",
+        "value": 1.053487
+      },
+      {
+        "date": "2026-04-06",
+        "value": 1.05155
+      },
+      {
+        "date": "2026-04-07",
+        "value": 1.053024
+      },
+      {
+        "date": "2026-04-08",
+        "value": 1.044106
+      },
+      {
+        "date": "2026-04-09",
+        "value": 1.041662
+      },
+      {
         "date": "2026-04-10",
         "value": 1.042328
+      },
+      {
+        "date": "2026-04-13",
+        "value": 1.038507
+      },
+      {
+        "date": "2026-04-14",
+        "value": 1.035462
+      },
+      {
+        "date": "2026-04-15",
+        "value": 1.034575
+      },
+      {
+        "date": "2026-04-16",
+        "value": 1.034001
       },
       {
         "date": "2026-04-17",
         "value": 1.031183
       },
       {
+        "date": "2026-04-20",
+        "value": 1.032066
+      },
+      {
+        "date": "2026-04-21",
+        "value": 1.034026
+      },
+      {
+        "date": "2026-04-22",
+        "value": 1.031659
+      },
+      {
+        "date": "2026-04-23",
+        "value": 1.032275
+      },
+      {
         "date": "2026-04-24",
         "value": 1.031184
+      },
+      {
+        "date": "2026-04-27",
+        "value": 1.029466
+      },
+      {
+        "date": "2026-04-28",
+        "value": 1.031135
+      },
+      {
+        "date": "2026-04-29",
+        "value": 1.026595
+      },
+      {
+        "date": "2026-04-30",
+        "value": 1.028922
       },
       {
         "date": "2026-05-01",
         "value": 1.031774
       },
       {
+        "date": "2026-05-04",
+        "value": 1.029372
+      },
+      {
+        "date": "2026-05-05",
+        "value": 1.034096
+      },
+      {
+        "date": "2026-05-06",
+        "value": 1.040151
+      },
+      {
+        "date": "2026-05-07",
+        "value": 1.036799
+      },
+      {
         "date": "2026-05-08",
         "value": 1.042093
+      },
+      {
+        "date": "2026-05-11",
+        "value": 1.040341
+      },
+      {
+        "date": "2026-05-12",
+        "value": 1.037634
+      },
+      {
+        "date": "2026-05-13",
+        "value": 1.03903
+      },
+      {
+        "date": "2026-05-14",
+        "value": 1.039187
       },
       {
         "date": "2026-05-15",
         "value": 1.033426
       },
       {
+        "date": "2026-05-18",
+        "value": 1.033529
+      },
+      {
+        "date": "2026-05-19",
+        "value": 1.030375
+      },
+      {
+        "date": "2026-05-20",
+        "value": 1.040346
+      },
+      {
+        "date": "2026-05-21",
+        "value": 1.044473
+      },
+      {
         "date": "2026-05-22",
         "value": 1.048409
+      },
+      {
+        "date": "2026-05-26",
+        "value": 1.052858
+      },
+      {
+        "date": "2026-05-27",
+        "value": 1.054792
+      },
+      {
+        "date": "2026-05-28",
+        "value": 1.058468
       },
       {
         "date": "2026-05-29",
         "value": 1.059918
       },
       {
+        "date": "2026-06-01",
+        "value": 1.058039
+      },
+      {
+        "date": "2026-06-02",
+        "value": 1.056229
+      },
+      {
+        "date": "2026-06-03",
+        "value": 1.051597
+      },
+      {
+        "date": "2026-06-04",
+        "value": 1.052122
+      },
+      {
         "date": "2026-06-05",
         "value": 1.043793
+      },
+      {
+        "date": "2026-06-08",
+        "value": 1.043483
+      },
+      {
+        "date": "2026-06-09",
+        "value": 1.047612
+      },
+      {
+        "date": "2026-06-10",
+        "value": 1.045951
+      },
+      {
+        "date": "2026-06-11",
+        "value": 1.05558
       },
       {
         "date": "2026-06-12",
         "value": 1.055656
       },
       {
+        "date": "2026-06-15",
+        "value": 1.055216
+      },
+      {
+        "date": "2026-06-16",
+        "value": 1.056228
+      },
+      {
+        "date": "2026-06-17",
+        "value": 1.052592
+      },
+      {
+        "date": "2026-06-18",
+        "value": 1.055251
+      },
+      {
+        "date": "2026-06-22",
+        "value": 1.052196
+      },
+      {
+        "date": "2026-06-23",
+        "value": 1.053208
+      },
+      {
+        "date": "2026-06-24",
+        "value": 1.057804
+      },
+      {
+        "date": "2026-06-25",
+        "value": 1.058429
+      },
+      {
         "date": "2026-06-26",
         "value": 1.058182
+      },
+      {
+        "date": "2026-06-29",
+        "value": 1.063027
+      },
+      {
+        "date": "2026-06-30",
+        "value": 1.059852
+      },
+      {
+        "date": "2026-07-01",
+        "value": 1.060553
+      },
+      {
+        "date": "2026-07-02",
+        "value": 1.065211
+      },
+      {
+        "date": "2026-07-06",
+        "value": 1.068415
+      },
+      {
+        "date": "2026-07-07",
+        "value": 1.063666
+      },
+      {
+        "date": "2026-07-08",
+        "value": 1.064542
+      },
+      {
+        "date": "2026-07-09",
+        "value": 1.067843
       },
       {
         "date": "2026-07-10",
         "value": 1.068331
       },
       {
+        "date": "2026-07-13",
+        "value": 1.061122
+      },
+      {
+        "date": "2026-07-14",
+        "value": 1.060759
+      },
+      {
+        "date": "2026-07-15",
+        "value": 1.060054
+      },
+      {
+        "date": "2026-07-16",
+        "value": 1.05604
+      },
+      {
         "date": "2026-07-17",
         "value": 1.05408
+      },
+      {
+        "date": "2026-07-20",
+        "value": 1.052438
+      },
+      {
+        "date": "2026-07-21",
+        "value": 1.051582
+      },
+      {
+        "date": "2026-07-22",
+        "value": 1.050951
+      },
+      {
+        "date": "2026-07-23",
+        "value": 1.049871
       },
       {
         "date": "2026-07-24",
         "value": 1.053621
       },
       {
+        "date": "2026-07-27",
+        "value": 1.057473
+      },
+      {
+        "date": "2026-07-28",
+        "value": 1.061665
+      },
+      {
+        "date": "2026-07-29",
+        "value": 1.058269
+      },
+      {
+        "date": "2026-07-30",
+        "value": 1.059743
+      },
+      {
         "date": "2026-07-31",
         "value": 1.057819
+      },
+      {
+        "date": "2026-08-03",
+        "value": 1.06269
+      },
+      {
+        "date": "2026-08-04",
+        "value": 1.070325
+      },
+      {
+        "date": "2026-08-05",
+        "value": 1.073734
+      },
+      {
+        "date": "2026-08-06",
+        "value": 1.072347
       },
       {
         "date": "2026-08-07",
         "value": 1.077583
       },
       {
+        "date": "2026-08-10",
+        "value": 1.074089
+      },
+      {
+        "date": "2026-08-11",
+        "value": 1.07661
+      },
+      {
+        "date": "2026-08-12",
+        "value": 1.078899
+      },
+      {
+        "date": "2026-08-13",
+        "value": 1.084079
+      },
+      {
         "date": "2026-08-14",
         "value": 1.08232
+      },
+      {
+        "date": "2026-08-17",
+        "value": 1.07859
+      },
+      {
+        "date": "2026-08-18",
+        "value": 1.078233
+      },
+      {
+        "date": "2026-08-19",
+        "value": 1.082065
+      },
+      {
+        "date": "2026-08-20",
+        "value": 1.076241
       },
       {
         "date": "2026-08-21",
         "value": 1.072743
       },
       {
+        "date": "2026-08-24",
+        "value": 1.075453
+      },
+      {
+        "date": "2026-08-25",
+        "value": 1.081746
+      },
+      {
+        "date": "2026-08-26",
+        "value": 1.080064
+      },
+      {
+        "date": "2026-08-27",
+        "value": 1.079539
+      },
+      {
         "date": "2026-08-28",
         "value": 1.075661
+      },
+      {
+        "date": "2026-08-31",
+        "value": 1.074923
+      },
+      {
+        "date": "2026-09-01",
+        "value": 1.070055
+      },
+      {
+        "date": "2026-09-02",
+        "value": 1.072053
+      },
+      {
+        "date": "2026-09-03",
+        "value": 1.074254
       },
       {
         "date": "2026-09-04",
         "value": 1.074729
       },
       {
+        "date": "2026-09-08",
+        "value": 1.074244
+      },
+      {
+        "date": "2026-09-09",
+        "value": 1.072026
+      },
+      {
+        "date": "2026-09-10",
+        "value": 1.061861
+      },
+      {
         "date": "2026-09-11",
         "value": 1.060968
+      },
+      {
+        "date": "2026-09-14",
+        "value": 1.059046
+      },
+      {
+        "date": "2026-09-15",
+        "value": 1.057124
+      },
+      {
+        "date": "2026-09-16",
+        "value": 1.057134
+      },
+      {
+        "date": "2026-09-17",
+        "value": 1.062636
       },
       {
         "date": "2026-09-18",
         "value": 1.056239
       },
       {
+        "date": "2026-09-21",
+        "value": 1.059306
+      },
+      {
+        "date": "2026-09-22",
+        "value": 1.062993
+      },
+      {
+        "date": "2026-09-23",
+        "value": 1.054627
+      },
+      {
+        "date": "2026-09-24",
+        "value": 1.050881
+      },
+      {
         "date": "2026-09-25",
         "value": 1.055171
+      },
+      {
+        "date": "2026-09-28",
+        "value": 1.047768
+      },
+      {
+        "date": "2026-09-29",
+        "value": 1.047318
+      },
+      {
+        "date": "2026-09-30",
+        "value": 1.045129
+      },
+      {
+        "date": "2026-10-01",
+        "value": 1.048259
       },
       {
         "date": "2026-10-02",
         "value": 1.046368
       },
       {
+        "date": "2026-10-05",
+        "value": 1.045189
+      },
+      {
+        "date": "2026-10-06",
+        "value": 1.048005
+      },
+      {
+        "date": "2026-10-07",
+        "value": 1.048119
+      },
+      {
+        "date": "2026-10-08",
+        "value": 1.052463
+      },
+      {
         "date": "2026-10-09",
         "value": 1.052224
+      },
+      {
+        "date": "2026-10-12",
+        "value": 1.049888
+      },
+      {
+        "date": "2026-10-13",
+        "value": 1.048494
+      },
+      {
+        "date": "2026-10-14",
+        "value": 1.047806
+      },
+      {
+        "date": "2026-10-15",
+        "value": 1.052649
       },
       {
         "date": "2026-10-16",
         "value": 1.050784
       },
       {
+        "date": "2026-10-19",
+        "value": 1.047161
+      },
+      {
+        "date": "2026-10-20",
+        "value": 1.049464
+      },
+      {
+        "date": "2026-10-21",
+        "value": 1.049559
+      },
+      {
+        "date": "2026-10-22",
+        "value": 1.06116
+      },
+      {
         "date": "2026-10-23",
         "value": 1.056158
+      },
+      {
+        "date": "2026-10-26",
+        "value": 1.058175
+      },
+      {
+        "date": "2026-10-27",
+        "value": 1.06131
+      },
+      {
+        "date": "2026-10-28",
+        "value": 1.059259
+      },
+      {
+        "date": "2026-10-29",
+        "value": 1.061073
       },
       {
         "date": "2026-10-30",
         "value": 1.061869
       },
       {
+        "date": "2026-11-02",
+        "value": 1.062993
+      },
+      {
+        "date": "2026-11-03",
+        "value": 1.061507
+      },
+      {
+        "date": "2026-11-04",
+        "value": 1.05432
+      },
+      {
+        "date": "2026-11-05",
+        "value": 1.076382
+      },
+      {
         "date": "2026-11-06",
         "value": 1.074587
+      },
+      {
+        "date": "2026-11-09",
+        "value": 1.062573
+      },
+      {
+        "date": "2026-11-10",
+        "value": 1.06333
+      },
+      {
+        "date": "2026-11-11",
+        "value": 1.057831
+      },
+      {
+        "date": "2026-11-12",
+        "value": 1.060556
       },
       {
         "date": "2026-11-13",
         "value": 1.062714
       },
       {
+        "date": "2026-11-16",
+        "value": 1.070793
+      },
+      {
+        "date": "2026-11-17",
+        "value": 1.076856
+      },
+      {
+        "date": "2026-11-18",
+        "value": 1.074773
+      },
+      {
+        "date": "2026-11-19",
+        "value": 1.085688
+      },
+      {
         "date": "2026-11-20",
         "value": 1.101378
+      },
+      {
+        "date": "2026-11-23",
+        "value": 1.086169
+      },
+      {
+        "date": "2026-11-24",
+        "value": 1.086523
+      },
+      {
+        "date": "2026-11-25",
+        "value": 1.088842
       },
       {
         "date": "2026-11-27",
         "value": 1.08188
       },
       {
+        "date": "2026-11-30",
+        "value": 1.077937
+      },
+      {
+        "date": "2026-12-01",
+        "value": 1.072297
+      },
+      {
+        "date": "2026-12-02",
+        "value": 1.071162
+      },
+      {
+        "date": "2026-12-03",
+        "value": 1.070879
+      },
+      {
         "date": "2026-12-04",
         "value": 1.076603
+      },
+      {
+        "date": "2026-12-07",
+        "value": 1.081738
+      },
+      {
+        "date": "2026-12-08",
+        "value": 1.078815
+      },
+      {
+        "date": "2026-12-09",
+        "value": 1.076734
+      },
+      {
+        "date": "2026-12-10",
+        "value": 1.089287
       },
       {
         "date": "2026-12-11",
@@ -2057,184 +9315,948 @@ export const MOCK_DATA: any = {
         "value": 1.0
       },
       {
+        "date": "2026-01-05",
+        "value": 1.005355
+      },
+      {
+        "date": "2026-01-06",
+        "value": 1.007896
+      },
+      {
+        "date": "2026-01-07",
+        "value": 1.011164
+      },
+      {
+        "date": "2026-01-08",
+        "value": 1.010891
+      },
+      {
         "date": "2026-01-09",
         "value": 1.017063
+      },
+      {
+        "date": "2026-01-12",
+        "value": 1.016911
+      },
+      {
+        "date": "2026-01-13",
+        "value": 1.02016
+      },
+      {
+        "date": "2026-01-14",
+        "value": 1.023777
+      },
+      {
+        "date": "2026-01-15",
+        "value": 1.023533
       },
       {
         "date": "2026-01-16",
         "value": 1.021635
       },
       {
+        "date": "2026-01-20",
+        "value": 1.014999
+      },
+      {
+        "date": "2026-01-21",
+        "value": 1.020652
+      },
+      {
+        "date": "2026-01-22",
+        "value": 1.022147
+      },
+      {
         "date": "2026-01-23",
         "value": 1.022349
+      },
+      {
+        "date": "2026-01-26",
+        "value": 1.027465
+      },
+      {
+        "date": "2026-01-27",
+        "value": 1.031484
+      },
+      {
+        "date": "2026-01-28",
+        "value": 1.031304
+      },
+      {
+        "date": "2026-01-29",
+        "value": 1.029182
       },
       {
         "date": "2026-01-30",
         "value": 1.026036
       },
       {
+        "date": "2026-02-02",
+        "value": 1.0245
+      },
+      {
+        "date": "2026-02-03",
+        "value": 1.02438
+      },
+      {
+        "date": "2026-02-04",
+        "value": 1.02249
+      },
+      {
+        "date": "2026-02-05",
+        "value": 1.02684
+      },
+      {
         "date": "2026-02-06",
         "value": 1.026813
+      },
+      {
+        "date": "2026-02-09",
+        "value": 1.025197
+      },
+      {
+        "date": "2026-02-10",
+        "value": 1.025997
+      },
+      {
+        "date": "2026-02-11",
+        "value": 1.023266
+      },
+      {
+        "date": "2026-02-12",
+        "value": 1.02648
       },
       {
         "date": "2026-02-13",
         "value": 1.028301
       },
       {
+        "date": "2026-02-17",
+        "value": 1.029603
+      },
+      {
+        "date": "2026-02-18",
+        "value": 1.030906
+      },
+      {
+        "date": "2026-02-19",
+        "value": 1.032209
+      },
+      {
         "date": "2026-02-20",
         "value": 1.033511
+      },
+      {
+        "date": "2026-02-23",
+        "value": 1.037496
+      },
+      {
+        "date": "2026-02-24",
+        "value": 1.034315
+      },
+      {
+        "date": "2026-02-25",
+        "value": 1.030942
+      },
+      {
+        "date": "2026-02-26",
+        "value": 1.032107
       },
       {
         "date": "2026-02-27",
         "value": 1.035494
       },
       {
+        "date": "2026-03-02",
+        "value": 1.035642
+      },
+      {
+        "date": "2026-03-03",
+        "value": 1.039912
+      },
+      {
+        "date": "2026-03-04",
+        "value": 1.036487
+      },
+      {
+        "date": "2026-03-05",
+        "value": 1.041274
+      },
+      {
         "date": "2026-03-06",
         "value": 1.05164
+      },
+      {
+        "date": "2026-03-09",
+        "value": 1.044962
+      },
+      {
+        "date": "2026-03-10",
+        "value": 1.047416
+      },
+      {
+        "date": "2026-03-11",
+        "value": 1.045362
+      },
+      {
+        "date": "2026-03-12",
+        "value": 1.051427
       },
       {
         "date": "2026-03-13",
         "value": 1.053208
       },
       {
+        "date": "2026-03-16",
+        "value": 1.047598
+      },
+      {
+        "date": "2026-03-17",
+        "value": 1.046199
+      },
+      {
+        "date": "2026-03-18",
+        "value": 1.052744
+      },
+      {
+        "date": "2026-03-19",
+        "value": 1.051236
+      },
+      {
         "date": "2026-03-20",
         "value": 1.057834
+      },
+      {
+        "date": "2026-03-23",
+        "value": 1.052778
+      },
+      {
+        "date": "2026-03-24",
+        "value": 1.054081
+      },
+      {
+        "date": "2026-03-25",
+        "value": 1.051899
+      },
+      {
+        "date": "2026-03-26",
+        "value": 1.058458
       },
       {
         "date": "2026-03-27",
         "value": 1.065515
       },
       {
+        "date": "2026-03-30",
+        "value": 1.066426
+      },
+      {
+        "date": "2026-03-31",
+        "value": 1.056297
+      },
+      {
+        "date": "2026-04-01",
+        "value": 1.053865
+      },
+      {
+        "date": "2026-04-02",
+        "value": 1.053487
+      },
+      {
+        "date": "2026-04-06",
+        "value": 1.05155
+      },
+      {
+        "date": "2026-04-07",
+        "value": 1.053024
+      },
+      {
+        "date": "2026-04-08",
+        "value": 1.044106
+      },
+      {
+        "date": "2026-04-09",
+        "value": 1.041662
+      },
+      {
         "date": "2026-04-10",
         "value": 1.042328
+      },
+      {
+        "date": "2026-04-13",
+        "value": 1.038507
+      },
+      {
+        "date": "2026-04-14",
+        "value": 1.035462
+      },
+      {
+        "date": "2026-04-15",
+        "value": 1.034575
+      },
+      {
+        "date": "2026-04-16",
+        "value": 1.034001
       },
       {
         "date": "2026-04-17",
         "value": 1.031183
       },
       {
+        "date": "2026-04-20",
+        "value": 1.032066
+      },
+      {
+        "date": "2026-04-21",
+        "value": 1.034026
+      },
+      {
+        "date": "2026-04-22",
+        "value": 1.031659
+      },
+      {
+        "date": "2026-04-23",
+        "value": 1.032275
+      },
+      {
         "date": "2026-04-24",
         "value": 1.031184
+      },
+      {
+        "date": "2026-04-27",
+        "value": 1.029466
+      },
+      {
+        "date": "2026-04-28",
+        "value": 1.031135
+      },
+      {
+        "date": "2026-04-29",
+        "value": 1.026595
+      },
+      {
+        "date": "2026-04-30",
+        "value": 1.028922
       },
       {
         "date": "2026-05-01",
         "value": 1.031774
       },
       {
+        "date": "2026-05-04",
+        "value": 1.029372
+      },
+      {
+        "date": "2026-05-05",
+        "value": 1.034096
+      },
+      {
+        "date": "2026-05-06",
+        "value": 1.040151
+      },
+      {
+        "date": "2026-05-07",
+        "value": 1.036799
+      },
+      {
         "date": "2026-05-08",
         "value": 1.042093
+      },
+      {
+        "date": "2026-05-11",
+        "value": 1.040341
+      },
+      {
+        "date": "2026-05-12",
+        "value": 1.037634
+      },
+      {
+        "date": "2026-05-13",
+        "value": 1.03903
+      },
+      {
+        "date": "2026-05-14",
+        "value": 1.039187
       },
       {
         "date": "2026-05-15",
         "value": 1.033426
       },
       {
+        "date": "2026-05-18",
+        "value": 1.033529
+      },
+      {
+        "date": "2026-05-19",
+        "value": 1.030375
+      },
+      {
+        "date": "2026-05-20",
+        "value": 1.040346
+      },
+      {
+        "date": "2026-05-21",
+        "value": 1.044473
+      },
+      {
         "date": "2026-05-22",
         "value": 1.048409
+      },
+      {
+        "date": "2026-05-26",
+        "value": 1.052858
+      },
+      {
+        "date": "2026-05-27",
+        "value": 1.054792
+      },
+      {
+        "date": "2026-05-28",
+        "value": 1.058468
       },
       {
         "date": "2026-05-29",
         "value": 1.059918
       },
       {
+        "date": "2026-06-01",
+        "value": 1.058039
+      },
+      {
+        "date": "2026-06-02",
+        "value": 1.056229
+      },
+      {
+        "date": "2026-06-03",
+        "value": 1.051597
+      },
+      {
+        "date": "2026-06-04",
+        "value": 1.052122
+      },
+      {
         "date": "2026-06-05",
         "value": 1.043793
+      },
+      {
+        "date": "2026-06-08",
+        "value": 1.043483
+      },
+      {
+        "date": "2026-06-09",
+        "value": 1.047612
+      },
+      {
+        "date": "2026-06-10",
+        "value": 1.045951
+      },
+      {
+        "date": "2026-06-11",
+        "value": 1.05558
       },
       {
         "date": "2026-06-12",
         "value": 1.055656
       },
       {
+        "date": "2026-06-15",
+        "value": 1.055216
+      },
+      {
+        "date": "2026-06-16",
+        "value": 1.056228
+      },
+      {
+        "date": "2026-06-17",
+        "value": 1.052592
+      },
+      {
+        "date": "2026-06-18",
+        "value": 1.055251
+      },
+      {
+        "date": "2026-06-22",
+        "value": 1.052196
+      },
+      {
+        "date": "2026-06-23",
+        "value": 1.053208
+      },
+      {
+        "date": "2026-06-24",
+        "value": 1.057804
+      },
+      {
+        "date": "2026-06-25",
+        "value": 1.058429
+      },
+      {
         "date": "2026-06-26",
         "value": 1.058182
+      },
+      {
+        "date": "2026-06-29",
+        "value": 1.063027
+      },
+      {
+        "date": "2026-06-30",
+        "value": 1.059852
+      },
+      {
+        "date": "2026-07-01",
+        "value": 1.060553
+      },
+      {
+        "date": "2026-07-02",
+        "value": 1.065211
+      },
+      {
+        "date": "2026-07-06",
+        "value": 1.068415
+      },
+      {
+        "date": "2026-07-07",
+        "value": 1.063666
+      },
+      {
+        "date": "2026-07-08",
+        "value": 1.064542
+      },
+      {
+        "date": "2026-07-09",
+        "value": 1.067843
       },
       {
         "date": "2026-07-10",
         "value": 1.068331
       },
       {
+        "date": "2026-07-13",
+        "value": 1.061122
+      },
+      {
+        "date": "2026-07-14",
+        "value": 1.060759
+      },
+      {
+        "date": "2026-07-15",
+        "value": 1.060054
+      },
+      {
+        "date": "2026-07-16",
+        "value": 1.05604
+      },
+      {
         "date": "2026-07-17",
         "value": 1.05408
+      },
+      {
+        "date": "2026-07-20",
+        "value": 1.052438
+      },
+      {
+        "date": "2026-07-21",
+        "value": 1.051582
+      },
+      {
+        "date": "2026-07-22",
+        "value": 1.050951
+      },
+      {
+        "date": "2026-07-23",
+        "value": 1.049871
       },
       {
         "date": "2026-07-24",
         "value": 1.053621
       },
       {
+        "date": "2026-07-27",
+        "value": 1.057473
+      },
+      {
+        "date": "2026-07-28",
+        "value": 1.061665
+      },
+      {
+        "date": "2026-07-29",
+        "value": 1.058269
+      },
+      {
+        "date": "2026-07-30",
+        "value": 1.059743
+      },
+      {
         "date": "2026-07-31",
         "value": 1.057819
+      },
+      {
+        "date": "2026-08-03",
+        "value": 1.06269
+      },
+      {
+        "date": "2026-08-04",
+        "value": 1.070325
+      },
+      {
+        "date": "2026-08-05",
+        "value": 1.073734
+      },
+      {
+        "date": "2026-08-06",
+        "value": 1.072347
       },
       {
         "date": "2026-08-07",
         "value": 1.077583
       },
       {
+        "date": "2026-08-10",
+        "value": 1.074089
+      },
+      {
+        "date": "2026-08-11",
+        "value": 1.07661
+      },
+      {
+        "date": "2026-08-12",
+        "value": 1.078899
+      },
+      {
+        "date": "2026-08-13",
+        "value": 1.084079
+      },
+      {
         "date": "2026-08-14",
         "value": 1.08232
+      },
+      {
+        "date": "2026-08-17",
+        "value": 1.07859
+      },
+      {
+        "date": "2026-08-18",
+        "value": 1.078233
+      },
+      {
+        "date": "2026-08-19",
+        "value": 1.082065
+      },
+      {
+        "date": "2026-08-20",
+        "value": 1.076241
       },
       {
         "date": "2026-08-21",
         "value": 1.072743
       },
       {
+        "date": "2026-08-24",
+        "value": 1.075453
+      },
+      {
+        "date": "2026-08-25",
+        "value": 1.081746
+      },
+      {
+        "date": "2026-08-26",
+        "value": 1.080064
+      },
+      {
+        "date": "2026-08-27",
+        "value": 1.079539
+      },
+      {
         "date": "2026-08-28",
         "value": 1.075661
+      },
+      {
+        "date": "2026-08-31",
+        "value": 1.074923
+      },
+      {
+        "date": "2026-09-01",
+        "value": 1.070055
+      },
+      {
+        "date": "2026-09-02",
+        "value": 1.072053
+      },
+      {
+        "date": "2026-09-03",
+        "value": 1.074254
       },
       {
         "date": "2026-09-04",
         "value": 1.074729
       },
       {
+        "date": "2026-09-08",
+        "value": 1.074235
+      },
+      {
+        "date": "2026-09-09",
+        "value": 1.072009
+      },
+      {
+        "date": "2026-09-10",
+        "value": 1.061836
+      },
+      {
         "date": "2026-09-11",
         "value": 1.060934
+      },
+      {
+        "date": "2026-09-14",
+        "value": 1.059012
+      },
+      {
+        "date": "2026-09-15",
+        "value": 1.05709
+      },
+      {
+        "date": "2026-09-16",
+        "value": 1.0571
+      },
+      {
+        "date": "2026-09-17",
+        "value": 1.062602
       },
       {
         "date": "2026-09-18",
         "value": 1.056205
       },
       {
+        "date": "2026-09-21",
+        "value": 1.059272
+      },
+      {
+        "date": "2026-09-22",
+        "value": 1.062959
+      },
+      {
+        "date": "2026-09-23",
+        "value": 1.054593
+      },
+      {
+        "date": "2026-09-24",
+        "value": 1.050847
+      },
+      {
         "date": "2026-09-25",
         "value": 1.055137
+      },
+      {
+        "date": "2026-09-28",
+        "value": 1.047734
+      },
+      {
+        "date": "2026-09-29",
+        "value": 1.047284
+      },
+      {
+        "date": "2026-09-30",
+        "value": 1.045095
+      },
+      {
+        "date": "2026-10-01",
+        "value": 1.048225
       },
       {
         "date": "2026-10-02",
         "value": 1.046334
       },
       {
+        "date": "2026-10-05",
+        "value": 1.045155
+      },
+      {
+        "date": "2026-10-06",
+        "value": 1.047971
+      },
+      {
+        "date": "2026-10-07",
+        "value": 1.048085
+      },
+      {
+        "date": "2026-10-08",
+        "value": 1.052429
+      },
+      {
         "date": "2026-10-09",
         "value": 1.05219
+      },
+      {
+        "date": "2026-10-12",
+        "value": 1.049854
+      },
+      {
+        "date": "2026-10-13",
+        "value": 1.04846
+      },
+      {
+        "date": "2026-10-14",
+        "value": 1.047772
+      },
+      {
+        "date": "2026-10-15",
+        "value": 1.052615
       },
       {
         "date": "2026-10-16",
         "value": 1.05075
       },
       {
+        "date": "2026-10-19",
+        "value": 1.047127
+      },
+      {
+        "date": "2026-10-20",
+        "value": 1.04943
+      },
+      {
+        "date": "2026-10-21",
+        "value": 1.049525
+      },
+      {
+        "date": "2026-10-22",
+        "value": 1.061125
+      },
+      {
         "date": "2026-10-23",
         "value": 1.056124
+      },
+      {
+        "date": "2026-10-26",
+        "value": 1.058141
+      },
+      {
+        "date": "2026-10-27",
+        "value": 1.061276
+      },
+      {
+        "date": "2026-10-28",
+        "value": 1.059225
+      },
+      {
+        "date": "2026-10-29",
+        "value": 1.061039
       },
       {
         "date": "2026-10-30",
         "value": 1.061835
       },
       {
+        "date": "2026-11-02",
+        "value": 1.062959
+      },
+      {
+        "date": "2026-11-03",
+        "value": 1.061472
+      },
+      {
+        "date": "2026-11-04",
+        "value": 1.054286
+      },
+      {
+        "date": "2026-11-05",
+        "value": 1.076347
+      },
+      {
         "date": "2026-11-06",
         "value": 1.074552
+      },
+      {
+        "date": "2026-11-09",
+        "value": 1.062539
+      },
+      {
+        "date": "2026-11-10",
+        "value": 1.063295
+      },
+      {
+        "date": "2026-11-11",
+        "value": 1.057797
+      },
+      {
+        "date": "2026-11-12",
+        "value": 1.060522
       },
       {
         "date": "2026-11-13",
         "value": 1.06268
       },
       {
+        "date": "2026-11-16",
+        "value": 1.070759
+      },
+      {
+        "date": "2026-11-17",
+        "value": 1.076821
+      },
+      {
+        "date": "2026-11-18",
+        "value": 1.074739
+      },
+      {
+        "date": "2026-11-19",
+        "value": 1.085653
+      },
+      {
         "date": "2026-11-20",
         "value": 1.101343
+      },
+      {
+        "date": "2026-11-23",
+        "value": 1.086135
+      },
+      {
+        "date": "2026-11-24",
+        "value": 1.086488
+      },
+      {
+        "date": "2026-11-25",
+        "value": 1.088807
       },
       {
         "date": "2026-11-27",
         "value": 1.081845
       },
       {
+        "date": "2026-11-30",
+        "value": 1.077903
+      },
+      {
+        "date": "2026-12-01",
+        "value": 1.072262
+      },
+      {
+        "date": "2026-12-02",
+        "value": 1.071127
+      },
+      {
+        "date": "2026-12-03",
+        "value": 1.070844
+      },
+      {
         "date": "2026-12-04",
         "value": 1.076568
+      },
+      {
+        "date": "2026-12-07",
+        "value": 1.081703
+      },
+      {
+        "date": "2026-12-08",
+        "value": 1.07878
+      },
+      {
+        "date": "2026-12-09",
+        "value": 1.0767
+      },
+      {
+        "date": "2026-12-10",
+        "value": 1.089252
       },
       {
         "date": "2026-12-11",
@@ -9228,6 +17250,62 @@ export const MOCK_DATA: any = {
       {
         "date": "2026-11-23",
         "value": 165.50999450683594
+      },
+      {
+        "date": "2026-11-24",
+        "value": 161.8800048828125
+      },
+      {
+        "date": "2026-11-25",
+        "value": 158.72000122070312
+      },
+      {
+        "date": "2026-11-26",
+        "value": 163.4600067138672
+      },
+      {
+        "date": "2026-11-27",
+        "value": 165.4600067138672
+      },
+      {
+        "date": "2026-11-30",
+        "value": 167.83999633789062
+      },
+      {
+        "date": "2026-12-01",
+        "value": 169.63999938964844
+      },
+      {
+        "date": "2026-12-02",
+        "value": 170.0399932861328
+      },
+      {
+        "date": "2026-12-03",
+        "value": 170.77999877929688
+      },
+      {
+        "date": "2026-12-04",
+        "value": 168.9600067138672
+      },
+      {
+        "date": "2026-12-07",
+        "value": 166.24000549316406
+      },
+      {
+        "date": "2026-12-08",
+        "value": 166.0399932861328
+      },
+      {
+        "date": "2026-12-09",
+        "value": 167.17999267578125
+      },
+      {
+        "date": "2026-12-10",
+        "value": 165.22000122070312
+      },
+      {
+        "date": "2026-12-11",
+        "value": 165.0
       }
     ]
   },

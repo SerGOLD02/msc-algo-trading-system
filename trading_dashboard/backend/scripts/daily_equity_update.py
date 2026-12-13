@@ -12,9 +12,10 @@ via `yfinance`.
 """
 
 import json
+import math
 import sqlite3
 import sys
-from datetime import datetime, timedelta
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 import pandas as pd
@@ -22,6 +23,22 @@ import pandas as pd
 REPO_ROOT = Path(__file__).resolve().parents[3]
 DB_PATH = REPO_ROOT / "trading_dashboard" / "backend" / "database" / "trading.db"
 MOCK_DATA_PATH = REPO_ROOT / "trading_dashboard" / "frontend" / "src" / "app" / "core" / "utils" / "mock-data.ts"
+
+CRISIS_BASKET: dict[str, float] = {
+    "SH": 0.05,
+    "PSQ": 0.05,
+    "RWM": 0.05,
+    "VIXY": 0.05,
+}
+
+OTHER_BACKTEST_KEYS: list[str] = [
+    "timesfm3Backtest",
+    "tfm3XgbOptunaBacktest",
+    "tfm25XgbBaseBacktest",
+    "timestralXgbOptunaBacktest",
+    "timestralXgbBaseBacktest",
+    "timestralChrXgbOptunaBacktest",
+]
 
 
 def load_mock_data(path: Path) -> tuple[str, dict, str]:
@@ -34,17 +51,6 @@ def load_mock_data(path: Path) -> tuple[str, dict, str]:
 def save_mock_data(path: Path, prefix: str, data: dict, suffix: str) -> None:
     dumped = json.dumps(data, indent=2, ensure_ascii=False)
     path.write_text(f"{prefix}{dumped}{suffix}", encoding="utf-8")
-
-
-def get_active_pairs_from_signals(signals: list[dict]) -> list[tuple[str, str]]:
-    pairs: list[tuple[str, str]] = []
-    for sig in signals:
-        if sig.get("is_active"):
-            long_t = sig.get("long_ticker")
-            short_t = sig.get("short_ticker")
-            if long_t and short_t:
-                pairs.append((long_t, short_t))
-    return pairs
 
 
 def build_ratio_map(data: dict) -> dict[str, tuple[str, str]]:
@@ -61,31 +67,113 @@ def build_ratio_map(data: dict) -> dict[str, tuple[str, str]]:
     return ratio_map
 
 
-def compute_portfolio_return(
-    pairs: list[tuple[str, str]],
+def get_week_holdings(
+    fri_start: str,
+    bt_meta: dict[str, dict],
+    weekly_signals_mock: dict,
+    ratio_map: dict[str, tuple[str, str]],
+    conn: sqlite3.Connection | None = None,
+    prices_df: pd.DataFrame | None = None,
+) -> tuple[str, list[str]]:
+    """
+    Determina il portafoglio detenuto durante la settimana che inizia a `fri_start`:
+    - ('crisis', ['SH', 'PSQ', 'RWM', 'VIXY']) se Crisis State attivo
+    - ('cash', []) se nessun trade attivo
+    - ('long', [tickers]) per portafoglio long-only sui ticker selezionati
+    """
+    meta = bt_meta.get(fri_start, {})
+    ws_block = weekly_signals_mock.get(fri_start, {})
+
+    if "is_crisis" in meta:
+        is_crisis = bool(meta["is_crisis"])
+    else:
+        is_crisis = bool(ws_block.get("is_crisis", False))
+
+    if is_crisis:
+        return "crisis", list(CRISIS_BASKET.keys())
+
+    n_trades = meta.get("n_trades")
+    if n_trades is not None and int(n_trades) == 0:
+        return "cash", []
+
+    long_tickers: list[str] = []
+    for sig in ws_block.get("signals", []):
+        if sig.get("is_active") and sig.get("long_ticker"):
+            long_tickers.append(sig["long_ticker"])
+
+    if n_trades is not None and int(n_trades) > 0 and len(long_tickers) > int(n_trades):
+        long_tickers = long_tickers[: int(n_trades)]
+
+    if not long_tickers and conn is not None and ratio_map:
+        limit = int(n_trades) if (n_trades is not None and int(n_trades) > 0) else len(ratio_map)
+        rows = conn.execute(
+            """
+            SELECT ratio_id, tfm_t5
+            FROM inference_cache
+            WHERE friday_date = ?
+            """,
+            (fri_start,),
+        ).fetchall()
+        scored: list[tuple[float, str]] = []
+        for rid, tfm_t5 in rows:
+            if rid not in ratio_map or tfm_t5 is None:
+                continue
+            num, den = ratio_map[rid]
+            cur_ratio = 0.0
+            if (
+                prices_df is not None
+                and fri_start in prices_df.index
+                and num in prices_df.columns
+                and den in prices_df.columns
+            ):
+                p_num = prices_df.loc[fri_start, num]
+                p_den = prices_df.loc[fri_start, den]
+                if pd.notna(p_num) and pd.notna(p_den) and p_num > 0 and p_den > 0:
+                    cur_ratio = math.log(float(p_num) / float(p_den))
+            long_tick = num if float(tfm_t5) > cur_ratio else den
+            scored.append((abs(float(tfm_t5) - cur_ratio), long_tick))
+        scored.sort(key=lambda x: x[0], reverse=True)
+        long_tickers = [t for _, t in scored[:limit]]
+
+    if long_tickers:
+        return "long", long_tickers
+    return "cash", []
+
+
+def compute_proxy_return(
+    mode: str,
+    holdings: list[str],
     prices_df: pd.DataFrame,
     start_date: str,
     target_date: str,
 ) -> float | None:
-    if not pairs or start_date not in prices_df.index or target_date not in prices_df.index:
+    if mode == "cash":
+        return 0.0
+    if start_date not in prices_df.index or target_date not in prices_df.index:
         return None
-    pair_returns: list[float] = []
-    for long_t, short_t in pairs:
-        if long_t in prices_df.columns and short_t in prices_df.columns:
-            p_l0 = prices_df.loc[start_date, long_t]
-            p_lt = prices_df.loc[target_date, long_t]
-            p_s0 = prices_df.loc[start_date, short_t]
-            p_st = prices_df.loc[target_date, short_t]
-            if (
-                pd.notna(p_l0) and pd.notna(p_lt) and p_l0 > 0
-                and pd.notna(p_s0) and pd.notna(p_st) and p_s0 > 0
-            ):
-                r_long = float(p_lt) / float(p_l0) - 1.0
-                r_short = float(p_st) / float(p_s0) - 1.0
-                pair_returns.append(r_long - r_short)
-    if not pair_returns:
+
+    if mode == "crisis":
+        total = 0.0
+        valid = 0
+        for ticker, weight in CRISIS_BASKET.items():
+            if ticker in prices_df.columns:
+                p0 = prices_df.loc[start_date, ticker]
+                pt = prices_df.loc[target_date, ticker]
+                if pd.notna(p0) and pd.notna(pt) and float(p0) > 0:
+                    total += weight * (float(pt) / float(p0) - 1.0)
+                    valid += 1
+        return total if valid > 0 else None
+
+    rets: list[float] = []
+    for ticker in holdings:
+        if ticker in prices_df.columns:
+            p0 = prices_df.loc[start_date, ticker]
+            pt = prices_df.loc[target_date, ticker]
+            if pd.notna(p0) and pd.notna(pt) and float(p0) > 0:
+                rets.append(float(pt) / float(p0) - 1.0)
+    if not rets:
         return None
-    return sum(pair_returns) / len(pair_returns)
+    return sum(rets) / len(rets)
 
 
 def fetch_yfinance_closes(tickers: list[str], start_date: str) -> pd.DataFrame:
@@ -93,7 +181,7 @@ def fetch_yfinance_closes(tickers: list[str], start_date: str) -> pd.DataFrame:
         return pd.DataFrame()
     import yfinance as yf
 
-    end_date = (datetime.utcnow() + timedelta(days=1)).strftime("%Y-%m-%d")
+    end_date = (datetime.now(timezone.utc) + timedelta(days=1)).strftime("%Y-%m-%d")
     raw = yf.download(
         tickers=tickers,
         start=start_date,
@@ -137,82 +225,81 @@ def upsert_series_point(series: list[dict], date_str: str, point: dict) -> None:
     series.append(point)
 
 
-def backfill_ytd_from_db(data: dict) -> tuple[bool, str, list[tuple[str, str]]]:
+def backfill_ytd_from_db(data: dict) -> tuple[bool, str, tuple[str, list[str]]]:
     """Ricostruisce i punti giornalieri intra-settimana da inizio anno usando sqlite3 puro (read-only)."""
     if not DB_PATH.exists():
-        return False, "", []
+        return False, "", ("cash", [])
 
     conn = sqlite3.connect(f"file:{DB_PATH}?mode=ro", uri=True)
     try:
         default_series = data.get("defaultBacktest", {}).get("series", [])
         if not default_series:
-            return False, "", []
+            return False, "", ("cash", [])
 
         weekly_points = {p["date"]: p for p in default_series}
-        fridays = sorted(
-            [r[0] for r in conn.execute("SELECT DISTINCT friday_date FROM backtest_results ORDER BY friday_date").fetchall()]
-        )
-        if not fridays:
-            return False, "", []
+
+        bt_rows = conn.execute(
+            """
+            SELECT friday_date, MAX(is_crisis), MAX(regime), MAX(n_trades)
+            FROM backtest_results
+            GROUP BY friday_date
+            ORDER BY friday_date ASC
+            """
+        ).fetchall()
+        if not bt_rows:
+            return False, "", ("cash", [])
+
+        bt_meta: dict[str, dict] = {
+            r[0]: {"is_crisis": bool(r[1]), "regime": int(r[2] or 0), "n_trades": int(r[3] or 0)}
+            for r in bt_rows
+        }
+        bt_fris = [r[0] for r in bt_rows]
+
+        spy_fris = [
+            r[0]
+            for r in conn.execute(
+                """
+                SELECT date FROM price_cache
+                WHERE ticker = 'SPY' AND strftime('%w', date) = '5' AND volume > 0 AND date >= ?
+                ORDER BY date ASC
+                """,
+                (bt_fris[0],),
+            ).fetchall()
+        ]
+
+        fridays = [f for f in bt_fris if f in weekly_points]
+        next_exit = next((f for f in spy_fris if f > bt_fris[-1]), None)
+        if next_exit and next_exit in weekly_points:
+            fridays.append(next_exit)
+
+        if len(fridays) < 2:
+            return False, (fridays[-1] if fridays else ""), ("cash", [])
 
         ratio_map = build_ratio_map(data)
         weekly_signals_mock = data.get("weeklySignals", {})
-        weekly_pairs: dict[str, list[tuple[str, str]]] = {}
-        all_tickers: set[str] = set()
 
-        for fri in fridays:
-            pairs: list[tuple[str, str]] = []
-            # 1) Se presente in weeklySignals, usa i segnali esatti
-            if fri in weekly_signals_mock:
-                pairs = get_active_pairs_from_signals(weekly_signals_mock[fri].get("signals", []))
-            # 2) Altrimenti ricostruisci da inference_cache + n_trades
-            if not pairs and ratio_map:
-                n_trades = int(weekly_points.get(fri, {}).get("n_trades", 0) or 0)
-                if n_trades > 0:
-                    rows = conn.execute(
-                        """
-                        SELECT ratio_id, tfm_t5
-                        FROM inference_cache
-                        WHERE friday_date = ?
-                        ORDER BY ABS(tfm_t5) DESC
-                        LIMIT ?
-                        """,
-                        (fri, n_trades),
-                    ).fetchall()
-                    for rid, tfm_t5 in rows:
-                        if rid in ratio_map:
-                            num, den = ratio_map[rid]
-                            if (tfm_t5 or 0.0) >= 0:
-                                pairs.append((num, den))
-                            else:
-                                pairs.append((den, num))
-            if pairs:
-                weekly_pairs[fri] = pairs
-                for l_t, s_t in pairs:
-                    all_tickers.add(l_t)
-                    all_tickers.add(s_t)
+        # Pre-load all tickers used by ratios, crisis basket, and SPY
+        universe_tickers = set(CRISIS_BASKET.keys()) | {"SPY"}
+        for num, den in ratio_map.values():
+            universe_tickers.add(num)
+            universe_tickers.add(den)
+        for ws_block in weekly_signals_mock.values():
+            for sig in ws_block.get("signals", []):
+                if sig.get("long_ticker"):
+                    universe_tickers.add(sig["long_ticker"])
 
-        if not all_tickers:
-            return False, fridays[-1], []
+        prices_df = load_db_prices(conn, sorted(universe_tickers), fridays[0])
+        if prices_df.empty:
+            last_fri = fridays[-1]
+            last_holdings = get_week_holdings(last_fri, bt_meta, weekly_signals_mock, ratio_map, conn, None)
+            return False, last_fri, last_holdings
 
         spy_series = data.get("defaultBacktest", {}).get("spy_series", [])
         spy_weekly_map = {p["date"]: p for p in spy_series}
-        all_tickers_with_spy = sorted(all_tickers | {"SPY"})
-        prices_df = load_db_prices(conn, all_tickers_with_spy, fridays[0])
-        if prices_df.empty:
-            return False, fridays[-1], weekly_pairs.get(fridays[-1], [])
 
-        other_backtest_keys = [
-            "timesfm3Backtest",
-            "tfm3XgbOptunaBacktest",
-            "tfm25XgbBaseBacktest",
-            "timestralXgbOptunaBacktest",
-            "timestralXgbBaseBacktest",
-            "timestralChrXgbOptunaBacktest",
-        ]
         other_weekly_maps = {
             k: {p["date"]: p for p in data.get(k, {}).get("series", [])}
-            for k in other_backtest_keys
+            for k in OTHER_BACKTEST_KEYS
             if isinstance(data.get(k), dict) and "series" in data[k]
         }
 
@@ -220,46 +307,86 @@ def backfill_ytd_from_db(data: dict) -> tuple[bool, str, list[tuple[str, str]]]:
         for i in range(len(fridays) - 1):
             fri_start = fridays[i]
             fri_end = fridays[i + 1]
-            pairs = weekly_pairs.get(fri_start)
             base_point = weekly_points.get(fri_start)
-            if not pairs or not base_point or fri_start not in prices_df.index:
+            end_point = weekly_points.get(fri_end)
+            if not base_point or not end_point or fri_start not in prices_df.index:
                 continue
 
+            mode, holdings = get_week_holdings(
+                fri_start, bt_meta, weekly_signals_mock, ratio_map, conn, prices_df
+            )
+            week_meta = bt_meta.get(fri_start, {})
+            week_is_crisis = week_meta.get("is_crisis", end_point.get("is_crisis", False))
+            week_regime = week_meta.get("regime", end_point.get("regime", 0))
+            week_n_trades = week_meta.get("n_trades", end_point.get("n_trades", len(holdings)))
+            week_decay = end_point.get("decay_value", base_point.get("decay_value", 1.0))
+
             base_val = float(base_point["portfolio_value"])
+            end_val = float(end_point["portfolio_value"])
+            r_exact = (end_val / base_val - 1.0) if base_val > 0 else 0.0
+
+            r_proxy_end = compute_proxy_return(mode, holdings, prices_df, fri_start, fri_end)
+            if r_proxy_end is None:
+                r_proxy_end = r_exact
+
             intra_dates = [d for d in prices_df.index if fri_start < d < fri_end]
-            for d in intra_dates:
-                port_ret = compute_portfolio_return(pairs, prices_df, fri_start, d)
-                if port_ret is not None:
-                    point = {
-                        "date": d,
-                        "portfolio_value": round(base_val * (1.0 + port_ret), 6),
-                        "weekly_return": round(port_ret, 6),
-                        "regime": base_point.get("regime", 0),
-                        "decay_value": base_point.get("decay_value", 1.0),
-                        "n_trades": base_point.get("n_trades", len(pairs)),
-                        "is_crisis": base_point.get("is_crisis", False),
-                    }
-                    upsert_series_point(default_series, d, point)
+            n_intra = len(intra_dates)
+            prev_val = base_val
 
-                    for k, w_map in other_weekly_maps.items():
-                        k_base = w_map.get(fri_start)
-                        if k_base:
-                            val_key = "portfolio_value" if "portfolio_value" in k_base else ("value" if "value" in k_base else None)
-                            if val_key:
-                                k_val = float(k_base[val_key])
-                                k_point = dict(k_base)
-                                k_point["date"] = d
-                                k_point[val_key] = round(k_val * (1.0 + port_ret), 6)
-                                if "weekly_return" in k_point:
-                                    k_point["weekly_return"] = round(port_ret, 6)
-                                upsert_series_point(data[k]["series"], d, k_point)
+            for idx, d in enumerate(intra_dates):
+                r_proxy = compute_proxy_return(mode, holdings, prices_df, fri_start, d)
+                if r_proxy is None:
+                    r_proxy = r_proxy_end * ((idx + 1) / (n_intra + 1))
 
-                # Backfill giornaliero anche per S&P 500 (spy_series)
+                if mode == "cash" and abs(r_exact) < 1e-9:
+                    adj_ret = 0.0
+                else:
+                    t = (idx + 1) / (n_intra + 1)
+                    adj_ret = r_proxy + t * (r_exact - r_proxy_end)
+
+                cur_val = round(base_val * (1.0 + adj_ret), 6)
+                step_ret = (cur_val / prev_val - 1.0) if prev_val > 0 else 0.0
+                prev_val = cur_val
+
+                point = {
+                    "date": d,
+                    "portfolio_value": cur_val,
+                    "weekly_return": round(step_ret, 6),
+                    "regime": week_regime,
+                    "decay_value": week_decay,
+                    "n_trades": week_n_trades,
+                    "is_crisis": week_is_crisis,
+                }
+                upsert_series_point(default_series, d, point)
+
+                # Backfill proporzionale/bridged anche per le altre pipeline AI
+                t_frac = (idx + 1) / (n_intra + 1)
+                for k, w_map in other_weekly_maps.items():
+                    k_base = w_map.get(fri_start)
+                    k_end = w_map.get(fri_end)
+                    if k_base and k_end:
+                        val_key = "portfolio_value" if "portfolio_value" in k_base else ("value" if "value" in k_base else None)
+                        if val_key:
+                            k_v0 = float(k_base[val_key])
+                            k_v1 = float(k_end[val_key])
+                            k_exact = (k_v1 / k_v0 - 1.0) if k_v0 > 0 else 0.0
+                            if abs(k_exact) < 1e-9 and not week_is_crisis:
+                                k_adj = 0.0
+                            else:
+                                k_adj = r_proxy + t_frac * (k_exact - r_proxy_end)
+                            k_point = dict(k_base)
+                            k_point["date"] = d
+                            k_point[val_key] = round(k_v0 * (1.0 + k_adj), 6)
+                            if "weekly_return" in k_point:
+                                k_point["weekly_return"] = round(step_ret, 6)
+                            upsert_series_point(data[k]["series"], d, k_point)
+
+                # Backfill giornaliero per S&P 500 (spy_series)
                 if "SPY" in prices_df.columns and fri_start in prices_df.index and d in prices_df.index:
                     spy_base = spy_weekly_map.get(fri_start)
                     p_spy0 = prices_df.loc[fri_start, "SPY"]
                     p_spyd = prices_df.loc[d, "SPY"]
-                    if spy_base and pd.notna(p_spy0) and pd.notna(p_spyd) and p_spy0 > 0:
+                    if spy_base and pd.notna(p_spy0) and pd.notna(p_spyd) and float(p_spy0) > 0:
                         spy_val_key = "value" if "value" in spy_base else ("portfolio_value" if "portfolio_value" in spy_base else None)
                         if spy_val_key:
                             spy_ret = float(p_spyd) / float(p_spy0) - 1.0
@@ -268,15 +395,29 @@ def backfill_ytd_from_db(data: dict) -> tuple[bool, str, list[tuple[str, str]]]:
                             spy_pt[spy_val_key] = round(float(spy_base[spy_val_key]) * (1.0 + spy_ret), 6)
                             upsert_series_point(spy_series, d, spy_pt)
 
-                    updated = True
+                updated = True
+
+        # Assicura che anche vwceBacktest includa eventuali prezzi VWCE presenti nel DB
+        vwce_series = data.get("vwceBacktest", {}).get("series", []) if isinstance(data.get("vwceBacktest"), dict) else []
+        if vwce_series:
+            vwce_rows = conn.execute(
+                "SELECT date, close FROM price_cache WHERE ticker = 'VWCE' ORDER BY date ASC"
+            ).fetchall()
+            if vwce_rows:
+                for dt_str, close_val in vwce_rows:
+                    if close_val is not None:
+                        upsert_series_point(vwce_series, dt_str, {"date": dt_str, "value": float(close_val)})
+                vwce_series.sort(key=lambda x: x["date"])
 
         default_series.sort(key=lambda x: x["date"])
         for k in other_weekly_maps:
             data[k]["series"].sort(key=lambda x: x["date"])
         if spy_series:
             spy_series.sort(key=lambda x: x["date"])
+
         last_fri = fridays[-1]
-        return updated, last_fri, weekly_pairs.get(last_fri, [])
+        last_holdings = get_week_holdings(last_fri, bt_meta, weekly_signals_mock, ratio_map, conn, prices_df)
+        return updated, last_fri, last_holdings
     finally:
         conn.close()
 
@@ -289,7 +430,7 @@ def main() -> int:
     prefix, data, suffix = load_mock_data(MOCK_DATA_PATH)
 
     # 1. Backfill YTD regressivo da trading.db (read-only)
-    updated_ytd, last_fri, last_pairs = backfill_ytd_from_db(data)
+    updated_ytd, last_fri, (last_mode, last_holdings) = backfill_ytd_from_db(data)
 
     # Fallback se DB non disponibile o vuoto
     if not last_fri:
@@ -298,45 +439,109 @@ def main() -> int:
             print("Nessun dato in weeklySignals, uscita.")
             return 0
         last_fri = sorted(weekly_signals.keys())[-1]
-        last_pairs = get_active_pairs_from_signals(weekly_signals[last_fri].get("signals", []))
+        last_mode, last_holdings = get_week_holdings(last_fri, {}, weekly_signals, build_ratio_map(data))
 
     # 2. Append live da yfinance per i giorni successivi all'ultimo venerdì
     updated_live = False
-    if last_pairs:
-        vwce_ticker = "VWCE.DE"
-        pair_tickers = {t for pair in last_pairs for t in pair}
-        tickers_to_fetch = sorted(pair_tickers | {vwce_ticker})
-        closes = fetch_yfinance_closes(tickers_to_fetch, last_fri)
-        if not closes.empty and last_fri in closes.index:
-            default_series = data.get("defaultBacktest", {}).get("series", [])
-            base_point = next((p for p in default_series if p.get("date") == last_fri), None)
-            if base_point:
-                base_val = float(base_point["portfolio_value"])
-                new_dates = [d for d in closes.index if d > last_fri]
-                for d in new_dates:
-                    port_ret = compute_portfolio_return(last_pairs, closes, last_fri, d)
-                    if port_ret is not None:
-                        point = {
-                            "date": d,
-                            "portfolio_value": round(base_val * (1.0 + port_ret), 6),
-                            "weekly_return": round(port_ret, 6),
-                            "regime": base_point.get("regime", 0),
-                            "decay_value": base_point.get("decay_value", 1.0),
-                            "n_trades": base_point.get("n_trades", len(last_pairs)),
-                            "is_crisis": base_point.get("is_crisis", False),
-                        }
-                        upsert_series_point(default_series, d, point)
-                        updated_live = True
+    vwce_ticker = "VWCE.DE"
+    vwce_series_cur = data.get("vwceBacktest", {}).get("series", []) if isinstance(data.get("vwceBacktest"), dict) else []
+    vwce_last_date = vwce_series_cur[-1].get("date") if vwce_series_cur else last_fri
+    yf_start = min(last_fri, vwce_last_date) if vwce_last_date else last_fri
 
-                    if vwce_ticker in closes.columns:
-                        vwce_val = closes.loc[d, vwce_ticker]
-                        if pd.notna(vwce_val):
-                            vwce_series = data.get("vwceBacktest", {}).get("series", [])
-                            upsert_series_point(vwce_series, d, {"date": d, "value": float(vwce_val)})
-                            vwce_series.sort(key=lambda x: x["date"])
+    tickers_needed = set(last_holdings) | {"SPY", vwce_ticker}
+    if last_mode == "crisis":
+        tickers_needed |= set(CRISIS_BASKET.keys())
+
+    closes = fetch_yfinance_closes(sorted(tickers_needed), yf_start)
+    if not closes.empty:
+        # Backfill/append VWCE.DE dal suo ultimo punto disponibile fino a oggi
+        if vwce_ticker in closes.columns and isinstance(data.get("vwceBacktest"), dict):
+            vwce_series = data["vwceBacktest"].setdefault("series", [])
+            for d in sorted(d for d in closes.index if not vwce_last_date or d > vwce_last_date):
+                vwce_val = closes.loc[d, vwce_ticker]
+                if pd.notna(vwce_val):
+                    upsert_series_point(vwce_series, d, {"date": d, "value": float(vwce_val)})
+                    updated_live = True
+            vwce_series.sort(key=lambda x: x["date"])
+
+    if not closes.empty and last_fri in closes.index:
+        default_series = data.get("defaultBacktest", {}).get("series", [])
+        base_point = next((p for p in default_series if p.get("date") == last_fri), None)
+        ws_last = data.get("weeklySignals", {}).get(last_fri, {})
+        live_is_crisis = (last_mode == "crisis") or bool(ws_last.get("is_crisis", False))
+
+        if base_point:
+            base_val = float(base_point["portfolio_value"])
+            prev_val = base_val
+            spy_series = data.get("defaultBacktest", {}).get("spy_series", [])
+            spy_base = next((p for p in spy_series if p.get("date") == last_fri), None)
+
+            other_bases: dict[str, dict] = {}
+            for k in OTHER_BACKTEST_KEYS:
+                if isinstance(data.get(k), dict) and "series" in data[k]:
+                    k_base = next((p for p in data[k]["series"] if p.get("date") == last_fri), None)
+                    if k_base:
+                        other_bases[k] = k_base
+
+            new_dates = sorted(d for d in closes.index if d > last_fri)
+            for d in new_dates:
+                port_ret = compute_proxy_return(last_mode, last_holdings, closes, last_fri, d)
+                if port_ret is not None:
+                    cur_val = round(base_val * (1.0 + port_ret), 6)
+                    step_ret = (cur_val / prev_val - 1.0) if prev_val > 0 else 0.0
+                    prev_val = cur_val
+
+                    point = {
+                        "date": d,
+                        "portfolio_value": cur_val,
+                        "weekly_return": round(step_ret, 6),
+                        "regime": ws_last.get("regime_id", base_point.get("regime", 0)),
+                        "decay_value": base_point.get("decay_value", 1.0),
+                        "n_trades": len(CRISIS_BASKET) if live_is_crisis else len(last_holdings),
+                        "is_crisis": live_is_crisis,
+                    }
+                    upsert_series_point(default_series, d, point)
+
+                    for k, k_base in other_bases.items():
+                        val_key = "portfolio_value" if "portfolio_value" in k_base else ("value" if "value" in k_base else None)
+                        if val_key:
+                            k_val = float(k_base[val_key])
+                            k_point = dict(k_base)
+                            k_point["date"] = d
+                            k_point[val_key] = round(k_val * (1.0 + port_ret), 6)
+                            if "weekly_return" in k_point:
+                                k_point["weekly_return"] = round(step_ret, 6)
+                            upsert_series_point(data[k]["series"], d, k_point)
+
+                    updated_live = True
+
+                if spy_base and "SPY" in closes.columns:
+                    p_spy0 = closes.loc[last_fri, "SPY"]
+                    p_spyd = closes.loc[d, "SPY"]
+                    if pd.notna(p_spy0) and pd.notna(p_spyd) and float(p_spy0) > 0:
+                        spy_val_key = "value" if "value" in spy_base else ("portfolio_value" if "portfolio_value" in spy_base else None)
+                        if spy_val_key:
+                            spy_ret = float(p_spyd) / float(p_spy0) - 1.0
+                            spy_pt = dict(spy_base)
+                            spy_pt["date"] = d
+                            spy_pt[spy_val_key] = round(float(spy_base[spy_val_key]) * (1.0 + spy_ret), 6)
+                            upsert_series_point(spy_series, d, spy_pt)
                             updated_live = True
 
-                default_series.sort(key=lambda x: x["date"])
+                if vwce_ticker in closes.columns:
+                    vwce_val = closes.loc[d, vwce_ticker]
+                    if pd.notna(vwce_val) and isinstance(data.get("vwceBacktest"), dict):
+                        vwce_series = data["vwceBacktest"].setdefault("series", [])
+                        upsert_series_point(vwce_series, d, {"date": d, "value": float(vwce_val)})
+                        updated_live = True
+
+            default_series.sort(key=lambda x: x["date"])
+            if spy_series:
+                spy_series.sort(key=lambda x: x["date"])
+            for k in other_bases:
+                data[k]["series"].sort(key=lambda x: x["date"])
+            if isinstance(data.get("vwceBacktest"), dict) and "series" in data["vwceBacktest"]:
+                data["vwceBacktest"]["series"].sort(key=lambda x: x["date"])
 
     if updated_ytd or updated_live:
         default_series = data.get("defaultBacktest", {}).get("series", [])

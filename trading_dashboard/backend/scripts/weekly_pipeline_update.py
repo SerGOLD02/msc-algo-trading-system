@@ -74,7 +74,7 @@ def update_prices_from_yfinance(db):
     """Scarica da YFinance i prezzi recenti e aggiorna PriceCache."""
     tickers = list(dict.fromkeys(
         ETF_UNIVERSE + ["^VIX", "DX-Y.NYB", "GC=F", "SI=F",
-                         "^TNX", "^IRX", "FXE"]
+                         "^TNX", "^IRX", "FXE", "VWCE.DE"]
     ))
     
     last_date = db.execute(text("SELECT MAX(date) FROM price_cache")).fetchone()[0]
@@ -103,6 +103,7 @@ def update_prices_from_yfinance(db):
         elif ticker == "^VIX": clean_ticker = "VIX"
         elif ticker == "^TNX": clean_ticker = "TNX"
         elif ticker == "^IRX": clean_ticker = "IRX"
+        elif ticker == "VWCE.DE": clean_ticker = "VWCE"
 
         df = None
         if raw is not None and not raw.empty:
@@ -532,6 +533,12 @@ def main():
             f.write("export const MOCK_DATA: any = ")
             json.dump(mock_data, f, indent=2, ensure_ascii=False)
             f.write(";\n")
+
+        # Ricostruisci i punti giornalieri intra-settimana in mock-data.ts così la pipeline settimanale
+        # non sovrascrive mai la visualizzazione daily della equity curve.
+        print("[6/6] Running daily equity backfill on mock-data.ts...")
+        from scripts.daily_equity_update import main as run_daily_equity_update
+        run_daily_equity_update()
 
         print("=== PIPELINE UPDATE COMPLETED SUCCESSFULLY ===")
 

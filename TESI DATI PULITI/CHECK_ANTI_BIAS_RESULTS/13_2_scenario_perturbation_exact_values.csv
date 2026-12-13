@@ -1,0 +1,13 @@
+Scenario,Strategic Group,Scenario Baseline BQ,Absolute Delta,Percentage Drop (%)
+High BQ Segment,Cross-Sectional Momentum,0.658347,0.162854,24.736843
+High BQ Segment,SpreadShock,0.658347,0.051449,7.814904
+High BQ Segment,Foundation Models,0.658347,0.044837,6.810566
+High BQ Segment,Macro,0.658347,-0.000479,-0.072829
+Low BQ Segment,SpreadShock,0.489299,0.008093,1.653932
+Low BQ Segment,Cross-Sectional Momentum,0.489299,0.000912,0.18646
+Low BQ Segment,Foundation Models,0.489299,-0.000338,-0.069138
+Low BQ Segment,Macro,0.489299,-0.000634,-0.129586
+Crisis State Segment,Macro,0.21485,0.098412,45.80498
+Crisis State Segment,SpreadShock,0.21485,0.03154,14.680009
+Crisis State Segment,Foundation Models,0.21485,0.004125,1.919944
+Crisis State Segment,Cross-Sectional Momentum,0.21485,-0.00125,-0.581801

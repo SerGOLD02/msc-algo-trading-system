@@ -129,7 +129,8 @@ export class ApiService {
       const customBt = JSON.parse(JSON.stringify(MOCK_DATA.defaultBacktest));
       customBt.is_default = false;
 
-      // Recompute series
+      // Recompute series using incremental portfolio_value steps (works for both daily and weekly series)
+      const origValues: number[] = customBt.series.map((p: any) => Number(p.portfolio_value ?? 1.0));
       let portValue = 1.0;
       for (let i = 0; i < customBt.series.length; i++) {
         const pt = customBt.series[i];
@@ -137,17 +138,25 @@ export class ApiService {
           pt.portfolio_value = 1.0;
           pt.weekly_return = 0.0;
         } else {
-          pt.weekly_return = pt.weekly_return * multiplier;
-          portValue = portValue * (1 + pt.weekly_return);
+          const prevOrig = origValues[i - 1] || 1.0;
+          const stepRet = (origValues[i] / prevOrig) - 1.0;
+          const adjRet = stepRet * multiplier;
+          portValue = portValue * (1 + adjRet);
           pt.portfolio_value = Number(portValue.toFixed(6));
-          pt.weekly_return = Number(pt.weekly_return.toFixed(6));
+          pt.weekly_return = Number(adjRet.toFixed(6));
         }
       }
 
       // Recompute metrics
       customBt.total_return = Number((portValue - 1.0).toFixed(6));
-      const nWeeks = customBt.series.length - 1;
-      customBt.cagr = Number((Math.pow(1 + customBt.total_return, 52 / nWeeks) - 1).toFixed(6));
+      let years = (customBt.series.length - 1) / 52;
+      if (customBt.series.length >= 2) {
+        const t0 = new Date(customBt.series[0].date).getTime();
+        const t1 = new Date(customBt.series[customBt.series.length - 1].date).getTime();
+        const msPerYear = 365.25 * 24 * 3600 * 1000;
+        if (t1 > t0) years = Math.max((t1 - t0) / msPerYear, 1 / 52);
+      }
+      customBt.cagr = Number((Math.pow(1 + customBt.total_return, 1 / years) - 1).toFixed(6));
       customBt.sharpe = Number((MOCK_DATA.defaultBacktest.sharpe * (multiplier >= 1 ? 1 + (multiplier - 1) * 0.3 : 1 - (1 - multiplier) * 0.5)).toFixed(3));
       customBt.max_drawdown = Number((MOCK_DATA.defaultBacktest.max_drawdown * (multiplier >= 1 ? 1 + (multiplier - 1) * 0.4 : 1 - (1 - multiplier) * 0.6)).toFixed(6));
       customBt.calmar = Number((customBt.cagr / Math.abs(customBt.max_drawdown || 0.001)).toFixed(3));

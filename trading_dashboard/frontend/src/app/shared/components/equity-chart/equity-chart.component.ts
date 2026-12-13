@@ -505,8 +505,8 @@ export class EquityChartComponent implements OnChanges {
     if (this.selectedHorizon === 'MAX' || series.length === 0) return series;
 
     if (this.selectedHorizon === 'YTD') {
-      const currentYear = new Date().getFullYear().toString();
-      return series.filter(p => p.date.startsWith(currentYear));
+      const latestYear = series[series.length - 1].date.slice(0, 4);
+      return series.filter(p => p.date.startsWith(latestYear));
     }
 
     const h = this.horizons.find(x => x.key === this.selectedHorizon);
@@ -518,20 +518,31 @@ export class EquityChartComponent implements OnChanges {
     return series.filter(p => p.date >= cutoffStr);
   }
 
-  private computeMetrics(values: number[]): { sharpe: number, maxDD: number, calmar: number } {
+  private computeMetrics(values: number[], dates?: string[]): { sharpe: number, maxDD: number, calmar: number } {
     if (values.length < 2) return { sharpe: 0, maxDD: 0, calmar: 0 };
-    
-    const weeklyReturns: number[] = [];
+
+    const periodReturns: number[] = [];
     for (let i = 1; i < values.length; i++) {
-        weeklyReturns.push((values[i] - values[i-1]) / values[i-1]);
+      periodReturns.push((values[i] - values[i - 1]) / values[i - 1]);
     }
-    
-    const n = weeklyReturns.length;
-    const avgRet = weeklyReturns.reduce((a, b) => a + b, 0) / n;
-    const stdRet = Math.sqrt(weeklyReturns.reduce((a, b) => a + Math.pow(b - avgRet, 2), 0) / n);
-    
-    const sharpe = stdRet > 0 ? (avgRet * 52) / (stdRet * Math.sqrt(52)) : 0;
-    
+
+    const n = periodReturns.length;
+    const avgRet = periodReturns.reduce((a, b) => a + b, 0) / n;
+    const stdRet = Math.sqrt(periodReturns.reduce((a, b) => a + Math.pow(b - avgRet, 2), 0) / n);
+
+    let years = n / 52;
+    if (dates && dates.length >= 2) {
+      const t0 = new Date(dates[0]).getTime();
+      const t1 = new Date(dates[dates.length - 1]).getTime();
+      const msPerYear = 365.25 * 24 * 3600 * 1000;
+      if (t1 > t0) {
+        years = Math.max((t1 - t0) / msPerYear, 1 / 252);
+      }
+    }
+    const periodsPerYear = n / years;
+
+    const sharpe = stdRet > 0 ? (avgRet * periodsPerYear) / (stdRet * Math.sqrt(periodsPerYear)) : 0;
+
     let maxDD = 0;
     let peak = values[0];
     for (const v of values) {
@@ -541,7 +552,7 @@ export class EquityChartComponent implements OnChanges {
     }
 
     const totalReturn = values[values.length - 1] / values[0] - 1;
-    const cagr = n > 0 ? Math.pow(1 + totalReturn, 52 / n) - 1 : 0;
+    const cagr = years > 0 ? Math.pow(1 + totalReturn, 1 / years) - 1 : 0;
     const calmar = maxDD !== 0 ? cagr / Math.abs(maxDD) : 0;
 
     return { sharpe, maxDD: maxDD * 100, calmar };
@@ -552,32 +563,31 @@ export class EquityChartComponent implements OnChanges {
     const allCustom  = this.customBacktest?.series  ?? [];
     const allSpy     = this.defaultBacktest?.spy_series ?? [];
     const rawVwce    = (this.vwceBacktest?.series ?? this.defaultBacktest?.vwce_series ?? []) as any[];
+    const targetDates = allDefault.map(p => p.date);
 
-    // Allinea VWCE (che può avere frequenza giornaliera/storico più lungo) alle date settimanali di defaultBacktest
-    const alignToDates = (source: any[], targetDates: string[]): any[] => {
-      if (source.length === 0 || targetDates.length === 0) return [];
+    // Allinea ogni serie alle date esatte di defaultBacktest (giornaliere o settimanali)
+    const alignToDates = (source: any[], dates: string[], valKey = 'value'): any[] => {
+      if (source.length === 0 || dates.length === 0) return [];
       const sorted = [...source].sort((a, b) => a.date.localeCompare(b.date));
       const aligned: any[] = [];
       let idx = 0;
-      for (const d of targetDates) {
+      for (const d of dates) {
         while (idx + 1 < sorted.length && sorted[idx + 1].date <= d) {
           idx++;
         }
-        if (sorted[idx].date <= d) {
-          aligned.push({ date: d, value: sorted[idx].value });
-        } else {
-          // Se la prima data disponibile è successiva a d, usa il primo valore disponibile
-          aligned.push({ date: d, value: sorted[0].value });
-        }
+        const src = sorted[idx].date <= d ? sorted[idx] : sorted[0];
+        aligned.push({ date: d, [valKey]: src[valKey] ?? src.value ?? src.portfolio_value });
       }
       return aligned;
     };
 
-    const allVwce = alignToDates(rawVwce, allDefault.map(p => p.date));
+    const allVwce = alignToDates(rawVwce, targetDates, 'value');
+    const alignedSpy = alignToDates(allSpy, targetDates, 'value');
+    const alignedCustom = alignToDates(allCustom, targetDates, 'portfolio_value');
 
     const defaultSeries = this.filterByHorizon(allDefault);
-    const customSeries  = this.filterByHorizon(allCustom);
-    const spySeries     = this.filterByHorizon(allSpy);
+    const customSeries  = this.filterByHorizon(alignedCustom);
+    const spySeries     = this.filterByHorizon(alignedSpy);
     const vwceSeries    = this.filterByHorizon(allVwce);
 
     const rebaseVal = (series: any[], key: string): number[] => {
@@ -591,25 +601,25 @@ export class EquityChartComponent implements OnChanges {
     const vwceValues = vwceSeries.length > 0 ? rebaseVal(vwceSeries, 'value') : [];
     const custValues = customSeries.length > 0 ? rebaseVal(customSeries, 'portfolio_value') : [];
 
-    const allTfm3XgbOptuna = (this.tfm3XgbOptunaBacktest?.series ?? []) as any[];
+    const allTfm3XgbOptuna = alignToDates((this.tfm3XgbOptunaBacktest?.series ?? []) as any[], targetDates, 'value');
     const tfm3XgbOptunaSeries = this.filterByHorizon(allTfm3XgbOptuna) as any[];
     const tfm3XgbOptunaValues = tfm3XgbOptunaSeries.length > 0
       ? (() => { const first = tfm3XgbOptunaSeries[0].value || 1; return tfm3XgbOptunaSeries.map((p: any) => (p.value || 1) / first); })()
       : [];
 
-    const allTfm25XgbBase = (this.tfm25XgbBaseBacktest?.series ?? []) as any[];
+    const allTfm25XgbBase = alignToDates((this.tfm25XgbBaseBacktest?.series ?? []) as any[], targetDates, 'value');
     const tfm25XgbBaseSeries = this.filterByHorizon(allTfm25XgbBase) as any[];
     const tfm25XgbBaseValues = tfm25XgbBaseSeries.length > 0
       ? (() => { const first = tfm25XgbBaseSeries[0].value || 1; return tfm25XgbBaseSeries.map((p: any) => (p.value || 1) / first); })()
       : [];
 
-    const allTimestralXgb = ((this.timestralXgbOptunaBacktest || this.timestralXgbBaseBacktest)?.series ?? []) as any[];
+    const allTimestralXgb = alignToDates(((this.timestralXgbOptunaBacktest || this.timestralXgbBaseBacktest)?.series ?? []) as any[], targetDates, 'value');
     const timestralXgbSeries = this.filterByHorizon(allTimestralXgb) as any[];
     const timestralXgbValues = timestralXgbSeries.length > 0
       ? (() => { const first = timestralXgbSeries[0].value || 1; return timestralXgbSeries.map((p: any) => (p.value || 1) / first); })()
       : [];
 
-    const allTimestralChrXgb = (this.timestralChrXgbOptunaBacktest?.series ?? []) as any[];
+    const allTimestralChrXgb = alignToDates((this.timestralChrXgbOptunaBacktest?.series ?? []) as any[], targetDates, 'value');
     const timestralChrXgbSeries = this.filterByHorizon(allTimestralChrXgb) as any[];
     const timestralChrXgbValues = timestralChrXgbSeries.length > 0
       ? (() => { const first = timestralChrXgbSeries[0].value || 1; return timestralChrXgbSeries.map((p: any) => (p.value || 1) / first); })()
@@ -631,14 +641,15 @@ export class EquityChartComponent implements OnChanges {
     this.hasTimestralChrXgbOptuna = timestralChrXgbValues.length > 0;
     this.timestralChrXgbReturn  = timestralChrXgbValues.length > 0 ? (timestralChrXgbValues[timestralChrXgbValues.length - 1] - 1) * 100 : 0;
 
-    this.metrics.algo                = this.computeMetrics(defValues);
-    this.metrics.spy                 = this.computeMetrics(spyValues);
-    if (this.hasVwce)                this.metrics.vwce                = this.computeMetrics(vwceValues);
-    if (this.hasCustom)              this.metrics.custom              = this.computeMetrics(custValues);
-    if (this.hasTfm25XgbBase)        this.metrics.tfm25XgbBase        = this.computeMetrics(tfm25XgbBaseValues);
-    if (this.hasTfm3XgbOptuna)       this.metrics.tfm3XgbOptuna       = this.computeMetrics(tfm3XgbOptunaValues);
-    if (timestralXgbValues.length > 0) this.metrics.timestralXgb      = this.computeMetrics(timestralXgbValues);
-    if (timestralChrXgbValues.length > 0) this.metrics.timestralChrXgb = this.computeMetrics(timestralChrXgbValues);
+    const defDates = defaultSeries.map(p => p.date);
+    this.metrics.algo                = this.computeMetrics(defValues, defDates);
+    this.metrics.spy                 = this.computeMetrics(spyValues, spySeries.map(p => p.date));
+    if (this.hasVwce)                this.metrics.vwce                = this.computeMetrics(vwceValues, vwceSeries.map(p => p.date));
+    if (this.hasCustom)              this.metrics.custom              = this.computeMetrics(custValues, customSeries.map(p => p.date));
+    if (this.hasTfm25XgbBase)        this.metrics.tfm25XgbBase        = this.computeMetrics(tfm25XgbBaseValues, tfm25XgbBaseSeries.map((p: any) => p.date));
+    if (this.hasTfm3XgbOptuna)       this.metrics.tfm3XgbOptuna       = this.computeMetrics(tfm3XgbOptunaValues, tfm3XgbOptunaSeries.map((p: any) => p.date));
+    if (timestralXgbValues.length > 0) this.metrics.timestralXgb      = this.computeMetrics(timestralXgbValues, timestralXgbSeries.map((p: any) => p.date));
+    if (timestralChrXgbValues.length > 0) this.metrics.timestralChrXgb = this.computeMetrics(timestralChrXgbValues, timestralChrXgbSeries.map((p: any) => p.date));
 
     // Mappa key → values per il rendering filtrato
     const seriesDataMap: Record<string, number[]> = {
