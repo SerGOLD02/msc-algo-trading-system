@@ -2145,13 +2145,31 @@ export const MOCK_DATA: any = {
         "decay_value": 0.9588,
         "n_trades": 4,
         "is_crisis": true
+      },
+      {
+        "date": "2026-12-14",
+        "portfolio_value": 1.04811,
+        "weekly_return": 0.002427,
+        "regime": 4,
+        "decay_value": 0.9588,
+        "n_trades": 4,
+        "is_crisis": true
+      },
+      {
+        "date": "2026-12-15",
+        "portfolio_value": 1.04865,
+        "weekly_return": 0.000515,
+        "regime": 4,
+        "decay_value": 0.9588,
+        "n_trades": 4,
+        "is_crisis": true
       }
     ],
     "cagr": 0.0517,
     "sharpe": 0.572,
     "max_drawdown": -0.0667,
     "calmar": 0.7745,
-    "total_return": 0.045572,
+    "total_return": 0.04865,
     "n_crisis_weeks": 14,
     "n_normal_weeks": 32,
     "spy_series": [
@@ -3106,6 +3124,14 @@ export const MOCK_DATA: any = {
       {
         "date": "2026-12-11",
         "value": 1.040442
+      },
+      {
+        "date": "2026-12-14",
+        "value": 1.028847
+      },
+      {
+        "date": "2026-12-15",
+        "value": 1.025395
       }
     ],
     "spy_cagr": 0.0458,
@@ -5259,6 +5285,24 @@ export const MOCK_DATA: any = {
         "decay_value": 0.9588,
         "n_trades": 4,
         "is_crisis": true
+      },
+      {
+        "date": "2026-12-14",
+        "portfolio_value": 1.04811,
+        "weekly_return": 0.002427,
+        "regime": 4,
+        "decay_value": 0.9588,
+        "n_trades": 4,
+        "is_crisis": true
+      },
+      {
+        "date": "2026-12-15",
+        "portfolio_value": 1.04865,
+        "weekly_return": 0.000515,
+        "regime": 4,
+        "decay_value": 0.9588,
+        "n_trades": 4,
+        "is_crisis": true
       }
     ],
     "cagr": 0.0517,
@@ -6417,6 +6461,14 @@ export const MOCK_DATA: any = {
       {
         "date": "2026-12-11",
         "value": 1.078666
+      },
+      {
+        "date": "2026-12-14",
+        "value": 1.081284
+      },
+      {
+        "date": "2026-12-15",
+        "value": 1.081841
       }
     ],
     "cagr": 0.0894,
@@ -7378,6 +7430,14 @@ export const MOCK_DATA: any = {
       {
         "date": "2026-12-11",
         "value": 1.107724
+      },
+      {
+        "date": "2026-12-14",
+        "value": 1.110413
+      },
+      {
+        "date": "2026-12-15",
+        "value": 1.110985
       }
     ],
     "cagr": 0.1226,
@@ -8339,6 +8399,14 @@ export const MOCK_DATA: any = {
       {
         "date": "2026-12-11",
         "value": 1.086875
+      },
+      {
+        "date": "2026-12-14",
+        "value": 1.089513
+      },
+      {
+        "date": "2026-12-15",
+        "value": 1.090074
       }
     ],
     "cagr": 0.0987,
@@ -9300,6 +9368,14 @@ export const MOCK_DATA: any = {
       {
         "date": "2026-12-11",
         "value": 1.086875
+      },
+      {
+        "date": "2026-12-14",
+        "value": 1.089513
+      },
+      {
+        "date": "2026-12-15",
+        "value": 1.090074
       }
     ],
     "cagr": 0.0987,
@@ -10261,6 +10337,14 @@ export const MOCK_DATA: any = {
       {
         "date": "2026-12-11",
         "value": 1.08684
+      },
+      {
+        "date": "2026-12-14",
+        "value": 1.089478
+      },
+      {
+        "date": "2026-12-15",
+        "value": 1.090039
       }
     ],
     "cagr": 0.0987,
@@ -17306,6 +17390,14 @@ export const MOCK_DATA: any = {
       {
         "date": "2026-12-11",
         "value": 165.0
+      },
+      {
+        "date": "2026-12-14",
+        "value": 164.52000427246094
+      },
+      {
+        "date": "2026-12-15",
+        "value": 161.94000244140625
       }
     ]
   },
