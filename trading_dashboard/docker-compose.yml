@@ -12,7 +12,7 @@ services:
     environment:
         - PROJECT_ROOT=/app
         - DRIVE_BASE_PATH=/app/models
-    restart: unless-stopped
+    restart: "no"
 
   frontend:
     build: ./frontend
@@ -20,7 +20,7 @@ services:
       - "4200:80"
     depends_on:
       - backend
-    restart: unless-stopped
+    restart: "no"
 
   backend-gpu:
     build: ./backend
@@ -34,7 +34,7 @@ services:
     environment:
       - PROJECT_ROOT=/app
       - DRIVE_BASE_PATH=/app/models
-    restart: unless-stopped
+    restart: "no"
     deploy:
       resources:
         reservations:
