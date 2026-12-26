@@ -2076,8 +2076,8 @@ export const MOCK_DATA: any = {
       },
       {
         "date": "2026-12-02",
-        "portfolio_value": 1.030456,
-        "weekly_return": -0.001059,
+        "portfolio_value": 1.030455,
+        "weekly_return": -0.00106,
         "regime": 4,
         "decay_value": 0.9664,
         "n_trades": 4,
@@ -2086,7 +2086,7 @@ export const MOCK_DATA: any = {
       {
         "date": "2026-12-03",
         "portfolio_value": 1.030183,
-        "weekly_return": -0.000265,
+        "weekly_return": -0.000264,
         "regime": 4,
         "decay_value": 0.9664,
         "n_trades": 4,
@@ -2094,8 +2094,8 @@ export const MOCK_DATA: any = {
       },
       {
         "date": "2026-12-04",
-        "portfolio_value": 1.03569,
-        "weekly_return": -0.004878,
+        "portfolio_value": 1.033975,
+        "weekly_return": -0.006525,
         "regime": 4,
         "decay_value": 0.9664,
         "n_trades": 4,
@@ -2103,7 +2103,7 @@ export const MOCK_DATA: any = {
       },
       {
         "date": "2026-12-07",
-        "portfolio_value": 1.04063,
+        "portfolio_value": 1.038907,
         "weekly_return": 0.00477,
         "regime": 4,
         "decay_value": 0.9588,
@@ -2112,7 +2112,7 @@ export const MOCK_DATA: any = {
       },
       {
         "date": "2026-12-08",
-        "portfolio_value": 1.037818,
+        "portfolio_value": 1.0361,
         "weekly_return": -0.002702,
         "regime": 4,
         "decay_value": 0.9588,
@@ -2121,7 +2121,7 @@ export const MOCK_DATA: any = {
       },
       {
         "date": "2026-12-09",
-        "portfolio_value": 1.035817,
+        "portfolio_value": 1.034102,
         "weekly_return": -0.001928,
         "regime": 4,
         "decay_value": 0.9588,
@@ -2130,7 +2130,7 @@ export const MOCK_DATA: any = {
       },
       {
         "date": "2026-12-10",
-        "portfolio_value": 1.047893,
+        "portfolio_value": 1.046158,
         "weekly_return": 0.011658,
         "regime": 4,
         "decay_value": 0.9588,
@@ -2139,7 +2139,7 @@ export const MOCK_DATA: any = {
       },
       {
         "date": "2026-12-11",
-        "portfolio_value": 1.045572,
+        "portfolio_value": 1.043841,
         "weekly_return": 0.009542,
         "regime": 4,
         "decay_value": 0.9588,
@@ -2148,91 +2148,91 @@ export const MOCK_DATA: any = {
       },
       {
         "date": "2026-12-14",
-        "portfolio_value": 1.034962,
-        "weekly_return": -0.010148,
+        "portfolio_value": 1.033251,
+        "weekly_return": -0.010145,
         "regime": 3,
-        "decay_value": 0.9611,
+        "decay_value": 0.9605,
         "n_trades": 2,
         "is_crisis": false
       },
       {
         "date": "2026-12-15",
-        "portfolio_value": 1.022699,
-        "weekly_return": -0.011849,
+        "portfolio_value": 1.02101,
+        "weekly_return": -0.011847,
         "regime": 3,
-        "decay_value": 0.9611,
+        "decay_value": 0.9605,
         "n_trades": 2,
         "is_crisis": false
       },
       {
         "date": "2026-12-16",
-        "portfolio_value": 1.019658,
-        "weekly_return": -0.002974,
+        "portfolio_value": 1.017976,
+        "weekly_return": -0.002972,
         "regime": 3,
-        "decay_value": 0.9611,
+        "decay_value": 0.9605,
         "n_trades": 2,
         "is_crisis": false
       },
       {
         "date": "2026-12-17",
-        "portfolio_value": 1.026672,
-        "weekly_return": 0.006879,
+        "portfolio_value": 1.024981,
+        "weekly_return": 0.006881,
         "regime": 3,
-        "decay_value": 0.9611,
+        "decay_value": 0.9605,
         "n_trades": 2,
         "is_crisis": false
       },
       {
         "date": "2026-12-18",
-        "portfolio_value": 1.028703,
-        "weekly_return": -0.016133,
+        "portfolio_value": 1.027011,
+        "weekly_return": -0.016123,
         "regime": 3,
-        "decay_value": 0.9611,
+        "decay_value": 0.9605,
         "n_trades": 2,
         "is_crisis": false
       },
       {
         "date": "2026-12-21",
-        "portfolio_value": 1.02863,
-        "weekly_return": -7.1e-05,
+        "portfolio_value": 1.026752,
+        "weekly_return": -0.000252,
         "regime": 3,
-        "decay_value": 0.9611,
+        "decay_value": 0.9605,
         "n_trades": 20,
         "is_crisis": false
       },
       {
         "date": "2026-12-22",
-        "portfolio_value": 1.028423,
-        "weekly_return": -0.000201,
+        "portfolio_value": 1.026124,
+        "weekly_return": -0.000612,
         "regime": 3,
-        "decay_value": 0.9611,
+        "decay_value": 0.9605,
         "n_trades": 20,
         "is_crisis": false
       },
       {
         "date": "2026-12-23",
-        "portfolio_value": 1.033738,
-        "weekly_return": 0.005168,
+        "portfolio_value": 1.032272,
+        "weekly_return": 0.005991,
         "regime": 3,
-        "decay_value": 0.9611,
+        "decay_value": 0.9605,
         "n_trades": 20,
         "is_crisis": false
       },
       {
         "date": "2026-12-24",
-        "portfolio_value": 1.038482,
-        "weekly_return": 0.004589,
+        "portfolio_value": 1.037598,
+        "weekly_return": 0.005159,
         "regime": 3,
-        "decay_value": 0.9611,
+        "decay_value": 0.9605,
         "n_trades": 20,
         "is_crisis": false
       }
     ],
-    "cagr": 0.0318,
-    "sharpe": 0.3714,
+    "cagr": 0.0299,
+    "sharpe": 0.3522,
     "max_drawdown": -0.0667,
-    "calmar": 0.4767,
-    "total_return": 0.038482,
+    "calmar": 0.4486,
+    "total_return": 0.037598,
     "n_crisis_weeks": 14,
     "n_normal_weeks": 33,
     "spy_series": [
@@ -5307,8 +5307,8 @@ export const MOCK_DATA: any = {
       },
       {
         "date": "2026-12-02",
-        "portfolio_value": 1.030456,
-        "weekly_return": -0.001059,
+        "portfolio_value": 1.030455,
+        "weekly_return": -0.00106,
         "regime": 4,
         "decay_value": 0.9875,
         "n_trades": 4,
@@ -5317,7 +5317,7 @@ export const MOCK_DATA: any = {
       {
         "date": "2026-12-03",
         "portfolio_value": 1.030183,
-        "weekly_return": -0.000265,
+        "weekly_return": -0.000264,
         "regime": 4,
         "decay_value": 0.9875,
         "n_trades": 4,
@@ -5325,8 +5325,8 @@ export const MOCK_DATA: any = {
       },
       {
         "date": "2026-12-04",
-        "portfolio_value": 1.03569,
-        "weekly_return": -0.004878,
+        "portfolio_value": 1.033975,
+        "weekly_return": -0.006525,
         "regime": 4,
         "decay_value": 0.9664,
         "n_trades": 4,
@@ -5334,7 +5334,7 @@ export const MOCK_DATA: any = {
       },
       {
         "date": "2026-12-07",
-        "portfolio_value": 1.04063,
+        "portfolio_value": 1.038907,
         "weekly_return": 0.00477,
         "regime": 4,
         "decay_value": 0.9664,
@@ -5343,7 +5343,7 @@ export const MOCK_DATA: any = {
       },
       {
         "date": "2026-12-08",
-        "portfolio_value": 1.037818,
+        "portfolio_value": 1.0361,
         "weekly_return": -0.002702,
         "regime": 4,
         "decay_value": 0.9664,
@@ -5352,7 +5352,7 @@ export const MOCK_DATA: any = {
       },
       {
         "date": "2026-12-09",
-        "portfolio_value": 1.035817,
+        "portfolio_value": 1.034102,
         "weekly_return": -0.001928,
         "regime": 4,
         "decay_value": 0.9664,
@@ -5361,7 +5361,7 @@ export const MOCK_DATA: any = {
       },
       {
         "date": "2026-12-10",
-        "portfolio_value": 1.047893,
+        "portfolio_value": 1.046158,
         "weekly_return": 0.011658,
         "regime": 4,
         "decay_value": 0.9664,
@@ -5370,7 +5370,7 @@ export const MOCK_DATA: any = {
       },
       {
         "date": "2026-12-11",
-        "portfolio_value": 1.045572,
+        "portfolio_value": 1.043841,
         "weekly_return": 0.009542,
         "regime": 4,
         "decay_value": 0.9588,
@@ -5379,8 +5379,8 @@ export const MOCK_DATA: any = {
       },
       {
         "date": "2026-12-14",
-        "portfolio_value": 1.034962,
-        "weekly_return": -0.010148,
+        "portfolio_value": 1.033251,
+        "weekly_return": -0.010145,
         "regime": 4,
         "decay_value": 0.9588,
         "n_trades": 4,
@@ -5388,8 +5388,8 @@ export const MOCK_DATA: any = {
       },
       {
         "date": "2026-12-15",
-        "portfolio_value": 1.022699,
-        "weekly_return": -0.011849,
+        "portfolio_value": 1.02101,
+        "weekly_return": -0.011847,
         "regime": 4,
         "decay_value": 0.9588,
         "n_trades": 4,
@@ -5397,8 +5397,8 @@ export const MOCK_DATA: any = {
       },
       {
         "date": "2026-12-16",
-        "portfolio_value": 1.019658,
-        "weekly_return": -0.002974,
+        "portfolio_value": 1.017976,
+        "weekly_return": -0.002972,
         "regime": 4,
         "decay_value": 0.9588,
         "n_trades": 4,
@@ -5406,8 +5406,8 @@ export const MOCK_DATA: any = {
       },
       {
         "date": "2026-12-17",
-        "portfolio_value": 1.026672,
-        "weekly_return": 0.006879,
+        "portfolio_value": 1.024981,
+        "weekly_return": 0.006881,
         "regime": 4,
         "decay_value": 0.9588,
         "n_trades": 4,
@@ -5415,55 +5415,55 @@ export const MOCK_DATA: any = {
       },
       {
         "date": "2026-12-18",
-        "portfolio_value": 1.028703,
-        "weekly_return": -0.016133,
+        "portfolio_value": 1.027011,
+        "weekly_return": -0.016123,
         "regime": 3,
-        "decay_value": 0.9611,
+        "decay_value": 0.9605,
         "n_trades": 2,
         "is_crisis": false
       },
       {
         "date": "2026-12-21",
-        "portfolio_value": 1.02863,
-        "weekly_return": -7.1e-05,
+        "portfolio_value": 1.026752,
+        "weekly_return": -0.000252,
         "regime": 3,
-        "decay_value": 0.9611,
+        "decay_value": 0.9605,
         "n_trades": 2,
         "is_crisis": false
       },
       {
         "date": "2026-12-22",
-        "portfolio_value": 1.028423,
-        "weekly_return": -0.000201,
+        "portfolio_value": 1.026124,
+        "weekly_return": -0.000612,
         "regime": 3,
-        "decay_value": 0.9611,
+        "decay_value": 0.9605,
         "n_trades": 2,
         "is_crisis": false
       },
       {
         "date": "2026-12-23",
-        "portfolio_value": 1.033738,
-        "weekly_return": 0.005168,
+        "portfolio_value": 1.032272,
+        "weekly_return": 0.005991,
         "regime": 3,
-        "decay_value": 0.9611,
+        "decay_value": 0.9605,
         "n_trades": 2,
         "is_crisis": false
       },
       {
         "date": "2026-12-24",
-        "portfolio_value": 1.038482,
-        "weekly_return": 0.004589,
+        "portfolio_value": 1.037598,
+        "weekly_return": 0.005159,
         "regime": 3,
-        "decay_value": 0.9611,
+        "decay_value": 0.9605,
         "n_trades": 2,
         "is_crisis": false
       }
     ],
-    "cagr": 0.0318,
-    "sharpe": 0.3714,
+    "cagr": 0.0299,
+    "sharpe": 0.3522,
     "max_drawdown": -0.0667,
-    "calmar": 0.4767,
-    "total_return": 0.0287,
+    "calmar": 0.4486,
+    "total_return": 0.027,
     "n_crisis_weeks": 14,
     "n_normal_weeks": 33,
     "spy_series": [
@@ -5674,994 +5674,994 @@ export const MOCK_DATA: any = {
       },
       {
         "date": "2026-01-05",
-        "value": 1.004998
+        "value": 1.004996
       },
       {
         "date": "2026-01-06",
-        "value": 1.007182
+        "value": 1.007179
       },
       {
         "date": "2026-01-07",
-        "value": 1.010093
+        "value": 1.010087
       },
       {
         "date": "2026-01-08",
-        "value": 1.009463
+        "value": 1.009455
       },
       {
         "date": "2026-01-09",
-        "value": 1.015278
+        "value": 1.015269
       },
       {
         "date": "2026-01-12",
-        "value": 1.015489
+        "value": 1.015394
       },
       {
         "date": "2026-01-13",
-        "value": 1.019094
+        "value": 1.018915
       },
       {
         "date": "2026-01-14",
-        "value": 1.023067
+        "value": 1.022802
       },
       {
         "date": "2026-01-15",
-        "value": 1.023186
+        "value": 1.022835
       },
       {
         "date": "2026-01-16",
-        "value": 1.021653
+        "value": 1.021217
       },
       {
         "date": "2026-01-20",
-        "value": 1.014627
+        "value": 1.014194
       },
       {
         "date": "2026-01-21",
-        "value": 1.01989
+        "value": 1.019455
       },
       {
         "date": "2026-01-22",
-        "value": 1.020995
+        "value": 1.020559
       },
       {
         "date": "2026-01-23",
-        "value": 1.020807
+        "value": 1.020371
       },
       {
         "date": "2026-01-26",
-        "value": 1.025164
+        "value": 1.024726
       },
       {
         "date": "2026-01-27",
-        "value": 1.028425
+        "value": 1.027986
       },
       {
         "date": "2026-01-28",
-        "value": 1.027495
+        "value": 1.027056
       },
       {
         "date": "2026-01-29",
-        "value": 1.024624
+        "value": 1.024187
       },
       {
         "date": "2026-01-30",
-        "value": 1.020732
+        "value": 1.020296
       },
       {
         "date": "2026-02-02",
-        "value": 1.021373
+        "value": 1.020936
       },
       {
         "date": "2026-02-03",
-        "value": 1.023422
+        "value": 1.022985
       },
       {
         "date": "2026-02-04",
-        "value": 1.02371
+        "value": 1.023274
       },
       {
         "date": "2026-02-05",
-        "value": 1.030207
+        "value": 1.029768
       },
       {
         "date": "2026-02-06",
-        "value": 1.032349
+        "value": 1.031909
       },
       {
         "date": "2026-02-09",
-        "value": 1.029386
+        "value": 1.028948
       },
       {
         "date": "2026-02-10",
-        "value": 1.028851
+        "value": 1.028413
       },
       {
         "date": "2026-02-11",
-        "value": 1.024768
+        "value": 1.024331
       },
       {
         "date": "2026-02-12",
-        "value": 1.026661
+        "value": 1.026223
       },
       {
         "date": "2026-02-13",
-        "value": 1.027153
+        "value": 1.026715
       },
       {
         "date": "2026-02-17",
-        "value": 1.029069
+        "value": 1.028611
       },
       {
         "date": "2026-02-18",
-        "value": 1.030985
+        "value": 1.030507
       },
       {
         "date": "2026-02-19",
-        "value": 1.032901
+        "value": 1.032404
       },
       {
         "date": "2026-02-20",
-        "value": 1.034817
+        "value": 1.0343
       },
       {
         "date": "2026-02-23",
-        "value": 1.038807
+        "value": 1.038288
       },
       {
         "date": "2026-02-24",
-        "value": 1.035622
+        "value": 1.035105
       },
       {
         "date": "2026-02-25",
-        "value": 1.032244
+        "value": 1.031728
       },
       {
         "date": "2026-02-26",
-        "value": 1.03341
+        "value": 1.032894
       },
       {
         "date": "2026-02-27",
-        "value": 1.036802
+        "value": 1.036284
       },
       {
         "date": "2026-03-02",
-        "value": 1.036951
+        "value": 1.036433
       },
       {
         "date": "2026-03-03",
-        "value": 1.041226
+        "value": 1.040706
       },
       {
         "date": "2026-03-04",
-        "value": 1.037796
+        "value": 1.037277
       },
       {
         "date": "2026-03-05",
-        "value": 1.042589
+        "value": 1.042068
       },
       {
         "date": "2026-03-06",
-        "value": 1.052968
+        "value": 1.052442
       },
       {
         "date": "2026-03-09",
-        "value": 1.046282
+        "value": 1.045759
       },
       {
         "date": "2026-03-10",
-        "value": 1.048739
+        "value": 1.048215
       },
       {
         "date": "2026-03-11",
-        "value": 1.046682
+        "value": 1.046159
       },
       {
         "date": "2026-03-12",
-        "value": 1.052755
+        "value": 1.052229
       },
       {
         "date": "2026-03-13",
-        "value": 1.054538
+        "value": 1.054011
       },
       {
         "date": "2026-03-16",
-        "value": 1.04892
+        "value": 1.048396
       },
       {
         "date": "2026-03-17",
-        "value": 1.04752
+        "value": 1.046997
       },
       {
         "date": "2026-03-18",
-        "value": 1.054074
+        "value": 1.053547
       },
       {
         "date": "2026-03-19",
-        "value": 1.052563
+        "value": 1.052038
       },
       {
         "date": "2026-03-20",
-        "value": 1.05917
+        "value": 1.058641
       },
       {
         "date": "2026-03-23",
-        "value": 1.054108
+        "value": 1.053582
       },
       {
         "date": "2026-03-24",
-        "value": 1.055413
+        "value": 1.054886
       },
       {
         "date": "2026-03-25",
-        "value": 1.053228
+        "value": 1.052702
       },
       {
         "date": "2026-03-26",
-        "value": 1.059795
+        "value": 1.059266
       },
       {
         "date": "2026-03-27",
-        "value": 1.066861
+        "value": 1.066328
       },
       {
         "date": "2026-03-30",
-        "value": 1.067773
+        "value": 1.06724
       },
       {
         "date": "2026-03-31",
-        "value": 1.057631
+        "value": 1.057103
       },
       {
         "date": "2026-04-01",
-        "value": 1.055196
+        "value": 1.054669
       },
       {
         "date": "2026-04-02",
-        "value": 1.054818
+        "value": 1.054291
       },
       {
         "date": "2026-04-06",
-        "value": 1.052879
+        "value": 1.052353
       },
       {
         "date": "2026-04-07",
-        "value": 1.054355
+        "value": 1.053828
       },
       {
         "date": "2026-04-08",
-        "value": 1.045425
+        "value": 1.044902
       },
       {
         "date": "2026-04-09",
-        "value": 1.042978
+        "value": 1.042456
       },
       {
         "date": "2026-04-10",
-        "value": 1.043645
+        "value": 1.043123
       },
       {
         "date": "2026-04-13",
-        "value": 1.039819
+        "value": 1.039299
       },
       {
         "date": "2026-04-14",
-        "value": 1.03677
+        "value": 1.036252
       },
       {
         "date": "2026-04-15",
-        "value": 1.035882
+        "value": 1.035364
       },
       {
         "date": "2026-04-16",
-        "value": 1.035307
+        "value": 1.03479
       },
       {
         "date": "2026-04-17",
-        "value": 1.032486
+        "value": 1.03197
       },
       {
         "date": "2026-04-20",
-        "value": 1.03337
+        "value": 1.032854
       },
       {
         "date": "2026-04-21",
-        "value": 1.035332
+        "value": 1.034815
       },
       {
         "date": "2026-04-22",
-        "value": 1.032963
+        "value": 1.032446
       },
       {
         "date": "2026-04-23",
-        "value": 1.03358
+        "value": 1.033063
       },
       {
         "date": "2026-04-24",
-        "value": 1.032487
+        "value": 1.031971
       },
       {
         "date": "2026-04-27",
-        "value": 1.030652
+        "value": 1.030137
       },
       {
         "date": "2026-04-28",
-        "value": 1.032209
+        "value": 1.031693
       },
       {
         "date": "2026-04-29",
-        "value": 1.027548
+        "value": 1.027035
       },
       {
         "date": "2026-04-30",
-        "value": 1.029764
+        "value": 1.02925
       },
       {
         "date": "2026-05-01",
-        "value": 1.032505
+        "value": 1.031989
       },
       {
         "date": "2026-05-04",
-        "value": 1.029952
+        "value": 1.029437
       },
       {
         "date": "2026-05-05",
-        "value": 1.034529
+        "value": 1.034012
       },
       {
         "date": "2026-05-06",
-        "value": 1.040437
+        "value": 1.039918
       },
       {
         "date": "2026-05-07",
-        "value": 1.036933
+        "value": 1.036416
       },
       {
         "date": "2026-05-08",
-        "value": 1.042081
+        "value": 1.041561
       },
       {
         "date": "2026-05-11",
-        "value": 1.040578
+        "value": 1.040059
       },
       {
         "date": "2026-05-12",
-        "value": 1.038121
+        "value": 1.037603
       },
       {
         "date": "2026-05-13",
-        "value": 1.039768
+        "value": 1.039249
       },
       {
         "date": "2026-05-14",
-        "value": 1.040174
+        "value": 1.039654
       },
       {
         "date": "2026-05-15",
-        "value": 1.034663
+        "value": 1.034146
       },
       {
         "date": "2026-05-18",
-        "value": 1.034122
+        "value": 1.033605
       },
       {
         "date": "2026-05-19",
-        "value": 1.03032
+        "value": 1.029805
       },
       {
         "date": "2026-05-20",
-        "value": 1.039659
+        "value": 1.03914
       },
       {
         "date": "2026-05-21",
-        "value": 1.043147
+        "value": 1.042626
       },
       {
         "date": "2026-05-22",
-        "value": 1.046443
+        "value": 1.045921
       },
       {
         "date": "2026-05-26",
-        "value": 1.049827
+        "value": 1.049303
       },
       {
         "date": "2026-05-27",
-        "value": 1.050701
+        "value": 1.050176
       },
       {
         "date": "2026-05-28",
-        "value": 1.053313
-      },
-      {
-        "date": "2026-05-29",
-        "value": 1.053704
-      },
-      {
-        "date": "2026-06-01",
-        "value": 1.053238
-      },
-      {
-        "date": "2026-06-02",
-        "value": 1.052839
-      },
-      {
-        "date": "2026-06-03",
-        "value": 1.049636
-      },
-      {
-        "date": "2026-06-04",
-        "value": 1.051559
-      },
-      {
-        "date": "2026-06-05",
-        "value": 1.04468
-      },
-      {
-        "date": "2026-06-08",
-        "value": 1.043693
-      },
-      {
-        "date": "2026-06-09",
-        "value": 1.047149
-      },
-      {
-        "date": "2026-06-10",
-        "value": 1.04481
-      },
-      {
-        "date": "2026-06-11",
-        "value": 1.053771
-      },
-      {
-        "date": "2026-06-12",
-        "value": 1.05317
-      },
-      {
-        "date": "2026-06-15",
-        "value": 1.052736
-      },
-      {
-        "date": "2026-06-16",
-        "value": 1.053751
-      },
-      {
-        "date": "2026-06-17",
-        "value": 1.050129
-      },
-      {
-        "date": "2026-06-18",
         "value": 1.052787
       },
       {
+        "date": "2026-05-29",
+        "value": 1.053177
+      },
+      {
+        "date": "2026-06-01",
+        "value": 1.052711
+      },
+      {
+        "date": "2026-06-02",
+        "value": 1.052313
+      },
+      {
+        "date": "2026-06-03",
+        "value": 1.049111
+      },
+      {
+        "date": "2026-06-04",
+        "value": 1.051033
+      },
+      {
+        "date": "2026-06-05",
+        "value": 1.044158
+      },
+      {
+        "date": "2026-06-08",
+        "value": 1.043172
+      },
+      {
+        "date": "2026-06-09",
+        "value": 1.046626
+      },
+      {
+        "date": "2026-06-10",
+        "value": 1.044288
+      },
+      {
+        "date": "2026-06-11",
+        "value": 1.053244
+      },
+      {
+        "date": "2026-06-12",
+        "value": 1.052644
+      },
+      {
+        "date": "2026-06-15",
+        "value": 1.05221
+      },
+      {
+        "date": "2026-06-16",
+        "value": 1.053225
+      },
+      {
+        "date": "2026-06-17",
+        "value": 1.049605
+      },
+      {
+        "date": "2026-06-18",
+        "value": 1.052261
+      },
+      {
         "date": "2026-06-22",
-        "value": 1.049745
+        "value": 1.04922
       },
       {
         "date": "2026-06-23",
-        "value": 1.05076
+        "value": 1.050235
       },
       {
         "date": "2026-06-24",
-        "value": 1.05535
+        "value": 1.054822
       },
       {
         "date": "2026-06-25",
-        "value": 1.055979
+        "value": 1.055451
       },
       {
         "date": "2026-06-26",
-        "value": 1.055738
+        "value": 1.05521
       },
       {
         "date": "2026-06-29",
-        "value": 1.061581
+        "value": 1.06105
       },
       {
         "date": "2026-06-30",
-        "value": 1.059421
+        "value": 1.058891
       },
       {
         "date": "2026-07-01",
-        "value": 1.061129
+        "value": 1.060599
       },
       {
         "date": "2026-07-02",
-        "value": 1.066785
+        "value": 1.066252
       },
       {
         "date": "2026-07-06",
-        "value": 1.07099
+        "value": 1.070454
       },
       {
         "date": "2026-07-07",
-        "value": 1.067261
+        "value": 1.066727
       },
       {
         "date": "2026-07-08",
-        "value": 1.069143
+        "value": 1.068609
       },
       {
         "date": "2026-07-09",
-        "value": 1.073445
+        "value": 1.072908
       },
       {
         "date": "2026-07-10",
-        "value": 1.07494
+        "value": 1.074403
       },
       {
         "date": "2026-07-13",
-        "value": 1.068421
+        "value": 1.067887
       },
       {
         "date": "2026-07-14",
-        "value": 1.06879
+        "value": 1.068256
       },
       {
         "date": "2026-07-15",
-        "value": 1.068815
+        "value": 1.068281
       },
       {
         "date": "2026-07-16",
-        "value": 1.065511
+        "value": 1.064978
       },
       {
         "date": "2026-07-17",
-        "value": 1.064273
+        "value": 1.063741
       },
       {
         "date": "2026-07-20",
-        "value": 1.06169
+        "value": 1.061159
       },
       {
         "date": "2026-07-21",
-        "value": 1.059901
+        "value": 1.059371
       },
       {
         "date": "2026-07-22",
-        "value": 1.058338
+        "value": 1.057809
       },
       {
         "date": "2026-07-23",
-        "value": 1.056322
+        "value": 1.055795
       },
       {
         "date": "2026-07-24",
-        "value": 1.059183
+        "value": 1.058654
       },
       {
         "date": "2026-07-27",
-        "value": 1.062902
+        "value": 1.062371
       },
       {
         "date": "2026-07-28",
-        "value": 1.066963
+        "value": 1.06643
       },
       {
         "date": "2026-07-29",
-        "value": 1.063395
+        "value": 1.062864
       },
       {
         "date": "2026-07-30",
-        "value": 1.064723
+        "value": 1.064191
       },
       {
         "date": "2026-07-31",
-        "value": 1.062636
+        "value": 1.062105
       },
       {
         "date": "2026-08-03",
-        "value": 1.068872
+        "value": 1.068338
       },
       {
         "date": "2026-08-04",
-        "value": 1.077884
+        "value": 1.077346
       },
       {
         "date": "2026-08-05",
-        "value": 1.082651
+        "value": 1.082111
       },
       {
         "date": "2026-08-06",
-        "value": 1.082601
+        "value": 1.08206
       },
       {
         "date": "2026-08-07",
-        "value": 1.089204
+        "value": 1.08866
       },
       {
         "date": "2026-08-10",
-        "value": 1.085339
+        "value": 1.084797
       },
       {
         "date": "2026-08-11",
-        "value": 1.087552
+        "value": 1.087009
       },
       {
         "date": "2026-08-12",
-        "value": 1.089532
+        "value": 1.088988
       },
       {
         "date": "2026-08-13",
-        "value": 1.094435
+        "value": 1.093888
       },
       {
         "date": "2026-08-14",
-        "value": 1.092323
+        "value": 1.091777
       },
       {
         "date": "2026-08-17",
-        "value": 1.089946
+        "value": 1.089401
       },
       {
         "date": "2026-08-18",
-        "value": 1.090974
+        "value": 1.090428
       },
       {
         "date": "2026-08-19",
-        "value": 1.096228
+        "value": 1.09568
       },
       {
         "date": "2026-08-20",
-        "value": 1.091737
+        "value": 1.091192
       },
       {
         "date": "2026-08-21",
-        "value": 1.089595
+        "value": 1.089051
       },
       {
         "date": "2026-08-24",
-        "value": 1.091642
+        "value": 1.091097
       },
       {
         "date": "2026-08-25",
-        "value": 1.097328
+        "value": 1.096779
       },
       {
         "date": "2026-08-26",
-        "value": 1.094914
+        "value": 1.094366
       },
       {
         "date": "2026-08-27",
-        "value": 1.093673
+        "value": 1.093126
       },
       {
         "date": "2026-08-28",
-        "value": 1.089029
+        "value": 1.088484
       },
       {
         "date": "2026-08-31",
-        "value": 1.087659
+        "value": 1.087115
       },
       {
         "date": "2026-09-01",
-        "value": 1.082108
+        "value": 1.081567
       },
       {
         "date": "2026-09-02",
-        "value": 1.083509
+        "value": 1.082966
       },
       {
         "date": "2026-09-03",
-        "value": 1.085115
+        "value": 1.084572
       },
       {
         "date": "2026-09-04",
-        "value": 1.084973
+        "value": 1.08443
       },
       {
         "date": "2026-09-08",
-        "value": 1.083373
+        "value": 1.082831
       },
       {
         "date": "2026-09-09",
-        "value": 1.080025
+        "value": 1.079485
       },
       {
         "date": "2026-09-10",
-        "value": 1.068654
+        "value": 1.06812
       },
       {
         "date": "2026-09-11",
-        "value": 1.066643
+        "value": 1.06611
       },
       {
         "date": "2026-09-14",
-        "value": 1.06414
+        "value": 1.063609
       },
       {
         "date": "2026-09-15",
-        "value": 1.061638
+        "value": 1.061107
       },
       {
         "date": "2026-09-16",
-        "value": 1.061078
+        "value": 1.060548
       },
       {
         "date": "2026-09-17",
-        "value": 1.06604
+        "value": 1.065507
       },
       {
         "date": "2026-09-18",
-        "value": 1.059038
+        "value": 1.058509
       },
       {
         "date": "2026-09-21",
-        "value": 1.060839
+        "value": 1.060322
       },
       {
         "date": "2026-09-22",
-        "value": 1.063262
+        "value": 1.062757
       },
       {
         "date": "2026-09-23",
-        "value": 1.0536
+        "value": 1.053112
       },
       {
         "date": "2026-09-24",
-        "value": 1.04857
+        "value": 1.048097
       },
       {
         "date": "2026-09-25",
-        "value": 1.051598
+        "value": 1.051136
       },
       {
         "date": "2026-09-28",
-        "value": 1.043375
+        "value": 1.04296
       },
       {
         "date": "2026-09-29",
-        "value": 1.042081
+        "value": 1.04171
       },
       {
         "date": "2026-09-30",
-        "value": 1.039055
+        "value": 1.038728
       },
       {
         "date": "2026-10-01",
-        "value": 1.041329
+        "value": 1.041044
       },
       {
         "date": "2026-10-02",
-        "value": 1.0386
+        "value": 1.038359
       },
       {
         "date": "2026-10-05",
-        "value": 1.03772
+        "value": 1.037479
       },
       {
         "date": "2026-10-06",
-        "value": 1.040805
+        "value": 1.040563
       },
       {
         "date": "2026-10-07",
-        "value": 1.041208
+        "value": 1.040965
       },
       {
         "date": "2026-10-08",
-        "value": 1.045809
+        "value": 1.045565
       },
       {
         "date": "2026-10-09",
-        "value": 1.045862
+        "value": 1.045618
       },
       {
         "date": "2026-10-12",
-        "value": 1.043588
+        "value": 1.043396
       },
       {
         "date": "2026-10-13",
-        "value": 1.04225
+        "value": 1.042109
       },
       {
         "date": "2026-10-14",
-        "value": 1.041614
+        "value": 1.041525
       },
       {
         "date": "2026-10-15",
-        "value": 1.046477
+        "value": 1.046437
       },
       {
         "date": "2026-10-16",
-        "value": 1.044671
+        "value": 1.044683
       },
       {
         "date": "2026-10-19",
-        "value": 1.040214
+        "value": 1.04035
       },
       {
         "date": "2026-10-20",
-        "value": 1.04165
+        "value": 1.04191
       },
       {
         "date": "2026-10-21",
-        "value": 1.04089
+        "value": 1.041275
       },
       {
         "date": "2026-10-22",
-        "value": 1.051569
+        "value": 1.052078
       },
       {
         "date": "2026-10-23",
-        "value": 1.045742
+        "value": 1.046375
       },
       {
         "date": "2026-10-26",
-        "value": 1.047874
+        "value": 1.04851
       },
       {
         "date": "2026-10-27",
-        "value": 1.051113
+        "value": 1.051754
       },
       {
         "date": "2026-10-28",
-        "value": 1.049217
+        "value": 1.049858
       },
       {
         "date": "2026-10-29",
-        "value": 1.051148
+        "value": 1.051792
       },
       {
         "date": "2026-10-30",
-        "value": 1.052071
+        "value": 1.052718
       },
       {
         "date": "2026-11-02",
-        "value": 1.053185
+        "value": 1.053832
       },
       {
         "date": "2026-11-03",
-        "value": 1.051712
+        "value": 1.052359
       },
       {
         "date": "2026-11-04",
-        "value": 1.044592
+        "value": 1.045234
       },
       {
         "date": "2026-11-05",
-        "value": 1.066449
+        "value": 1.067105
       },
       {
         "date": "2026-11-06",
-        "value": 1.064671
+        "value": 1.065326
       },
       {
         "date": "2026-11-09",
-        "value": 1.052768
+        "value": 1.053416
       },
       {
         "date": "2026-11-10",
-        "value": 1.053518
+        "value": 1.054166
       },
       {
         "date": "2026-11-11",
-        "value": 1.04807
+        "value": 1.048715
       },
       {
         "date": "2026-11-12",
-        "value": 1.05077
+        "value": 1.051416
       },
       {
         "date": "2026-11-13",
-        "value": 1.052908
+        "value": 1.053556
       },
       {
         "date": "2026-11-16",
-        "value": 1.060913
+        "value": 1.061566
       },
       {
         "date": "2026-11-17",
-        "value": 1.066919
+        "value": 1.067575
       },
       {
         "date": "2026-11-18",
-        "value": 1.064856
+        "value": 1.065511
       },
       {
         "date": "2026-11-19",
-        "value": 1.075669
+        "value": 1.076331
       },
       {
         "date": "2026-11-20",
-        "value": 1.091215
+        "value": 1.091886
       },
       {
         "date": "2026-11-23",
-        "value": 1.076147
+        "value": 1.076809
       },
       {
         "date": "2026-11-24",
-        "value": 1.076497
+        "value": 1.077159
       },
       {
         "date": "2026-11-25",
-        "value": 1.078795
+        "value": 1.079459
       },
       {
         "date": "2026-11-27",
-        "value": 1.071897
+        "value": 1.072557
       },
       {
         "date": "2026-11-30",
-        "value": 1.067991
+        "value": 1.068648
       },
       {
         "date": "2026-12-01",
-        "value": 1.062403
+        "value": 1.063057
       },
       {
         "date": "2026-12-02",
-        "value": 1.061278
+        "value": 1.061931
       },
       {
         "date": "2026-12-03",
-        "value": 1.060997
+        "value": 1.06165
       },
       {
         "date": "2026-12-04",
-        "value": 1.066669
+        "value": 1.065558
       },
       {
         "date": "2026-12-07",
-        "value": 1.071757
+        "value": 1.070641
       },
       {
         "date": "2026-12-08",
-        "value": 1.068861
+        "value": 1.067748
       },
       {
         "date": "2026-12-09",
-        "value": 1.066799
+        "value": 1.065688
       },
       {
         "date": "2026-12-10",
-        "value": 1.079236
+        "value": 1.078113
       },
       {
         "date": "2026-12-11",
-        "value": 1.076846
+        "value": 1.075725
       },
       {
         "date": "2026-12-14",
-        "value": 1.072078
+        "value": 1.070959
       },
       {
         "date": "2026-12-15",
-        "value": 1.065607
+        "value": 1.064493
       },
       {
         "date": "2026-12-16",
-        "value": 1.068635
+        "value": 1.067514
       },
       {
         "date": "2026-12-17",
-        "value": 1.082018
+        "value": 1.080881
       },
       {
         "date": "2026-12-18",
-        "value": 1.090269
+        "value": 1.089121
       },
       {
         "date": "2026-12-21",
-        "value": 1.090192
+        "value": 1.088846
       },
       {
         "date": "2026-12-22",
-        "value": 1.089972
+        "value": 1.08818
       },
       {
         "date": "2026-12-23",
-        "value": 1.095605
+        "value": 1.0947
       },
       {
         "date": "2026-12-24",
-        "value": 1.100633
+        "value": 1.100348
       }
     ],
-    "cagr": 0.1003,
-    "sharpe": 1.2418,
-    "max_drawdown": -0.0492,
-    "calmar": 2.0401,
-    "total_return": 0.0903
+    "cagr": 0.0991,
+    "sharpe": 1.226,
+    "max_drawdown": -0.0489,
+    "calmar": 2.0246,
+    "total_return": 0.0891
   },
   "tfm25XgbBaseBacktest": {
     "series": [
@@ -6671,355 +6671,355 @@ export const MOCK_DATA: any = {
       },
       {
         "date": "2026-01-05",
-        "value": 1.00491
+        "value": 1.004929
       },
       {
         "date": "2026-01-06",
-        "value": 1.007006
+        "value": 1.007044
       },
       {
         "date": "2026-01-07",
-        "value": 1.009828
+        "value": 1.009885
       },
       {
         "date": "2026-01-08",
-        "value": 1.00911
+        "value": 1.009186
       },
       {
         "date": "2026-01-09",
-        "value": 1.014837
+        "value": 1.014932
       },
       {
         "date": "2026-01-12",
-        "value": 1.015012
+        "value": 1.015107
       },
       {
         "date": "2026-01-13",
-        "value": 1.018581
+        "value": 1.018676
       },
       {
         "date": "2026-01-14",
-        "value": 1.022517
+        "value": 1.022612
       },
       {
         "date": "2026-01-15",
-        "value": 1.022601
+        "value": 1.022696
       },
       {
         "date": "2026-01-16",
-        "value": 1.021033
+        "value": 1.021128
       },
       {
         "date": "2026-01-20",
-        "value": 1.013735
+        "value": 1.013808
       },
       {
         "date": "2026-01-21",
-        "value": 1.018719
+        "value": 1.01877
       },
       {
         "date": "2026-01-22",
-        "value": 1.019547
+        "value": 1.019577
       },
       {
         "date": "2026-01-23",
-        "value": 1.019083
+        "value": 1.019091
       },
       {
         "date": "2026-01-26",
-        "value": 1.023798
+        "value": 1.023806
       },
       {
         "date": "2026-01-27",
-        "value": 1.027418
+        "value": 1.027427
       },
       {
         "date": "2026-01-28",
-        "value": 1.026855
+        "value": 1.026863
       },
       {
         "date": "2026-01-29",
-        "value": 1.024354
+        "value": 1.024362
       },
       {
         "date": "2026-01-30",
-        "value": 1.020833
+        "value": 1.020841
       },
       {
         "date": "2026-02-02",
-        "value": 1.020608
+        "value": 1.020615
       },
       {
         "date": "2026-02-03",
-        "value": 1.021791
+        "value": 1.021797
       },
       {
         "date": "2026-02-04",
-        "value": 1.021214
+        "value": 1.021219
       },
       {
         "date": "2026-02-05",
-        "value": 1.026846
+        "value": 1.02685
       },
       {
         "date": "2026-02-06",
-        "value": 1.028122
+        "value": 1.028125
       },
       {
         "date": "2026-02-09",
-        "value": 1.028463
+        "value": 1.028466
       },
       {
         "date": "2026-02-10",
-        "value": 1.031221
+        "value": 1.031224
       },
       {
         "date": "2026-02-11",
-        "value": 1.030446
+        "value": 1.030449
       },
       {
         "date": "2026-02-12",
-        "value": 1.035623
+        "value": 1.035626
       },
       {
         "date": "2026-02-13",
-        "value": 1.039404
+        "value": 1.039407
       },
       {
         "date": "2026-02-17",
-        "value": 1.039427
+        "value": 1.03943
       },
       {
         "date": "2026-02-18",
-        "value": 1.039451
+        "value": 1.039454
       },
       {
         "date": "2026-02-19",
-        "value": 1.039475
+        "value": 1.039478
       },
       {
         "date": "2026-02-20",
-        "value": 1.039498
+        "value": 1.039501
       },
       {
         "date": "2026-02-23",
-        "value": 1.043506
+        "value": 1.043509
       },
       {
         "date": "2026-02-24",
-        "value": 1.040307
+        "value": 1.04031
       },
       {
         "date": "2026-02-25",
-        "value": 1.036913
+        "value": 1.036916
       },
       {
         "date": "2026-02-26",
-        "value": 1.038085
+        "value": 1.038088
       },
       {
         "date": "2026-02-27",
-        "value": 1.041492
+        "value": 1.041495
       },
       {
         "date": "2026-03-02",
-        "value": 1.041641
+        "value": 1.041644
       },
       {
         "date": "2026-03-03",
-        "value": 1.045936
+        "value": 1.045939
       },
       {
         "date": "2026-03-04",
-        "value": 1.04249
+        "value": 1.042493
       },
       {
         "date": "2026-03-05",
-        "value": 1.047305
+        "value": 1.047308
       },
       {
         "date": "2026-03-06",
-        "value": 1.057731
+        "value": 1.057734
       },
       {
         "date": "2026-03-09",
-        "value": 1.051015
+        "value": 1.051018
       },
       {
         "date": "2026-03-10",
-        "value": 1.053483
+        "value": 1.053486
       },
       {
         "date": "2026-03-11",
-        "value": 1.051416
+        "value": 1.05142
       },
       {
         "date": "2026-03-12",
-        "value": 1.057517
+        "value": 1.05752
       },
       {
         "date": "2026-03-13",
-        "value": 1.059308
+        "value": 1.059312
       },
       {
         "date": "2026-03-16",
-        "value": 1.053665
+        "value": 1.053669
       },
       {
         "date": "2026-03-17",
-        "value": 1.052259
+        "value": 1.052262
       },
       {
         "date": "2026-03-18",
-        "value": 1.058842
+        "value": 1.058845
       },
       {
         "date": "2026-03-19",
-        "value": 1.057325
+        "value": 1.057328
       },
       {
         "date": "2026-03-20",
-        "value": 1.063961
+        "value": 1.063964
       },
       {
         "date": "2026-03-23",
-        "value": 1.058876
+        "value": 1.058879
       },
       {
         "date": "2026-03-24",
-        "value": 1.060187
+        "value": 1.06019
       },
       {
         "date": "2026-03-25",
-        "value": 1.057992
+        "value": 1.057995
       },
       {
         "date": "2026-03-26",
-        "value": 1.064589
+        "value": 1.064592
       },
       {
         "date": "2026-03-27",
-        "value": 1.071687
+        "value": 1.07169
       },
       {
         "date": "2026-03-30",
-        "value": 1.072603
+        "value": 1.072606
       },
       {
         "date": "2026-03-31",
-        "value": 1.062415
+        "value": 1.062419
       },
       {
         "date": "2026-04-01",
-        "value": 1.059969
+        "value": 1.059972
       },
       {
         "date": "2026-04-02",
-        "value": 1.059589
+        "value": 1.059593
       },
       {
         "date": "2026-04-06",
-        "value": 1.057641
+        "value": 1.057645
       },
       {
         "date": "2026-04-07",
-        "value": 1.059124
+        "value": 1.059127
       },
       {
         "date": "2026-04-08",
-        "value": 1.050153
+        "value": 1.050157
       },
       {
         "date": "2026-04-09",
-        "value": 1.047695
+        "value": 1.047699
       },
       {
         "date": "2026-04-10",
-        "value": 1.048365
+        "value": 1.048369
       },
       {
         "date": "2026-04-13",
-        "value": 1.044522
+        "value": 1.044526
       },
       {
         "date": "2026-04-14",
-        "value": 1.041459
+        "value": 1.041463
       },
       {
         "date": "2026-04-15",
-        "value": 1.040567
+        "value": 1.040571
       },
       {
         "date": "2026-04-16",
-        "value": 1.03999
+        "value": 1.039993
       },
       {
         "date": "2026-04-17",
-        "value": 1.037156
+        "value": 1.037159
       },
       {
         "date": "2026-04-20",
-        "value": 1.038044
+        "value": 1.038047
       },
       {
         "date": "2026-04-21",
-        "value": 1.040015
+        "value": 1.040018
       },
       {
         "date": "2026-04-22",
-        "value": 1.037635
+        "value": 1.037638
       },
       {
         "date": "2026-04-23",
-        "value": 1.038254
+        "value": 1.038257
       },
       {
         "date": "2026-04-24",
-        "value": 1.037157
+        "value": 1.03716
       },
       {
         "date": "2026-04-27",
-        "value": 1.035796
+        "value": 1.035834
       },
       {
         "date": "2026-04-28",
-        "value": 1.037842
+        "value": 1.037915
       },
       {
         "date": "2026-04-29",
-        "value": 1.033642
+        "value": 1.03375
       },
       {
         "date": "2026-04-30",
-        "value": 1.036351
+        "value": 1.036493
       },
       {
         "date": "2026-05-01",
-        "value": 1.039586
+        "value": 1.039763
       },
       {
         "date": "2026-05-04",
-        "value": 1.037934
+        "value": 1.038093
       },
       {
         "date": "2026-05-05",
-        "value": 1.043461
+        "value": 1.043605
       },
       {
         "date": "2026-05-06",
-        "value": 1.050329
+        "value": 1.050456
       },
       {
         "date": "2026-05-07",
-        "value": 1.047719
+        "value": 1.047829
       },
       {
         "date": "2026-05-08",
-        "value": 1.053821
+        "value": 1.053915
       },
       {
         "date": "2026-05-11",
-        "value": 1.051739
+        "value": 1.051786
       },
       {
         "date": "2026-05-12",
@@ -7027,638 +7027,638 @@ export const MOCK_DATA: any = {
       },
       {
         "date": "2026-05-13",
-        "value": 1.049794
+        "value": 1.049746
       },
       {
         "date": "2026-05-14",
-        "value": 1.049642
+        "value": 1.049547
       },
       {
         "date": "2026-05-15",
-        "value": 1.043506
+        "value": 1.043364
       },
       {
         "date": "2026-05-18",
-        "value": 1.043637
+        "value": 1.043491
       },
       {
         "date": "2026-05-19",
-        "value": 1.040479
+        "value": 1.040329
       },
       {
         "date": "2026-05-20",
-        "value": 1.050575
+        "value": 1.05042
       },
       {
         "date": "2026-05-21",
-        "value": 1.054769
+        "value": 1.05461
       },
       {
         "date": "2026-05-22",
-        "value": 1.05877
+        "value": 1.058606
       },
       {
         "date": "2026-05-26",
-        "value": 1.062626
+        "value": 1.062399
       },
       {
         "date": "2026-05-27",
-        "value": 1.063942
+        "value": 1.063652
       },
       {
         "date": "2026-05-28",
-        "value": 1.067016
+        "value": 1.066664
       },
       {
         "date": "2026-05-29",
-        "value": 1.067843
+        "value": 1.067429
       },
       {
         "date": "2026-06-01",
-        "value": 1.06679
+        "value": 1.067378
       },
       {
         "date": "2026-06-02",
-        "value": 1.065805
+        "value": 1.067396
       },
       {
         "date": "2026-06-03",
-        "value": 1.061978
+        "value": 1.064572
       },
       {
         "date": "2026-06-04",
-        "value": 1.063346
+        "value": 1.066941
       },
       {
         "date": "2026-06-05",
-        "value": 1.055794
+        "value": 1.060394
       },
       {
         "date": "2026-06-08",
-        "value": 1.055422
+        "value": 1.060196
       },
       {
         "date": "2026-06-09",
-        "value": 1.059539
+        "value": 1.064508
       },
       {
         "date": "2026-06-10",
-        "value": 1.057801
+        "value": 1.062938
       },
       {
         "date": "2026-06-11",
-        "value": 1.067482
+        "value": 1.072838
       },
       {
         "date": "2026-06-12",
-        "value": 1.0675
+        "value": 1.073032
       },
       {
         "date": "2026-06-15",
-        "value": 1.066439
+        "value": 1.071994
       },
       {
         "date": "2026-06-16",
-        "value": 1.066847
+        "value": 1.072432
       },
       {
         "date": "2026-06-17",
-        "value": 1.062555
+        "value": 1.068145
       },
       {
         "date": "2026-06-18",
-        "value": 1.064627
+        "value": 1.070256
       },
       {
         "date": "2026-06-22",
-        "value": 1.060922
+        "value": 1.06656
       },
       {
         "date": "2026-06-23",
-        "value": 1.06133
+        "value": 1.066998
       },
       {
         "date": "2026-06-24",
-        "value": 1.065362
+        "value": 1.071078
       },
       {
         "date": "2026-06-25",
-        "value": 1.065378
+        "value": 1.071123
       },
       {
         "date": "2026-06-26",
-        "value": 1.064513
+        "value": 1.070281
       },
       {
         "date": "2026-06-29",
-        "value": 1.068356
+        "value": 1.074044
       },
       {
         "date": "2026-06-30",
-        "value": 1.064131
+        "value": 1.069694
       },
       {
         "date": "2026-07-01",
-        "value": 1.063806
+        "value": 1.069265
       },
       {
         "date": "2026-07-02",
-        "value": 1.067461
+        "value": 1.072838
       },
       {
         "date": "2026-07-06",
-        "value": 1.069653
+        "value": 1.07494
       },
       {
         "date": "2026-07-07",
-        "value": 1.063845
+        "value": 1.068999
       },
       {
         "date": "2026-07-08",
-        "value": 1.063695
+        "value": 1.068747
       },
       {
         "date": "2026-07-09",
-        "value": 1.065985
+        "value": 1.070947
       },
       {
         "date": "2026-07-10",
-        "value": 1.065445
+        "value": 1.070303
       },
       {
         "date": "2026-07-13",
-        "value": 1.060618
+        "value": 1.065454
       },
       {
         "date": "2026-07-14",
-        "value": 1.062619
+        "value": 1.067464
       },
       {
         "date": "2026-07-15",
-        "value": 1.064278
-      },
-      {
-        "date": "2026-07-16",
-        "value": 1.062637
-      },
-      {
-        "date": "2026-07-17",
-        "value": 1.063045
-      },
-      {
-        "date": "2026-07-20",
-        "value": 1.060906
-      },
-      {
-        "date": "2026-07-21",
-        "value": 1.05956
-      },
-      {
-        "date": "2026-07-22",
-        "value": 1.05844
-      },
-      {
-        "date": "2026-07-23",
-        "value": 1.056867
-      },
-      {
-        "date": "2026-07-24",
-        "value": 1.060166
-      },
-      {
-        "date": "2026-07-27",
-        "value": 1.06499
-      },
-      {
-        "date": "2026-07-28",
-        "value": 1.070157
-      },
-      {
-        "date": "2026-07-29",
-        "value": 1.067687
-      },
-      {
-        "date": "2026-07-30",
-        "value": 1.070119
-      },
-      {
-        "date": "2026-07-31",
         "value": 1.069131
       },
       {
+        "date": "2026-07-16",
+        "value": 1.067483
+      },
+      {
+        "date": "2026-07-17",
+        "value": 1.067892
+      },
+      {
+        "date": "2026-07-20",
+        "value": 1.065757
+      },
+      {
+        "date": "2026-07-21",
+        "value": 1.064419
+      },
+      {
+        "date": "2026-07-22",
+        "value": 1.063309
+      },
+      {
+        "date": "2026-07-23",
+        "value": 1.061743
+      },
+      {
+        "date": "2026-07-24",
+        "value": 1.065071
+      },
+      {
+        "date": "2026-07-27",
+        "value": 1.069918
+      },
+      {
+        "date": "2026-07-28",
+        "value": 1.075108
+      },
+      {
+        "date": "2026-07-29",
+        "value": 1.072628
+      },
+      {
+        "date": "2026-07-30",
+        "value": 1.07507
+      },
+      {
+        "date": "2026-07-31",
+        "value": 1.074078
+      },
+      {
         "date": "2026-08-03",
-        "value": 1.073197
+        "value": 1.078163
       },
       {
         "date": "2026-08-04",
-        "value": 1.080056
+        "value": 1.085053
       },
       {
         "date": "2026-08-05",
-        "value": 1.082645
+        "value": 1.087654
       },
       {
         "date": "2026-08-06",
-        "value": 1.080386
+        "value": 1.085384
       },
       {
         "date": "2026-08-07",
-        "value": 1.084821
+        "value": 1.08984
       },
       {
         "date": "2026-08-10",
-        "value": 1.081005
+        "value": 1.086007
       },
       {
         "date": "2026-08-11",
-        "value": 1.083244
+        "value": 1.088256
       },
       {
         "date": "2026-08-12",
-        "value": 1.08525
+        "value": 1.090271
       },
       {
         "date": "2026-08-13",
-        "value": 1.090167
+        "value": 1.095211
       },
       {
         "date": "2026-08-14",
-        "value": 1.088098
+        "value": 1.093132
       },
       {
         "date": "2026-08-17",
-        "value": 1.08665
+        "value": 1.091677
       },
       {
         "date": "2026-08-18",
-        "value": 1.088594
+        "value": 1.09363
       },
       {
         "date": "2026-08-19",
-        "value": 1.094747
+        "value": 1.099812
       },
       {
         "date": "2026-08-20",
-        "value": 1.091194
+        "value": 1.096243
       },
       {
         "date": "2026-08-21",
-        "value": 1.08998
+        "value": 1.095023
       },
       {
         "date": "2026-08-24",
-        "value": 1.091409
+        "value": 1.096459
       },
       {
         "date": "2026-08-25",
-        "value": 1.096479
+        "value": 1.101552
       },
       {
         "date": "2026-08-26",
-        "value": 1.093446
+        "value": 1.098505
       },
       {
         "date": "2026-08-27",
-        "value": 1.091587
+        "value": 1.096638
       },
       {
         "date": "2026-08-28",
-        "value": 1.086323
+        "value": 1.091349
       },
       {
         "date": "2026-08-31",
-        "value": 1.08602
+        "value": 1.091044
       },
       {
         "date": "2026-09-01",
-        "value": 1.081546
+        "value": 1.08655
       },
       {
         "date": "2026-09-02",
-        "value": 1.084007
+        "value": 1.089022
       },
       {
         "date": "2026-09-03",
-        "value": 1.086672
+        "value": 1.0917
       },
       {
         "date": "2026-09-04",
-        "value": 1.087594
+        "value": 1.092626
       },
       {
         "date": "2026-09-08",
-        "value": 1.086556
+        "value": 1.091583
       },
       {
         "date": "2026-09-09",
-        "value": 1.083765
+        "value": 1.088779
       },
       {
         "date": "2026-09-10",
-        "value": 1.072932
+        "value": 1.077896
       },
       {
         "date": "2026-09-11",
-        "value": 1.071481
+        "value": 1.076439
       },
       {
         "date": "2026-09-14",
-        "value": 1.070247
+        "value": 1.075213
       },
       {
         "date": "2026-09-15",
-        "value": 1.069013
+        "value": 1.073987
       },
       {
         "date": "2026-09-16",
-        "value": 1.069731
+        "value": 1.074721
       },
       {
         "date": "2026-09-17",
-        "value": 1.075995
+        "value": 1.081027
       },
       {
         "date": "2026-09-18",
-        "value": 1.070242
+        "value": 1.075261
       },
       {
         "date": "2026-09-21",
-        "value": 1.075523
+        "value": 1.080567
       },
       {
         "date": "2026-09-22",
-        "value": 1.081433
+        "value": 1.086504
       },
       {
         "date": "2026-09-23",
-        "value": 1.075129
+        "value": 1.080171
       },
       {
         "date": "2026-09-24",
-        "value": 1.073507
+        "value": 1.078541
       },
       {
         "date": "2026-09-25",
-        "value": 1.080027
+        "value": 1.085092
       },
       {
         "date": "2026-09-28",
-        "value": 1.073975
+        "value": 1.079019
       },
       {
         "date": "2026-09-29",
-        "value": 1.07504
+        "value": 1.080096
       },
       {
         "date": "2026-09-30",
-        "value": 1.074325
+        "value": 1.079385
       },
       {
         "date": "2026-10-01",
-        "value": 1.079054
+        "value": 1.084144
       },
       {
         "date": "2026-10-02",
-        "value": 1.078644
+        "value": 1.083739
       },
       {
         "date": "2026-10-05",
-        "value": 1.078149
+        "value": 1.083231
       },
       {
         "date": "2026-10-06",
-        "value": 1.081772
+        "value": 1.086861
       },
       {
         "date": "2026-10-07",
-        "value": 1.082609
+        "value": 1.087692
       },
       {
         "date": "2026-10-08",
-        "value": 1.087807
+        "value": 1.092904
       },
       {
         "date": "2026-10-09",
-        "value": 1.088281
+        "value": 1.09337
       },
       {
         "date": "2026-10-12",
-        "value": 1.083043
+        "value": 1.088108
       },
       {
         "date": "2026-10-13",
-        "value": 1.078779
+        "value": 1.083824
       },
       {
         "date": "2026-10-14",
-        "value": 1.075245
+        "value": 1.080274
       },
       {
         "date": "2026-10-15",
-        "value": 1.077433
+        "value": 1.082472
       },
       {
         "date": "2026-10-16",
-        "value": 1.072682
+        "value": 1.077699
       },
       {
         "date": "2026-10-19",
-        "value": 1.068533
+        "value": 1.07353
       },
       {
         "date": "2026-10-20",
-        "value": 1.070434
+        "value": 1.07544
       },
       {
         "date": "2026-10-21",
-        "value": 1.070081
+        "value": 1.075086
       },
       {
         "date": "2026-10-22",
-        "value": 1.081473
+        "value": 1.086531
       },
       {
         "date": "2026-10-23",
-        "value": 1.075917
+        "value": 1.080949
       },
       {
         "date": "2026-10-26",
-        "value": 1.077509
+        "value": 1.082548
       },
       {
         "date": "2026-10-27",
-        "value": 1.080241
+        "value": 1.085293
       },
       {
         "date": "2026-10-28",
-        "value": 1.077688
+        "value": 1.082729
       },
       {
         "date": "2026-10-29",
-        "value": 1.079073
+        "value": 1.08412
       },
       {
         "date": "2026-10-30",
-        "value": 1.079422
+        "value": 1.08447
       },
       {
         "date": "2026-11-02",
-        "value": 1.080565
+        "value": 1.085618
       },
       {
         "date": "2026-11-03",
-        "value": 1.079054
+        "value": 1.0841
       },
       {
         "date": "2026-11-04",
-        "value": 1.071749
+        "value": 1.076761
       },
       {
         "date": "2026-11-05",
-        "value": 1.094175
+        "value": 1.099292
       },
       {
         "date": "2026-11-06",
-        "value": 1.092351
+        "value": 1.097459
       },
       {
         "date": "2026-11-09",
-        "value": 1.080139
+        "value": 1.085189
       },
       {
         "date": "2026-11-10",
-        "value": 1.080908
+        "value": 1.085962
       },
       {
         "date": "2026-11-11",
-        "value": 1.075318
+        "value": 1.080346
       },
       {
         "date": "2026-11-12",
-        "value": 1.078088
+        "value": 1.083129
       },
       {
         "date": "2026-11-13",
-        "value": 1.080282
+        "value": 1.085333
       },
       {
         "date": "2026-11-16",
-        "value": 1.088495
+        "value": 1.093584
       },
       {
         "date": "2026-11-17",
-        "value": 1.094657
+        "value": 1.099776
       },
       {
         "date": "2026-11-18",
-        "value": 1.09254
+        "value": 1.097649
       },
       {
         "date": "2026-11-19",
-        "value": 1.103635
+        "value": 1.108796
       },
       {
         "date": "2026-11-20",
-        "value": 1.119585
+        "value": 1.12482
       },
       {
         "date": "2026-11-23",
-        "value": 1.104125
+        "value": 1.109288
       },
       {
         "date": "2026-11-24",
-        "value": 1.104484
+        "value": 1.109649
       },
       {
         "date": "2026-11-25",
-        "value": 1.106841
+        "value": 1.112017
       },
       {
         "date": "2026-11-27",
-        "value": 1.099764
+        "value": 1.104907
       },
       {
         "date": "2026-11-30",
-        "value": 1.095756
+        "value": 1.10088
       },
       {
         "date": "2026-12-01",
-        "value": 1.090023
+        "value": 1.09512
       },
       {
         "date": "2026-12-02",
-        "value": 1.088869
+        "value": 1.09396
       },
       {
         "date": "2026-12-03",
-        "value": 1.088581
+        "value": 1.093671
       },
       {
         "date": "2026-12-04",
-        "value": 1.0944
+        "value": 1.097697
       },
       {
         "date": "2026-12-07",
-        "value": 1.09962
+        "value": 1.102933
       },
       {
         "date": "2026-12-08",
-        "value": 1.096649
+        "value": 1.099953
       },
       {
         "date": "2026-12-09",
-        "value": 1.094534
+        "value": 1.097831
       },
       {
         "date": "2026-12-10",
-        "value": 1.107294
+        "value": 1.110631
       },
       {
         "date": "2026-12-11",
-        "value": 1.104842
+        "value": 1.108171
       },
       {
         "date": "2026-12-14",
-        "value": 1.097526
+        "value": 1.101122
       },
       {
         "date": "2026-12-15",
-        "value": 1.088463
+        "value": 1.09232
       },
       {
         "date": "2026-12-16",
-        "value": 1.089145
+        "value": 1.093293
       },
       {
         "date": "2026-12-17",
-        "value": 1.100451
+        "value": 1.104923
       },
       {
         "date": "2026-12-18",
-        "value": 1.106493
+        "value": 1.111272
       },
       {
         "date": "2026-12-21",
-        "value": 1.106415
+        "value": 1.110991
       },
       {
         "date": "2026-12-22",
-        "value": 1.106192
+        "value": 1.110312
       },
       {
         "date": "2026-12-23",
-        "value": 1.111908
+        "value": 1.116964
       },
       {
         "date": "2026-12-24",
-        "value": 1.117012
+        "value": 1.122727
       }
     ],
-    "cagr": 0.1185,
-    "sharpe": 1.5415,
+    "cagr": 0.1238,
+    "sharpe": 1.6154,
     "max_drawdown": -0.0322,
-    "calmar": 3.6768,
-    "total_return": 0.1065
+    "calmar": 3.8427,
+    "total_return": 0.1113
   },
   "timestralXgbOptunaBacktest": {
     "series": [
@@ -8016,646 +8016,646 @@ export const MOCK_DATA: any = {
       },
       {
         "date": "2026-05-11",
-        "value": 1.039986
+        "value": 1.039883
       },
       {
         "date": "2026-05-12",
-        "value": 1.03728
+        "value": 1.037073
       },
       {
         "date": "2026-05-13",
-        "value": 1.038677
+        "value": 1.038366
       },
       {
         "date": "2026-05-14",
-        "value": 1.038833
+        "value": 1.038418
       },
       {
         "date": "2026-05-15",
-        "value": 1.033074
+        "value": 1.032556
       },
       {
         "date": "2026-05-18",
-        "value": 1.033177
+        "value": 1.032659
       },
       {
         "date": "2026-05-19",
-        "value": 1.030024
+        "value": 1.029507
       },
       {
         "date": "2026-05-20",
-        "value": 1.039992
+        "value": 1.03947
       },
       {
         "date": "2026-05-21",
-        "value": 1.044118
+        "value": 1.043594
       },
       {
         "date": "2026-05-22",
-        "value": 1.048052
+        "value": 1.047526
       },
       {
         "date": "2026-05-26",
-        "value": 1.0525
+        "value": 1.051972
       },
       {
         "date": "2026-05-27",
-        "value": 1.054433
+        "value": 1.053904
       },
       {
         "date": "2026-05-28",
-        "value": 1.058107
+        "value": 1.057577
       },
       {
         "date": "2026-05-29",
-        "value": 1.059557
+        "value": 1.059026
       },
       {
         "date": "2026-06-01",
-        "value": 1.057679
+        "value": 1.057149
       },
       {
         "date": "2026-06-02",
-        "value": 1.055869
+        "value": 1.05534
       },
       {
         "date": "2026-06-03",
-        "value": 1.051239
+        "value": 1.050712
       },
       {
         "date": "2026-06-04",
-        "value": 1.051763
+        "value": 1.051236
       },
       {
         "date": "2026-06-05",
-        "value": 1.043437
+        "value": 1.042914
       },
       {
         "date": "2026-06-08",
-        "value": 1.043148
+        "value": 1.042604
       },
       {
         "date": "2026-06-09",
-        "value": 1.047295
+        "value": 1.04673
       },
       {
         "date": "2026-06-10",
-        "value": 1.045656
+        "value": 1.045071
       },
       {
         "date": "2026-06-11",
-        "value": 1.055302
+        "value": 1.054692
       },
       {
         "date": "2026-06-12",
-        "value": 1.055398
+        "value": 1.054768
       },
       {
         "date": "2026-06-15",
-        "value": 1.054958
+        "value": 1.054328
       },
       {
         "date": "2026-06-16",
-        "value": 1.05597
+        "value": 1.055339
       },
       {
         "date": "2026-06-17",
-        "value": 1.052335
+        "value": 1.051706
       },
       {
         "date": "2026-06-18",
-        "value": 1.054993
+        "value": 1.054363
       },
       {
         "date": "2026-06-22",
-        "value": 1.051938
+        "value": 1.05131
       },
       {
         "date": "2026-06-23",
-        "value": 1.05295
+        "value": 1.052322
       },
       {
         "date": "2026-06-24",
-        "value": 1.057545
+        "value": 1.056913
       },
       {
         "date": "2026-06-25",
-        "value": 1.05817
+        "value": 1.057537
       },
       {
         "date": "2026-06-26",
-        "value": 1.057923
+        "value": 1.057291
       },
       {
         "date": "2026-06-29",
-        "value": 1.062724
+        "value": 1.062089
       },
       {
         "date": "2026-06-30",
-        "value": 1.059505
+        "value": 1.058873
       },
       {
         "date": "2026-07-01",
-        "value": 1.060163
+        "value": 1.059531
       },
       {
         "date": "2026-07-02",
-        "value": 1.064777
+        "value": 1.064143
       },
       {
         "date": "2026-07-06",
-        "value": 1.067936
+        "value": 1.067301
       },
       {
         "date": "2026-07-07",
-        "value": 1.063146
+        "value": 1.062513
       },
       {
         "date": "2026-07-08",
-        "value": 1.063978
+        "value": 1.063345
       },
       {
         "date": "2026-07-09",
-        "value": 1.067234
+        "value": 1.0666
       },
       {
         "date": "2026-07-10",
-        "value": 1.067679
+        "value": 1.067045
       },
       {
         "date": "2026-07-13",
-        "value": 1.060455
+        "value": 1.059921
       },
       {
         "date": "2026-07-14",
-        "value": 1.060073
+        "value": 1.059636
       },
       {
         "date": "2026-07-15",
-        "value": 1.059348
+        "value": 1.059008
       },
       {
         "date": "2026-07-16",
-        "value": 1.055317
+        "value": 1.055075
       },
       {
         "date": "2026-07-17",
-        "value": 1.053338
+        "value": 1.053194
       },
       {
         "date": "2026-07-20",
-        "value": 1.051697
+        "value": 1.051553
       },
       {
         "date": "2026-07-21",
-        "value": 1.050842
+        "value": 1.050698
       },
       {
         "date": "2026-07-22",
-        "value": 1.050211
+        "value": 1.050068
       },
       {
         "date": "2026-07-23",
-        "value": 1.049132
+        "value": 1.048988
       },
       {
         "date": "2026-07-24",
-        "value": 1.052879
+        "value": 1.052735
       },
       {
         "date": "2026-07-27",
-        "value": 1.056711
+        "value": 1.056584
       },
       {
         "date": "2026-07-28",
-        "value": 1.060882
+        "value": 1.060772
       },
       {
         "date": "2026-07-29",
-        "value": 1.057471
+        "value": 1.057379
       },
       {
         "date": "2026-07-30",
-        "value": 1.058926
+        "value": 1.058851
       },
       {
         "date": "2026-07-31",
-        "value": 1.056986
+        "value": 1.056929
       },
       {
         "date": "2026-08-03",
-        "value": 1.061853
+        "value": 1.061816
       },
       {
         "date": "2026-08-04",
-        "value": 1.069481
+        "value": 1.069463
       },
       {
         "date": "2026-08-05",
-        "value": 1.072888
+        "value": 1.072889
       },
       {
         "date": "2026-08-06",
-        "value": 1.071502
+        "value": 1.071523
       },
       {
         "date": "2026-08-07",
-        "value": 1.076734
+        "value": 1.076775
       },
       {
         "date": "2026-08-10",
-        "value": 1.073243
+        "value": 1.073284
       },
       {
         "date": "2026-08-11",
-        "value": 1.075762
+        "value": 1.075802
       },
       {
         "date": "2026-08-12",
-        "value": 1.078049
+        "value": 1.07809
       },
       {
         "date": "2026-08-13",
-        "value": 1.083225
+        "value": 1.083267
       },
       {
         "date": "2026-08-14",
-        "value": 1.081468
+        "value": 1.081509
       },
       {
         "date": "2026-08-17",
-        "value": 1.077741
+        "value": 1.077782
       },
       {
         "date": "2026-08-18",
-        "value": 1.077384
+        "value": 1.077425
       },
       {
         "date": "2026-08-19",
-        "value": 1.081212
+        "value": 1.081254
       },
       {
         "date": "2026-08-20",
-        "value": 1.075393
+        "value": 1.075434
       },
       {
         "date": "2026-08-21",
-        "value": 1.071898
+        "value": 1.071939
       },
       {
         "date": "2026-08-24",
-        "value": 1.074589
+        "value": 1.07463
       },
       {
         "date": "2026-08-25",
-        "value": 1.08086
+        "value": 1.080901
       },
       {
         "date": "2026-08-26",
-        "value": 1.079163
+        "value": 1.079204
       },
       {
         "date": "2026-08-27",
-        "value": 1.07862
+        "value": 1.078662
       },
       {
         "date": "2026-08-28",
-        "value": 1.074729
+        "value": 1.07477
       },
       {
         "date": "2026-08-31",
-        "value": 1.073993
+        "value": 1.073882
       },
       {
         "date": "2026-09-01",
-        "value": 1.069131
+        "value": 1.068867
       },
       {
         "date": "2026-09-02",
-        "value": 1.071129
+        "value": 1.070713
       },
       {
         "date": "2026-09-03",
-        "value": 1.07333
+        "value": 1.072761
       },
       {
         "date": "2026-09-04",
-        "value": 1.073806
+        "value": 1.073085
       },
       {
         "date": "2026-09-08",
-        "value": 1.073321
+        "value": 1.0726
       },
       {
         "date": "2026-09-09",
-        "value": 1.071105
+        "value": 1.070386
       },
       {
         "date": "2026-09-10",
-        "value": 1.060949
+        "value": 1.060236
       },
       {
         "date": "2026-09-11",
-        "value": 1.060057
+        "value": 1.059344
       },
       {
         "date": "2026-09-14",
-        "value": 1.058136
+        "value": 1.057424
       },
       {
         "date": "2026-09-15",
-        "value": 1.056215
+        "value": 1.055505
       },
       {
         "date": "2026-09-16",
-        "value": 1.056225
+        "value": 1.055514
       },
       {
         "date": "2026-09-17",
-        "value": 1.061722
+        "value": 1.061008
       },
       {
         "date": "2026-09-18",
-        "value": 1.05533
+        "value": 1.05462
       },
       {
         "date": "2026-09-21",
-        "value": 1.058394
+        "value": 1.057682
       },
       {
         "date": "2026-09-22",
-        "value": 1.062078
+        "value": 1.061364
       },
       {
         "date": "2026-09-23",
-        "value": 1.053719
+        "value": 1.05301
       },
       {
         "date": "2026-09-24",
-        "value": 1.049977
+        "value": 1.04927
       },
       {
         "date": "2026-09-25",
-        "value": 1.054263
+        "value": 1.053554
       },
       {
         "date": "2026-09-28",
-        "value": 1.046867
+        "value": 1.046163
       },
       {
         "date": "2026-09-29",
-        "value": 1.046416
+        "value": 1.045712
       },
       {
         "date": "2026-09-30",
-        "value": 1.044229
+        "value": 1.043527
       },
       {
         "date": "2026-10-01",
-        "value": 1.047356
+        "value": 1.046652
       },
       {
         "date": "2026-10-02",
-        "value": 1.045467
+        "value": 1.044764
       },
       {
         "date": "2026-10-05",
-        "value": 1.044289
+        "value": 1.043587
       },
       {
         "date": "2026-10-06",
-        "value": 1.047103
+        "value": 1.046399
       },
       {
         "date": "2026-10-07",
-        "value": 1.047217
+        "value": 1.046512
       },
       {
         "date": "2026-10-08",
-        "value": 1.051557
+        "value": 1.050849
       },
       {
         "date": "2026-10-09",
-        "value": 1.051318
+        "value": 1.050611
       },
       {
         "date": "2026-10-12",
-        "value": 1.048984
+        "value": 1.048278
       },
       {
         "date": "2026-10-13",
-        "value": 1.047591
+        "value": 1.046884
       },
       {
         "date": "2026-10-14",
-        "value": 1.046904
+        "value": 1.046196
       },
       {
         "date": "2026-10-15",
-        "value": 1.051743
+        "value": 1.051031
       },
       {
         "date": "2026-10-16",
-        "value": 1.04988
+        "value": 1.049168
       },
       {
         "date": "2026-10-19",
-        "value": 1.04626
+        "value": 1.045549
       },
       {
         "date": "2026-10-20",
-        "value": 1.048561
+        "value": 1.047847
       },
       {
         "date": "2026-10-21",
-        "value": 1.048656
+        "value": 1.047941
       },
       {
         "date": "2026-10-22",
-        "value": 1.060246
+        "value": 1.059522
       },
       {
         "date": "2026-10-23",
-        "value": 1.055249
+        "value": 1.054527
       },
       {
         "date": "2026-10-26",
-        "value": 1.057264
+        "value": 1.056532
       },
       {
         "date": "2026-10-27",
-        "value": 1.060397
+        "value": 1.059654
       },
       {
         "date": "2026-10-28",
-        "value": 1.058347
+        "value": 1.057597
       },
       {
         "date": "2026-10-29",
-        "value": 1.060159
+        "value": 1.059399
       },
       {
         "date": "2026-10-30",
-        "value": 1.060955
+        "value": 1.060186
       },
       {
         "date": "2026-11-02",
-        "value": 1.062078
+        "value": 1.061308
       },
       {
         "date": "2026-11-03",
-        "value": 1.060593
+        "value": 1.059824
       },
       {
         "date": "2026-11-04",
-        "value": 1.053413
+        "value": 1.052649
       },
       {
         "date": "2026-11-05",
-        "value": 1.075455
+        "value": 1.074675
       },
       {
         "date": "2026-11-06",
-        "value": 1.073662
+        "value": 1.072883
       },
       {
         "date": "2026-11-09",
-        "value": 1.061659
+        "value": 1.060888
       },
       {
         "date": "2026-11-10",
-        "value": 1.062415
+        "value": 1.061643
       },
       {
         "date": "2026-11-11",
-        "value": 1.056921
+        "value": 1.056154
       },
       {
         "date": "2026-11-12",
-        "value": 1.059644
+        "value": 1.058874
       },
       {
         "date": "2026-11-13",
-        "value": 1.0618
+        "value": 1.061029
       },
       {
         "date": "2026-11-16",
-        "value": 1.069872
+        "value": 1.069096
       },
       {
         "date": "2026-11-17",
-        "value": 1.075929
+        "value": 1.075148
       },
       {
         "date": "2026-11-18",
-        "value": 1.073848
+        "value": 1.073069
       },
       {
         "date": "2026-11-19",
-        "value": 1.084753
+        "value": 1.083966
       },
       {
         "date": "2026-11-20",
-        "value": 1.10043
+        "value": 1.099632
       },
       {
         "date": "2026-11-23",
-        "value": 1.085234
+        "value": 1.084447
       },
       {
         "date": "2026-11-24",
-        "value": 1.085588
+        "value": 1.084801
       },
       {
         "date": "2026-11-25",
-        "value": 1.087905
+        "value": 1.087116
       },
       {
         "date": "2026-11-27",
-        "value": 1.080949
+        "value": 1.080165
       },
       {
         "date": "2026-11-30",
-        "value": 1.07701
+        "value": 1.076229
       },
       {
         "date": "2026-12-01",
-        "value": 1.071374
+        "value": 1.070597
       },
       {
         "date": "2026-12-02",
-        "value": 1.07024
+        "value": 1.069463
       },
       {
         "date": "2026-12-03",
-        "value": 1.069957
+        "value": 1.06918
       },
       {
         "date": "2026-12-04",
-        "value": 1.075676
+        "value": 1.073116
       },
       {
         "date": "2026-12-07",
-        "value": 1.080807
+        "value": 1.078235
       },
       {
         "date": "2026-12-08",
-        "value": 1.077887
+        "value": 1.075321
       },
       {
         "date": "2026-12-09",
-        "value": 1.075808
+        "value": 1.073248
       },
       {
         "date": "2026-12-10",
-        "value": 1.08835
+        "value": 1.08576
       },
       {
         "date": "2026-12-11",
-        "value": 1.08594
+        "value": 1.083356
       },
       {
         "date": "2026-12-14",
-        "value": 1.08166
+        "value": 1.078689
       },
       {
         "date": "2026-12-15",
-        "value": 1.075663
+        "value": 1.072309
       },
       {
         "date": "2026-12-16",
-        "value": 1.079244
+        "value": 1.075485
       },
       {
         "date": "2026-12-17",
-        "value": 1.093268
+        "value": 1.089079
       },
       {
         "date": "2026-12-18",
-        "value": 1.102117
+        "value": 1.09751
       },
       {
         "date": "2026-12-21",
-        "value": 1.102039
+        "value": 1.097233
       },
       {
         "date": "2026-12-22",
-        "value": 1.101817
+        "value": 1.096562
       },
       {
         "date": "2026-12-23",
-        "value": 1.107511
+        "value": 1.103132
       },
       {
         "date": "2026-12-24",
-        "value": 1.112594
+        "value": 1.108824
       }
     ],
-    "cagr": 0.1136,
-    "sharpe": 1.437,
-    "max_drawdown": -0.0333,
-    "calmar": 3.4118,
-    "total_return": 0.1021
+    "cagr": 0.1084,
+    "sharpe": 1.3785,
+    "max_drawdown": -0.034,
+    "calmar": 3.1913,
+    "total_return": 0.0975
   },
   "timestralXgbBaseBacktest": {
     "series": [
@@ -9013,646 +9013,646 @@ export const MOCK_DATA: any = {
       },
       {
         "date": "2026-05-11",
-        "value": 1.039986
+        "value": 1.039883
       },
       {
         "date": "2026-05-12",
-        "value": 1.03728
+        "value": 1.037073
       },
       {
         "date": "2026-05-13",
-        "value": 1.038677
+        "value": 1.038366
       },
       {
         "date": "2026-05-14",
-        "value": 1.038833
+        "value": 1.038418
       },
       {
         "date": "2026-05-15",
-        "value": 1.033074
+        "value": 1.032556
       },
       {
         "date": "2026-05-18",
-        "value": 1.033177
+        "value": 1.032659
       },
       {
         "date": "2026-05-19",
-        "value": 1.030024
+        "value": 1.029507
       },
       {
         "date": "2026-05-20",
-        "value": 1.039992
+        "value": 1.03947
       },
       {
         "date": "2026-05-21",
-        "value": 1.044118
+        "value": 1.043594
       },
       {
         "date": "2026-05-22",
-        "value": 1.048052
+        "value": 1.047526
       },
       {
         "date": "2026-05-26",
-        "value": 1.0525
+        "value": 1.051972
       },
       {
         "date": "2026-05-27",
-        "value": 1.054433
+        "value": 1.053904
       },
       {
         "date": "2026-05-28",
-        "value": 1.058107
+        "value": 1.057577
       },
       {
         "date": "2026-05-29",
-        "value": 1.059557
+        "value": 1.059026
       },
       {
         "date": "2026-06-01",
-        "value": 1.057679
+        "value": 1.057149
       },
       {
         "date": "2026-06-02",
-        "value": 1.055869
+        "value": 1.05534
       },
       {
         "date": "2026-06-03",
-        "value": 1.051239
+        "value": 1.050712
       },
       {
         "date": "2026-06-04",
-        "value": 1.051763
+        "value": 1.051236
       },
       {
         "date": "2026-06-05",
-        "value": 1.043437
+        "value": 1.042914
       },
       {
         "date": "2026-06-08",
-        "value": 1.043148
+        "value": 1.042604
       },
       {
         "date": "2026-06-09",
-        "value": 1.047295
+        "value": 1.04673
       },
       {
         "date": "2026-06-10",
-        "value": 1.045656
+        "value": 1.045071
       },
       {
         "date": "2026-06-11",
-        "value": 1.055302
+        "value": 1.054692
       },
       {
         "date": "2026-06-12",
-        "value": 1.055398
+        "value": 1.054768
       },
       {
         "date": "2026-06-15",
-        "value": 1.054958
+        "value": 1.054328
       },
       {
         "date": "2026-06-16",
-        "value": 1.05597
+        "value": 1.055339
       },
       {
         "date": "2026-06-17",
-        "value": 1.052335
+        "value": 1.051706
       },
       {
         "date": "2026-06-18",
-        "value": 1.054993
+        "value": 1.054363
       },
       {
         "date": "2026-06-22",
-        "value": 1.051938
+        "value": 1.05131
       },
       {
         "date": "2026-06-23",
-        "value": 1.05295
+        "value": 1.052322
       },
       {
         "date": "2026-06-24",
-        "value": 1.057545
+        "value": 1.056913
       },
       {
         "date": "2026-06-25",
-        "value": 1.05817
+        "value": 1.057537
       },
       {
         "date": "2026-06-26",
-        "value": 1.057923
+        "value": 1.057291
       },
       {
         "date": "2026-06-29",
-        "value": 1.062724
+        "value": 1.062089
       },
       {
         "date": "2026-06-30",
-        "value": 1.059505
+        "value": 1.058873
       },
       {
         "date": "2026-07-01",
-        "value": 1.060163
+        "value": 1.059531
       },
       {
         "date": "2026-07-02",
-        "value": 1.064777
+        "value": 1.064143
       },
       {
         "date": "2026-07-06",
-        "value": 1.067936
+        "value": 1.067301
       },
       {
         "date": "2026-07-07",
-        "value": 1.063146
+        "value": 1.062513
       },
       {
         "date": "2026-07-08",
-        "value": 1.063978
+        "value": 1.063345
       },
       {
         "date": "2026-07-09",
-        "value": 1.067234
+        "value": 1.0666
       },
       {
         "date": "2026-07-10",
-        "value": 1.067679
+        "value": 1.067045
       },
       {
         "date": "2026-07-13",
-        "value": 1.060455
+        "value": 1.059921
       },
       {
         "date": "2026-07-14",
-        "value": 1.060073
+        "value": 1.059636
       },
       {
         "date": "2026-07-15",
-        "value": 1.059348
+        "value": 1.059008
       },
       {
         "date": "2026-07-16",
-        "value": 1.055317
+        "value": 1.055075
       },
       {
         "date": "2026-07-17",
-        "value": 1.053338
+        "value": 1.053194
       },
       {
         "date": "2026-07-20",
-        "value": 1.051697
+        "value": 1.051553
       },
       {
         "date": "2026-07-21",
-        "value": 1.050842
+        "value": 1.050698
       },
       {
         "date": "2026-07-22",
-        "value": 1.050211
+        "value": 1.050068
       },
       {
         "date": "2026-07-23",
-        "value": 1.049132
+        "value": 1.048988
       },
       {
         "date": "2026-07-24",
-        "value": 1.052879
+        "value": 1.052735
       },
       {
         "date": "2026-07-27",
-        "value": 1.056711
+        "value": 1.056584
       },
       {
         "date": "2026-07-28",
-        "value": 1.060882
+        "value": 1.060772
       },
       {
         "date": "2026-07-29",
-        "value": 1.057471
+        "value": 1.057379
       },
       {
         "date": "2026-07-30",
-        "value": 1.058926
+        "value": 1.058851
       },
       {
         "date": "2026-07-31",
-        "value": 1.056986
+        "value": 1.056929
       },
       {
         "date": "2026-08-03",
-        "value": 1.061853
+        "value": 1.061816
       },
       {
         "date": "2026-08-04",
-        "value": 1.069481
+        "value": 1.069463
       },
       {
         "date": "2026-08-05",
-        "value": 1.072888
+        "value": 1.072889
       },
       {
         "date": "2026-08-06",
-        "value": 1.071502
+        "value": 1.071523
       },
       {
         "date": "2026-08-07",
-        "value": 1.076734
+        "value": 1.076775
       },
       {
         "date": "2026-08-10",
-        "value": 1.073243
+        "value": 1.073284
       },
       {
         "date": "2026-08-11",
-        "value": 1.075762
+        "value": 1.075802
       },
       {
         "date": "2026-08-12",
-        "value": 1.078049
+        "value": 1.07809
       },
       {
         "date": "2026-08-13",
-        "value": 1.083225
+        "value": 1.083267
       },
       {
         "date": "2026-08-14",
-        "value": 1.081468
+        "value": 1.081509
       },
       {
         "date": "2026-08-17",
-        "value": 1.077741
+        "value": 1.077782
       },
       {
         "date": "2026-08-18",
-        "value": 1.077384
+        "value": 1.077425
       },
       {
         "date": "2026-08-19",
-        "value": 1.081212
+        "value": 1.081254
       },
       {
         "date": "2026-08-20",
-        "value": 1.075393
+        "value": 1.075434
       },
       {
         "date": "2026-08-21",
-        "value": 1.071898
+        "value": 1.071939
       },
       {
         "date": "2026-08-24",
-        "value": 1.074589
+        "value": 1.07463
       },
       {
         "date": "2026-08-25",
-        "value": 1.08086
+        "value": 1.080901
       },
       {
         "date": "2026-08-26",
-        "value": 1.079163
+        "value": 1.079204
       },
       {
         "date": "2026-08-27",
-        "value": 1.07862
+        "value": 1.078662
       },
       {
         "date": "2026-08-28",
-        "value": 1.074729
+        "value": 1.07477
       },
       {
         "date": "2026-08-31",
-        "value": 1.073993
+        "value": 1.073882
       },
       {
         "date": "2026-09-01",
-        "value": 1.069131
+        "value": 1.068867
       },
       {
         "date": "2026-09-02",
-        "value": 1.071129
+        "value": 1.070713
       },
       {
         "date": "2026-09-03",
-        "value": 1.07333
+        "value": 1.072761
       },
       {
         "date": "2026-09-04",
-        "value": 1.073806
+        "value": 1.073085
       },
       {
         "date": "2026-09-08",
-        "value": 1.073321
+        "value": 1.0726
       },
       {
         "date": "2026-09-09",
-        "value": 1.071105
+        "value": 1.070386
       },
       {
         "date": "2026-09-10",
-        "value": 1.060949
+        "value": 1.060236
       },
       {
         "date": "2026-09-11",
-        "value": 1.060057
+        "value": 1.059344
       },
       {
         "date": "2026-09-14",
-        "value": 1.058136
+        "value": 1.057424
       },
       {
         "date": "2026-09-15",
-        "value": 1.056215
+        "value": 1.055505
       },
       {
         "date": "2026-09-16",
-        "value": 1.056225
+        "value": 1.055514
       },
       {
         "date": "2026-09-17",
-        "value": 1.061722
+        "value": 1.061008
       },
       {
         "date": "2026-09-18",
-        "value": 1.05533
+        "value": 1.05462
       },
       {
         "date": "2026-09-21",
-        "value": 1.058394
+        "value": 1.057682
       },
       {
         "date": "2026-09-22",
-        "value": 1.062078
+        "value": 1.061364
       },
       {
         "date": "2026-09-23",
-        "value": 1.053719
+        "value": 1.05301
       },
       {
         "date": "2026-09-24",
-        "value": 1.049977
+        "value": 1.04927
       },
       {
         "date": "2026-09-25",
-        "value": 1.054263
+        "value": 1.053554
       },
       {
         "date": "2026-09-28",
-        "value": 1.046867
+        "value": 1.046163
       },
       {
         "date": "2026-09-29",
-        "value": 1.046416
+        "value": 1.045712
       },
       {
         "date": "2026-09-30",
-        "value": 1.044229
+        "value": 1.043527
       },
       {
         "date": "2026-10-01",
-        "value": 1.047356
+        "value": 1.046652
       },
       {
         "date": "2026-10-02",
-        "value": 1.045467
+        "value": 1.044764
       },
       {
         "date": "2026-10-05",
-        "value": 1.044289
+        "value": 1.043587
       },
       {
         "date": "2026-10-06",
-        "value": 1.047103
+        "value": 1.046399
       },
       {
         "date": "2026-10-07",
-        "value": 1.047217
+        "value": 1.046512
       },
       {
         "date": "2026-10-08",
-        "value": 1.051557
+        "value": 1.050849
       },
       {
         "date": "2026-10-09",
-        "value": 1.051318
+        "value": 1.050611
       },
       {
         "date": "2026-10-12",
-        "value": 1.048984
+        "value": 1.048278
       },
       {
         "date": "2026-10-13",
-        "value": 1.047591
+        "value": 1.046884
       },
       {
         "date": "2026-10-14",
-        "value": 1.046904
+        "value": 1.046196
       },
       {
         "date": "2026-10-15",
-        "value": 1.051743
+        "value": 1.051031
       },
       {
         "date": "2026-10-16",
-        "value": 1.04988
+        "value": 1.049168
       },
       {
         "date": "2026-10-19",
-        "value": 1.04626
+        "value": 1.045549
       },
       {
         "date": "2026-10-20",
-        "value": 1.048561
+        "value": 1.047847
       },
       {
         "date": "2026-10-21",
-        "value": 1.048656
+        "value": 1.047941
       },
       {
         "date": "2026-10-22",
-        "value": 1.060246
+        "value": 1.059522
       },
       {
         "date": "2026-10-23",
-        "value": 1.055249
+        "value": 1.054527
       },
       {
         "date": "2026-10-26",
-        "value": 1.057264
+        "value": 1.056532
       },
       {
         "date": "2026-10-27",
-        "value": 1.060397
+        "value": 1.059654
       },
       {
         "date": "2026-10-28",
-        "value": 1.058347
+        "value": 1.057597
       },
       {
         "date": "2026-10-29",
-        "value": 1.060159
+        "value": 1.059399
       },
       {
         "date": "2026-10-30",
-        "value": 1.060955
+        "value": 1.060186
       },
       {
         "date": "2026-11-02",
-        "value": 1.062078
+        "value": 1.061308
       },
       {
         "date": "2026-11-03",
-        "value": 1.060593
+        "value": 1.059824
       },
       {
         "date": "2026-11-04",
-        "value": 1.053413
+        "value": 1.052649
       },
       {
         "date": "2026-11-05",
-        "value": 1.075455
+        "value": 1.074675
       },
       {
         "date": "2026-11-06",
-        "value": 1.073662
+        "value": 1.072883
       },
       {
         "date": "2026-11-09",
-        "value": 1.061659
+        "value": 1.060888
       },
       {
         "date": "2026-11-10",
-        "value": 1.062415
+        "value": 1.061643
       },
       {
         "date": "2026-11-11",
-        "value": 1.056921
+        "value": 1.056154
       },
       {
         "date": "2026-11-12",
-        "value": 1.059644
+        "value": 1.058874
       },
       {
         "date": "2026-11-13",
-        "value": 1.0618
+        "value": 1.061029
       },
       {
         "date": "2026-11-16",
-        "value": 1.069872
+        "value": 1.069096
       },
       {
         "date": "2026-11-17",
-        "value": 1.075929
+        "value": 1.075148
       },
       {
         "date": "2026-11-18",
-        "value": 1.073848
+        "value": 1.073069
       },
       {
         "date": "2026-11-19",
-        "value": 1.084753
+        "value": 1.083966
       },
       {
         "date": "2026-11-20",
-        "value": 1.10043
+        "value": 1.099632
       },
       {
         "date": "2026-11-23",
-        "value": 1.085234
+        "value": 1.084447
       },
       {
         "date": "2026-11-24",
-        "value": 1.085588
+        "value": 1.084801
       },
       {
         "date": "2026-11-25",
-        "value": 1.087905
+        "value": 1.087116
       },
       {
         "date": "2026-11-27",
-        "value": 1.080949
+        "value": 1.080165
       },
       {
         "date": "2026-11-30",
-        "value": 1.07701
+        "value": 1.076229
       },
       {
         "date": "2026-12-01",
-        "value": 1.071374
+        "value": 1.070597
       },
       {
         "date": "2026-12-02",
-        "value": 1.07024
+        "value": 1.069463
       },
       {
         "date": "2026-12-03",
-        "value": 1.069957
+        "value": 1.06918
       },
       {
         "date": "2026-12-04",
-        "value": 1.075676
+        "value": 1.073116
       },
       {
         "date": "2026-12-07",
-        "value": 1.080807
+        "value": 1.078235
       },
       {
         "date": "2026-12-08",
-        "value": 1.077887
+        "value": 1.075321
       },
       {
         "date": "2026-12-09",
-        "value": 1.075808
+        "value": 1.073248
       },
       {
         "date": "2026-12-10",
-        "value": 1.08835
+        "value": 1.08576
       },
       {
         "date": "2026-12-11",
-        "value": 1.08594
+        "value": 1.083356
       },
       {
         "date": "2026-12-14",
-        "value": 1.08166
+        "value": 1.078689
       },
       {
         "date": "2026-12-15",
-        "value": 1.075663
+        "value": 1.072309
       },
       {
         "date": "2026-12-16",
-        "value": 1.079244
+        "value": 1.075485
       },
       {
         "date": "2026-12-17",
-        "value": 1.093268
+        "value": 1.089079
       },
       {
         "date": "2026-12-18",
-        "value": 1.102117
+        "value": 1.09751
       },
       {
         "date": "2026-12-21",
-        "value": 1.102039
+        "value": 1.097233
       },
       {
         "date": "2026-12-22",
-        "value": 1.101817
+        "value": 1.096562
       },
       {
         "date": "2026-12-23",
-        "value": 1.107511
+        "value": 1.103132
       },
       {
         "date": "2026-12-24",
-        "value": 1.112594
+        "value": 1.108824
       }
     ],
-    "cagr": 0.1136,
-    "sharpe": 1.437,
-    "max_drawdown": -0.0333,
-    "calmar": 3.4118,
-    "total_return": 0.1021
+    "cagr": 0.1084,
+    "sharpe": 1.3785,
+    "max_drawdown": -0.034,
+    "calmar": 3.1913,
+    "total_return": 0.0975
   },
   "timestralChrXgbOptunaBacktest": {
     "series": [
@@ -10010,646 +10010,646 @@ export const MOCK_DATA: any = {
       },
       {
         "date": "2026-05-11",
-        "value": 1.039986
+        "value": 1.039883
       },
       {
         "date": "2026-05-12",
-        "value": 1.03728
+        "value": 1.037073
       },
       {
         "date": "2026-05-13",
-        "value": 1.038677
+        "value": 1.038366
       },
       {
         "date": "2026-05-14",
-        "value": 1.038833
+        "value": 1.038418
       },
       {
         "date": "2026-05-15",
-        "value": 1.033074
+        "value": 1.032556
       },
       {
         "date": "2026-05-18",
-        "value": 1.033177
+        "value": 1.032659
       },
       {
         "date": "2026-05-19",
-        "value": 1.030024
+        "value": 1.029507
       },
       {
         "date": "2026-05-20",
-        "value": 1.039992
+        "value": 1.03947
       },
       {
         "date": "2026-05-21",
-        "value": 1.044118
+        "value": 1.043594
       },
       {
         "date": "2026-05-22",
-        "value": 1.048052
+        "value": 1.047526
       },
       {
         "date": "2026-05-26",
-        "value": 1.0525
+        "value": 1.051972
       },
       {
         "date": "2026-05-27",
-        "value": 1.054433
+        "value": 1.053904
       },
       {
         "date": "2026-05-28",
-        "value": 1.058107
+        "value": 1.057577
       },
       {
         "date": "2026-05-29",
-        "value": 1.059557
+        "value": 1.059026
       },
       {
         "date": "2026-06-01",
-        "value": 1.057679
+        "value": 1.057149
       },
       {
         "date": "2026-06-02",
-        "value": 1.055869
+        "value": 1.05534
       },
       {
         "date": "2026-06-03",
-        "value": 1.051239
+        "value": 1.050712
       },
       {
         "date": "2026-06-04",
-        "value": 1.051763
+        "value": 1.051236
       },
       {
         "date": "2026-06-05",
-        "value": 1.043437
+        "value": 1.042914
       },
       {
         "date": "2026-06-08",
-        "value": 1.043148
+        "value": 1.042604
       },
       {
         "date": "2026-06-09",
-        "value": 1.047295
+        "value": 1.04673
       },
       {
         "date": "2026-06-10",
-        "value": 1.045656
+        "value": 1.045071
       },
       {
         "date": "2026-06-11",
-        "value": 1.055302
+        "value": 1.054692
       },
       {
         "date": "2026-06-12",
-        "value": 1.055398
+        "value": 1.054768
       },
       {
         "date": "2026-06-15",
-        "value": 1.054958
+        "value": 1.054328
       },
       {
         "date": "2026-06-16",
-        "value": 1.05597
+        "value": 1.055339
       },
       {
         "date": "2026-06-17",
-        "value": 1.052335
+        "value": 1.051706
       },
       {
         "date": "2026-06-18",
-        "value": 1.054993
+        "value": 1.054363
       },
       {
         "date": "2026-06-22",
-        "value": 1.051938
+        "value": 1.05131
       },
       {
         "date": "2026-06-23",
-        "value": 1.05295
+        "value": 1.052322
       },
       {
         "date": "2026-06-24",
-        "value": 1.057545
+        "value": 1.056913
       },
       {
         "date": "2026-06-25",
-        "value": 1.05817
+        "value": 1.057537
       },
       {
         "date": "2026-06-26",
-        "value": 1.057923
+        "value": 1.057291
       },
       {
         "date": "2026-06-29",
-        "value": 1.062724
+        "value": 1.062089
       },
       {
         "date": "2026-06-30",
-        "value": 1.059505
+        "value": 1.058873
       },
       {
         "date": "2026-07-01",
-        "value": 1.060163
+        "value": 1.059531
       },
       {
         "date": "2026-07-02",
-        "value": 1.064777
+        "value": 1.064143
       },
       {
         "date": "2026-07-06",
-        "value": 1.067936
+        "value": 1.067301
       },
       {
         "date": "2026-07-07",
-        "value": 1.063146
+        "value": 1.062513
       },
       {
         "date": "2026-07-08",
-        "value": 1.063978
+        "value": 1.063345
       },
       {
         "date": "2026-07-09",
-        "value": 1.067234
+        "value": 1.0666
       },
       {
         "date": "2026-07-10",
-        "value": 1.067679
+        "value": 1.067045
       },
       {
         "date": "2026-07-13",
-        "value": 1.060455
+        "value": 1.059921
       },
       {
         "date": "2026-07-14",
-        "value": 1.060073
+        "value": 1.059636
       },
       {
         "date": "2026-07-15",
-        "value": 1.059348
+        "value": 1.059008
       },
       {
         "date": "2026-07-16",
-        "value": 1.055317
+        "value": 1.055075
       },
       {
         "date": "2026-07-17",
-        "value": 1.053338
+        "value": 1.053194
       },
       {
         "date": "2026-07-20",
-        "value": 1.051697
+        "value": 1.051553
       },
       {
         "date": "2026-07-21",
-        "value": 1.050842
+        "value": 1.050698
       },
       {
         "date": "2026-07-22",
-        "value": 1.050211
+        "value": 1.050068
       },
       {
         "date": "2026-07-23",
-        "value": 1.049132
+        "value": 1.048988
       },
       {
         "date": "2026-07-24",
-        "value": 1.052879
+        "value": 1.052735
       },
       {
         "date": "2026-07-27",
-        "value": 1.056711
+        "value": 1.056584
       },
       {
         "date": "2026-07-28",
-        "value": 1.060882
+        "value": 1.060772
       },
       {
         "date": "2026-07-29",
-        "value": 1.057471
+        "value": 1.057379
       },
       {
         "date": "2026-07-30",
-        "value": 1.058926
+        "value": 1.058851
       },
       {
         "date": "2026-07-31",
-        "value": 1.056986
+        "value": 1.056929
       },
       {
         "date": "2026-08-03",
-        "value": 1.061853
+        "value": 1.061816
       },
       {
         "date": "2026-08-04",
-        "value": 1.069481
+        "value": 1.069463
       },
       {
         "date": "2026-08-05",
-        "value": 1.072888
+        "value": 1.072889
       },
       {
         "date": "2026-08-06",
-        "value": 1.071502
+        "value": 1.071523
       },
       {
         "date": "2026-08-07",
-        "value": 1.076734
+        "value": 1.076775
       },
       {
         "date": "2026-08-10",
-        "value": 1.073243
+        "value": 1.073284
       },
       {
         "date": "2026-08-11",
-        "value": 1.075762
+        "value": 1.075802
       },
       {
         "date": "2026-08-12",
-        "value": 1.078049
+        "value": 1.07809
       },
       {
         "date": "2026-08-13",
-        "value": 1.083225
+        "value": 1.083267
       },
       {
         "date": "2026-08-14",
-        "value": 1.081468
+        "value": 1.081509
       },
       {
         "date": "2026-08-17",
-        "value": 1.077741
+        "value": 1.077782
       },
       {
         "date": "2026-08-18",
-        "value": 1.077384
+        "value": 1.077425
       },
       {
         "date": "2026-08-19",
-        "value": 1.081212
+        "value": 1.081254
       },
       {
         "date": "2026-08-20",
-        "value": 1.075393
+        "value": 1.075434
       },
       {
         "date": "2026-08-21",
-        "value": 1.071898
+        "value": 1.071939
       },
       {
         "date": "2026-08-24",
-        "value": 1.074589
+        "value": 1.07463
       },
       {
         "date": "2026-08-25",
-        "value": 1.08086
+        "value": 1.080901
       },
       {
         "date": "2026-08-26",
-        "value": 1.079163
+        "value": 1.079204
       },
       {
         "date": "2026-08-27",
-        "value": 1.07862
+        "value": 1.078662
       },
       {
         "date": "2026-08-28",
-        "value": 1.074729
+        "value": 1.07477
       },
       {
         "date": "2026-08-31",
-        "value": 1.073993
+        "value": 1.073882
       },
       {
         "date": "2026-09-01",
-        "value": 1.069131
+        "value": 1.068867
       },
       {
         "date": "2026-09-02",
-        "value": 1.071129
+        "value": 1.070713
       },
       {
         "date": "2026-09-03",
-        "value": 1.07333
+        "value": 1.072761
       },
       {
         "date": "2026-09-04",
-        "value": 1.073806
+        "value": 1.073085
       },
       {
         "date": "2026-09-08",
-        "value": 1.073302
+        "value": 1.072595
       },
       {
         "date": "2026-09-09",
-        "value": 1.071066
+        "value": 1.070375
       },
       {
         "date": "2026-09-10",
-        "value": 1.060891
+        "value": 1.060219
       },
       {
         "date": "2026-09-11",
-        "value": 1.059979
+        "value": 1.059322
       },
       {
         "date": "2026-09-14",
-        "value": 1.058058
+        "value": 1.057403
       },
       {
         "date": "2026-09-15",
-        "value": 1.056137
+        "value": 1.055483
       },
       {
         "date": "2026-09-16",
-        "value": 1.056147
+        "value": 1.055493
       },
       {
         "date": "2026-09-17",
-        "value": 1.061644
+        "value": 1.060986
       },
       {
         "date": "2026-09-18",
-        "value": 1.055252
+        "value": 1.054599
       },
       {
         "date": "2026-09-21",
-        "value": 1.058316
+        "value": 1.057661
       },
       {
         "date": "2026-09-22",
-        "value": 1.062
+        "value": 1.061342
       },
       {
         "date": "2026-09-23",
-        "value": 1.053641
+        "value": 1.052989
       },
       {
         "date": "2026-09-24",
-        "value": 1.049899
+        "value": 1.049249
       },
       {
         "date": "2026-09-25",
-        "value": 1.054185
+        "value": 1.053532
       },
       {
         "date": "2026-09-28",
-        "value": 1.046789
+        "value": 1.046141
       },
       {
         "date": "2026-09-29",
-        "value": 1.046339
+        "value": 1.045691
       },
       {
         "date": "2026-09-30",
-        "value": 1.044152
+        "value": 1.043506
       },
       {
         "date": "2026-10-01",
-        "value": 1.047279
+        "value": 1.046631
       },
       {
         "date": "2026-10-02",
-        "value": 1.04539
+        "value": 1.044743
       },
       {
         "date": "2026-10-05",
-        "value": 1.044212
+        "value": 1.043566
       },
       {
         "date": "2026-10-06",
-        "value": 1.047026
+        "value": 1.046378
       },
       {
         "date": "2026-10-07",
-        "value": 1.04714
+        "value": 1.046491
       },
       {
         "date": "2026-10-08",
-        "value": 1.051479
+        "value": 1.050828
       },
       {
         "date": "2026-10-09",
-        "value": 1.051241
+        "value": 1.05059
       },
       {
         "date": "2026-10-12",
-        "value": 1.048907
+        "value": 1.048257
       },
       {
         "date": "2026-10-13",
-        "value": 1.047514
+        "value": 1.046863
       },
       {
         "date": "2026-10-14",
-        "value": 1.046827
+        "value": 1.046175
       },
       {
         "date": "2026-10-15",
-        "value": 1.051666
+        "value": 1.05101
       },
       {
         "date": "2026-10-16",
-        "value": 1.049803
+        "value": 1.049147
       },
       {
         "date": "2026-10-19",
-        "value": 1.046183
+        "value": 1.045528
       },
       {
         "date": "2026-10-20",
-        "value": 1.048484
+        "value": 1.047826
       },
       {
         "date": "2026-10-21",
-        "value": 1.048579
+        "value": 1.04792
       },
       {
         "date": "2026-10-22",
-        "value": 1.060168
+        "value": 1.0595
       },
       {
         "date": "2026-10-23",
-        "value": 1.055171
+        "value": 1.054505
       },
       {
         "date": "2026-10-26",
-        "value": 1.057186
+        "value": 1.05651
       },
       {
         "date": "2026-10-27",
-        "value": 1.060319
+        "value": 1.059632
       },
       {
         "date": "2026-10-28",
-        "value": 1.058269
+        "value": 1.057575
       },
       {
         "date": "2026-10-29",
-        "value": 1.060081
+        "value": 1.059377
       },
       {
         "date": "2026-10-30",
-        "value": 1.060877
+        "value": 1.060164
       },
       {
         "date": "2026-11-02",
-        "value": 1.062
+        "value": 1.061286
       },
       {
         "date": "2026-11-03",
-        "value": 1.060515
+        "value": 1.059802
       },
       {
         "date": "2026-11-04",
-        "value": 1.053335
+        "value": 1.052628
       },
       {
         "date": "2026-11-05",
-        "value": 1.075376
+        "value": 1.074654
       },
       {
         "date": "2026-11-06",
-        "value": 1.073583
+        "value": 1.072862
       },
       {
         "date": "2026-11-09",
-        "value": 1.061581
+        "value": 1.060867
       },
       {
         "date": "2026-11-10",
-        "value": 1.062336
+        "value": 1.061623
       },
       {
         "date": "2026-11-11",
-        "value": 1.056843
+        "value": 1.056133
       },
       {
         "date": "2026-11-12",
-        "value": 1.059566
+        "value": 1.058853
       },
       {
         "date": "2026-11-13",
-        "value": 1.061722
+        "value": 1.061008
       },
       {
         "date": "2026-11-16",
-        "value": 1.069794
+        "value": 1.069074
       },
       {
         "date": "2026-11-17",
-        "value": 1.07585
+        "value": 1.075127
       },
       {
         "date": "2026-11-18",
-        "value": 1.073769
+        "value": 1.073048
       },
       {
         "date": "2026-11-19",
-        "value": 1.084673
+        "value": 1.083945
       },
       {
         "date": "2026-11-20",
-        "value": 1.100349
+        "value": 1.09961
       },
       {
         "date": "2026-11-23",
-        "value": 1.085155
+        "value": 1.084426
       },
       {
         "date": "2026-11-24",
-        "value": 1.085508
+        "value": 1.084779
       },
       {
         "date": "2026-11-25",
-        "value": 1.087825
+        "value": 1.087094
       },
       {
         "date": "2026-11-27",
-        "value": 1.08087
+        "value": 1.080143
       },
       {
         "date": "2026-11-30",
-        "value": 1.076931
+        "value": 1.076207
       },
       {
         "date": "2026-12-01",
-        "value": 1.071296
+        "value": 1.070576
       },
       {
         "date": "2026-12-02",
-        "value": 1.070161
+        "value": 1.069442
       },
       {
         "date": "2026-12-03",
-        "value": 1.069878
+        "value": 1.069159
       },
       {
         "date": "2026-12-04",
-        "value": 1.075597
+        "value": 1.073095
       },
       {
         "date": "2026-12-07",
-        "value": 1.080728
+        "value": 1.078214
       },
       {
         "date": "2026-12-08",
-        "value": 1.077807
+        "value": 1.0753
       },
       {
         "date": "2026-12-09",
-        "value": 1.075729
+        "value": 1.073226
       },
       {
         "date": "2026-12-10",
-        "value": 1.08827
+        "value": 1.085739
       },
       {
         "date": "2026-12-11",
-        "value": 1.08586
+        "value": 1.083334
       },
       {
         "date": "2026-12-14",
-        "value": 1.08158
+        "value": 1.078667
       },
       {
         "date": "2026-12-15",
-        "value": 1.075583
+        "value": 1.072287
       },
       {
         "date": "2026-12-16",
-        "value": 1.079164
+        "value": 1.075463
       },
       {
         "date": "2026-12-17",
-        "value": 1.093187
+        "value": 1.089056
       },
       {
         "date": "2026-12-18",
-        "value": 1.102036
+        "value": 1.097487
       },
       {
         "date": "2026-12-21",
-        "value": 1.101958
+        "value": 1.09721
       },
       {
         "date": "2026-12-22",
-        "value": 1.101736
+        "value": 1.096539
       },
       {
         "date": "2026-12-23",
-        "value": 1.10743
+        "value": 1.103109
       },
       {
         "date": "2026-12-24",
-        "value": 1.112512
+        "value": 1.1088
       }
     ],
-    "cagr": 0.1135,
-    "sharpe": 1.4356,
-    "max_drawdown": -0.0334,
-    "calmar": 3.4018,
-    "total_return": 0.102
+    "cagr": 0.1084,
+    "sharpe": 1.3782,
+    "max_drawdown": -0.034,
+    "calmar": 3.1887,
+    "total_return": 0.0975
   },
   "vwceBacktest": {
     "series": [
@@ -17682,14 +17682,6 @@ export const MOCK_DATA: any = {
         "value": 166.4600067138672
       },
       {
-        "date": "2026-12-18",
-        "value": 166.4600067138672
-      },
-      {
-        "date": "2026-12-21",
-        "value": 169.77999877929688
-      },
-      {
         "date": "2026-12-22",
         "value": 169.22000122070312
       },
@@ -17716,411 +17708,411 @@ export const MOCK_DATA: any = {
       {
         "name": "S&P 500",
         "ticker": "SPY",
-        "last_price": 727.39,
-        "change_1d_pct": 1.48,
-        "change_1w_pct": 3.47,
-        "change_1m_pct": 1.61,
-        "change_1y_pct": 7.71,
-        "change_ytd_pct": 7.5
+        "last_price": 740.23,
+        "change_1d_pct": 0.79,
+        "change_1w_pct": 1.77,
+        "change_1m_pct": 3.28,
+        "change_1y_pct": 8.07,
+        "change_ytd_pct": 9.4
       },
       {
         "name": "Nasdaq 100",
         "ticker": "QQQ",
-        "last_price": 677.9,
-        "change_1d_pct": 1.57,
-        "change_1w_pct": 5.83,
-        "change_1m_pct": 5.09,
-        "change_1y_pct": 10.38,
-        "change_ytd_pct": 10.73
+        "last_price": 680.84,
+        "change_1d_pct": 0.53,
+        "change_1w_pct": 0.61,
+        "change_1m_pct": 7.4,
+        "change_1y_pct": 9.5,
+        "change_ytd_pct": 11.21
       },
       {
         "name": "Russell 2000",
         "ticker": "IWM",
-        "last_price": 266.81,
-        "change_1d_pct": 0.71,
-        "change_1w_pct": 1.76,
-        "change_1m_pct": 0.98,
-        "change_1y_pct": 7.11,
-        "change_ytd_pct": 9.12
+        "last_price": 268.07,
+        "change_1d_pct": 0.49,
+        "change_1w_pct": 0.47,
+        "change_1m_pct": -0.3,
+        "change_1y_pct": 7.35,
+        "change_ytd_pct": 9.64
       },
       {
         "name": "Treasury 20Y",
         "ticker": "TLT",
-        "last_price": 80.34,
-        "change_1d_pct": 0.11,
-        "change_1w_pct": -1.36,
-        "change_1m_pct": -0.01,
-        "change_1y_pct": -5.42,
-        "change_ytd_pct": -4.99
+        "last_price": 79.67,
+        "change_1d_pct": -0.28,
+        "change_1w_pct": -0.83,
+        "change_1m_pct": -2.74,
+        "change_1y_pct": -6.41,
+        "change_ytd_pct": -5.78
       },
       {
         "name": "Oro",
         "ticker": "GLD",
-        "last_price": 333.99,
-        "change_1d_pct": -1.53,
-        "change_1w_pct": -2.0,
-        "change_1m_pct": -0.36,
-        "change_1y_pct": -16.3,
-        "change_ytd_pct": -15.73
+        "last_price": 332.44,
+        "change_1d_pct": 0.34,
+        "change_1w_pct": -0.46,
+        "change_1m_pct": 1.52,
+        "change_1y_pct": -20.23,
+        "change_ytd_pct": -16.12
       },
       {
         "name": "VIX",
         "ticker": "^VIX",
-        "last_price": 17.39,
-        "change_1d_pct": -14.67,
-        "change_1w_pct": -25.2,
-        "change_1m_pct": -38.85,
-        "change_1y_pct": 16.63,
-        "change_ytd_pct": 16.32
+        "last_price": 14.82,
+        "change_1d_pct": -5.48,
+        "change_1w_pct": -14.78,
+        "change_1m_pct": -44.7,
+        "change_1y_pct": 8.97,
+        "change_ytd_pct": -0.87
       }
     ],
     "assets": [
       {
         "ticker": "SPY",
-        "last_price": 727.39,
-        "change_1d_pct": 1.48,
-        "change_1w_pct": 3.47,
-        "change_1m_pct": 1.61,
-        "change_1y_pct": 7.71,
-        "change_ytd_pct": 7.5,
-        "volume": 101620700.0,
+        "last_price": 740.23,
+        "change_1d_pct": 0.79,
+        "change_1w_pct": 1.77,
+        "change_1m_pct": 3.28,
+        "change_1y_pct": 8.07,
+        "change_ytd_pct": 9.4,
+        "volume": 27997500.0,
         "is_etf": true
       },
       {
         "ticker": "QQQ",
-        "last_price": 677.9,
-        "change_1d_pct": 1.57,
-        "change_1w_pct": 5.83,
-        "change_1m_pct": 5.09,
-        "change_1y_pct": 10.38,
-        "change_ytd_pct": 10.73,
-        "volume": 64045000.0,
+        "last_price": 680.84,
+        "change_1d_pct": 0.53,
+        "change_1w_pct": 0.61,
+        "change_1m_pct": 7.4,
+        "change_1y_pct": 9.5,
+        "change_ytd_pct": 11.21,
+        "volume": 18437100.0,
         "is_etf": true
       },
       {
         "ticker": "IWM",
-        "last_price": 266.81,
-        "change_1d_pct": 0.71,
-        "change_1w_pct": 1.76,
-        "change_1m_pct": 0.98,
-        "change_1y_pct": 7.11,
-        "change_ytd_pct": 9.12,
-        "volume": 36838900.0,
+        "last_price": 268.07,
+        "change_1d_pct": 0.49,
+        "change_1w_pct": 0.47,
+        "change_1m_pct": -0.3,
+        "change_1y_pct": 7.35,
+        "change_ytd_pct": 9.64,
+        "volume": 8416200.0,
         "is_etf": true
       },
       {
         "ticker": "MDY",
-        "last_price": 650.35,
-        "change_1d_pct": 0.86,
-        "change_1w_pct": 1.13,
-        "change_1m_pct": 1.14,
-        "change_1y_pct": 7.12,
-        "change_ytd_pct": 8.6,
-        "volume": 783700.0,
+        "last_price": 657.01,
+        "change_1d_pct": 0.52,
+        "change_1w_pct": 1.02,
+        "change_1m_pct": 0.5,
+        "change_1y_pct": 7.56,
+        "change_ytd_pct": 9.71,
+        "volume": 205800.0,
         "is_etf": true
       },
       {
         "ticker": "DIA",
-        "last_price": 495.34,
-        "change_1d_pct": 1.28,
-        "change_1w_pct": 1.28,
-        "change_1m_pct": 1.04,
-        "change_1y_pct": 4.08,
-        "change_ytd_pct": 4.2,
-        "volume": 4756700.0,
+        "last_price": 504.53,
+        "change_1d_pct": 0.87,
+        "change_1w_pct": 1.86,
+        "change_1m_pct": 0.65,
+        "change_1y_pct": 4.73,
+        "change_ytd_pct": 6.13,
+        "volume": 1342600.0,
         "is_etf": true
       },
       {
         "ticker": "EFA",
-        "last_price": 97.66,
-        "change_1d_pct": 0.33,
-        "change_1w_pct": -0.18,
-        "change_1m_pct": -1.13,
-        "change_1y_pct": 3.92,
-        "change_ytd_pct": 3.31,
-        "volume": 18688200.0,
+        "last_price": 100.62,
+        "change_1d_pct": 0.87,
+        "change_1w_pct": 3.03,
+        "change_1m_pct": 1.45,
+        "change_1y_pct": 5.84,
+        "change_ytd_pct": 6.44,
+        "volume": 8510800.0,
         "is_etf": true
       },
       {
         "ticker": "EEM",
-        "last_price": 57.05,
-        "change_1d_pct": -0.83,
-        "change_1w_pct": 0.96,
-        "change_1m_pct": 0.53,
-        "change_1y_pct": 6.75,
-        "change_ytd_pct": 4.82,
-        "volume": 35747300.0,
+        "last_price": 57.11,
+        "change_1d_pct": 0.3,
+        "change_1w_pct": 0.11,
+        "change_1m_pct": 1.26,
+        "change_1y_pct": 4.76,
+        "change_ytd_pct": 4.93,
+        "volume": 11083600.0,
         "is_etf": true
       },
       {
         "ticker": "XLB",
-        "last_price": 48.96,
-        "change_1d_pct": 1.01,
-        "change_1w_pct": -1.81,
-        "change_1m_pct": -0.93,
-        "change_1y_pct": 9.86,
-        "change_ytd_pct": 9.35,
-        "volume": 15052100.0,
+        "last_price": 49.73,
+        "change_1d_pct": 0.85,
+        "change_1w_pct": 2.41,
+        "change_1m_pct": -2.89,
+        "change_1y_pct": 9.24,
+        "change_ytd_pct": 11.07,
+        "volume": 3982200.0,
         "is_etf": true
       },
       {
         "ticker": "XLE",
-        "last_price": 60.05,
-        "change_1d_pct": 2.32,
-        "change_1w_pct": 2.09,
-        "change_1m_pct": -1.38,
-        "change_1y_pct": 39.95,
-        "change_ytd_pct": 36.97,
-        "volume": 50187400.0,
+        "last_price": 62.08,
+        "change_1d_pct": 0.88,
+        "change_1w_pct": 4.07,
+        "change_1m_pct": 1.94,
+        "change_1y_pct": 43.24,
+        "change_ytd_pct": 41.6,
+        "volume": 10345300.0,
         "is_etf": true
       },
       {
         "ticker": "XLF",
-        "last_price": 54.91,
-        "change_1d_pct": 1.22,
-        "change_1w_pct": 1.1,
-        "change_1m_pct": -1.21,
-        "change_1y_pct": 1.71,
-        "change_ytd_pct": 1.48,
-        "volume": 50286800.0,
+        "last_price": 56.1,
+        "change_1d_pct": 1.04,
+        "change_1w_pct": 2.57,
+        "change_1m_pct": -0.73,
+        "change_1y_pct": 2.1,
+        "change_ytd_pct": 3.68,
+        "volume": 12018700.0,
         "is_etf": true
       },
       {
         "ticker": "XLI",
-        "last_price": 165.98,
-        "change_1d_pct": 1.43,
-        "change_1w_pct": 1.5,
-        "change_1m_pct": 2.86,
-        "change_1y_pct": 7.71,
-        "change_ytd_pct": 7.85,
-        "volume": 10797900.0,
+        "last_price": 169.66,
+        "change_1d_pct": 0.65,
+        "change_1w_pct": 2.55,
+        "change_1m_pct": 4.12,
+        "change_1y_pct": 8.78,
+        "change_ytd_pct": 10.25,
+        "volume": 2826800.0,
         "is_etf": true
       },
       {
         "ticker": "XLK",
-        "last_price": 168.27,
-        "change_1d_pct": 1.69,
-        "change_1w_pct": 7.82,
-        "change_1m_pct": 4.72,
-        "change_1y_pct": 16.97,
-        "change_ytd_pct": 17.3,
-        "volume": 14505000.0,
+        "last_price": 167.56,
+        "change_1d_pct": 0.45,
+        "change_1w_pct": -0.27,
+        "change_1m_pct": 7.56,
+        "change_1y_pct": 14.76,
+        "change_ytd_pct": 16.81,
+        "volume": 3610100.0,
         "is_etf": true
       },
       {
         "ticker": "XLP",
-        "last_price": 89.14,
-        "change_1d_pct": 1.27,
-        "change_1w_pct": -0.16,
-        "change_1m_pct": -0.8,
-        "change_1y_pct": 16.26,
-        "change_ytd_pct": 16.96,
-        "volume": 23636200.0,
+        "last_price": 89.01,
+        "change_1d_pct": 0.72,
+        "change_1w_pct": 0.86,
+        "change_1m_pct": -3.56,
+        "change_1y_pct": 15.97,
+        "change_ytd_pct": 16.79,
+        "volume": 4363800.0,
         "is_etf": true
       },
       {
         "ticker": "XLU",
-        "last_price": 42.97,
-        "change_1d_pct": 0.59,
-        "change_1w_pct": 2.77,
-        "change_1m_pct": -0.09,
-        "change_1y_pct": 3.67,
-        "change_ytd_pct": 2.76,
-        "volume": 23691900.0,
+        "last_price": 43.69,
+        "change_1d_pct": 0.78,
+        "change_1w_pct": 2.51,
+        "change_1m_pct": 0.18,
+        "change_1y_pct": 4.26,
+        "change_ytd_pct": 4.48,
+        "volume": 6449500.0,
         "is_etf": true
       },
       {
         "ticker": "XLV",
-        "last_price": 178.04,
-        "change_1d_pct": 0.13,
-        "change_1w_pct": -0.79,
-        "change_1m_pct": 0.33,
-        "change_1y_pct": 16.83,
-        "change_ytd_pct": 16.44,
-        "volume": 14543000.0,
+        "last_price": 181.48,
+        "change_1d_pct": 0.96,
+        "change_1w_pct": 2.34,
+        "change_1m_pct": -1.2,
+        "change_1y_pct": 17.74,
+        "change_ytd_pct": 18.69,
+        "volume": 3405900.0,
         "is_etf": true
       },
       {
         "ticker": "XLY",
-        "last_price": 117.67,
-        "change_1d_pct": 2.0,
-        "change_1w_pct": 2.08,
-        "change_1m_pct": 1.54,
-        "change_1y_pct": -2.64,
-        "change_ytd_pct": -0.84,
-        "volume": 11538700.0,
+        "last_price": 119.01,
+        "change_1d_pct": 0.52,
+        "change_1w_pct": 1.37,
+        "change_1m_pct": 1.29,
+        "change_1y_pct": -1.88,
+        "change_ytd_pct": 0.28,
+        "volume": 2779400.0,
         "is_etf": true
       },
       {
         "ticker": "IYR",
-        "last_price": 100.78,
-        "change_1d_pct": 0.15,
-        "change_1w_pct": 1.24,
-        "change_1m_pct": 1.9,
-        "change_1y_pct": 9.99,
-        "change_ytd_pct": 8.97,
-        "volume": 4764200.0,
+        "last_price": 103.92,
+        "change_1d_pct": 1.14,
+        "change_1w_pct": 3.12,
+        "change_1m_pct": 2.37,
+        "change_1y_pct": 11.85,
+        "change_ytd_pct": 12.37,
+        "volume": 1617800.0,
         "is_etf": true
       },
       {
         "ticker": "VNQ",
-        "last_price": 95.96,
-        "change_1d_pct": 0.05,
-        "change_1w_pct": 1.16,
-        "change_1m_pct": 2.66,
-        "change_1y_pct": 12.42,
-        "change_ytd_pct": 11.53,
-        "volume": 4491100.0,
+        "last_price": 98.04,
+        "change_1d_pct": 1.15,
+        "change_1w_pct": 3.02,
+        "change_1m_pct": 2.49,
+        "change_1y_pct": 13.47,
+        "change_ytd_pct": 13.94,
+        "volume": 1120100.0,
         "is_etf": true
       },
       {
         "ticker": "SOXX",
-        "last_price": 148.74,
-        "change_1d_pct": -0.03,
-        "change_1w_pct": 11.38,
-        "change_1m_pct": 7.82,
-        "change_1y_pct": -50.3,
-        "change_ytd_pct": -50.52,
-        "volume": 37949600.0,
+        "last_price": 141.76,
+        "change_1d_pct": -0.96,
+        "change_1w_pct": -4.69,
+        "change_1m_pct": 10.77,
+        "change_1y_pct": -53.6,
+        "change_ytd_pct": -52.84,
+        "volume": 11293100.0,
         "is_etf": true
       },
       {
         "ticker": "TLT",
-        "last_price": 80.34,
-        "change_1d_pct": 0.11,
-        "change_1w_pct": -1.36,
-        "change_1m_pct": -0.01,
-        "change_1y_pct": -5.42,
-        "change_ytd_pct": -4.99,
-        "volume": 31401400.0,
+        "last_price": 79.67,
+        "change_1d_pct": -0.28,
+        "change_1w_pct": -0.83,
+        "change_1m_pct": -2.74,
+        "change_1y_pct": -6.41,
+        "change_ytd_pct": -5.78,
+        "volume": 15262700.0,
         "is_etf": true
       },
       {
         "ticker": "IEF",
-        "last_price": 90.95,
-        "change_1d_pct": 0.13,
-        "change_1w_pct": -0.49,
-        "change_1m_pct": 0.14,
-        "change_1y_pct": -2.97,
-        "change_ytd_pct": -2.89,
-        "volume": 9106000.0,
+        "last_price": 90.73,
+        "change_1d_pct": -0.02,
+        "change_1w_pct": -0.24,
+        "change_1m_pct": -1.11,
+        "change_1y_pct": -3.4,
+        "change_ytd_pct": -3.12,
+        "volume": 3014300.0,
         "is_etf": true
       },
       {
         "ticker": "SHY",
-        "last_price": 81.11,
-        "change_1d_pct": 0.02,
-        "change_1w_pct": -0.07,
-        "change_1m_pct": -0.33,
-        "change_1y_pct": 0.34,
-        "change_ytd_pct": 0.27,
-        "volume": 6960600.0,
+        "last_price": 81.13,
+        "change_1d_pct": 0.06,
+        "change_1w_pct": 0.02,
+        "change_1m_pct": -0.32,
+        "change_1y_pct": 0.33,
+        "change_ytd_pct": 0.29,
+        "volume": 3382800.0,
         "is_etf": true
       },
       {
         "ticker": "LQD",
-        "last_price": 103.2,
-        "change_1d_pct": 0.2,
-        "change_1w_pct": -0.12,
-        "change_1m_pct": 0.12,
-        "change_1y_pct": -3.35,
-        "change_ytd_pct": -3.4,
-        "volume": 21200500.0,
+        "last_price": 103.04,
+        "change_1d_pct": 0.01,
+        "change_1w_pct": -0.16,
+        "change_1m_pct": -0.78,
+        "change_1y_pct": -3.94,
+        "change_ytd_pct": -3.55,
+        "volume": 6955800.0,
         "is_etf": true
       },
       {
         "ticker": "SH",
-        "last_price": 34.01,
-        "change_1d_pct": -1.42,
-        "change_1w_pct": -3.35,
-        "change_1m_pct": -1.93,
-        "change_1y_pct": -3.36,
-        "change_ytd_pct": -3.37,
-        "volume": 4994900.0,
+        "last_price": 33.16,
+        "change_1d_pct": -0.63,
+        "change_1w_pct": -1.55,
+        "change_1m_pct": -4.05,
+        "change_1y_pct": -4.56,
+        "change_ytd_pct": -5.78,
+        "volume": 5095800.0,
         "is_etf": true
       },
       {
         "ticker": "PSQ",
-        "last_price": 26.79,
-        "change_1d_pct": -1.51,
-        "change_1w_pct": -5.6,
-        "change_1m_pct": -5.64,
-        "change_1y_pct": -8.63,
-        "change_ytd_pct": -9.13,
-        "volume": 9044400.0,
+        "last_price": 26.3,
+        "change_1d_pct": -0.42,
+        "change_1w_pct": -0.54,
+        "change_1m_pct": -8.3,
+        "change_1y_pct": -9.35,
+        "change_ytd_pct": -10.79,
+        "volume": 7841300.0,
         "is_etf": true
       },
       {
         "ticker": "RWM",
-        "last_price": 29.99,
-        "change_1d_pct": -0.66,
-        "change_1w_pct": -1.7,
-        "change_1m_pct": -1.28,
-        "change_1y_pct": 90.81,
-        "change_ytd_pct": 87.09,
-        "volume": 1840300.0,
+        "last_price": 29.56,
+        "change_1d_pct": -0.44,
+        "change_1w_pct": -0.38,
+        "change_1m_pct": -0.87,
+        "change_1y_pct": 88.43,
+        "change_ytd_pct": 84.4,
+        "volume": 854400.0,
         "is_etf": true
       },
       {
         "ticker": "VIXY",
-        "last_price": 18.45,
-        "change_1d_pct": -5.19,
-        "change_1w_pct": -13.5,
-        "change_1m_pct": -19.36,
-        "change_1y_pct": -31.79,
-        "change_ytd_pct": -28.04,
-        "volume": 2346200.0,
+        "last_price": 17.51,
+        "change_1d_pct": -2.56,
+        "change_1w_pct": -5.09,
+        "change_1m_pct": -24.79,
+        "change_1y_pct": -33.01,
+        "change_ytd_pct": -31.71,
+        "volume": 1176800.0,
         "is_etf": true
       },
       {
         "ticker": "UUP",
-        "last_price": 30.49,
-        "change_1d_pct": 0.49,
-        "change_1w_pct": 1.06,
-        "change_1m_pct": 2.9,
-        "change_1y_pct": 12.33,
-        "change_ytd_pct": 12.8,
-        "volume": 1738500.0,
+        "last_price": 29.68,
+        "change_1d_pct": -0.24,
+        "change_1w_pct": -2.66,
+        "change_1m_pct": 0.27,
+        "change_1y_pct": 10.05,
+        "change_ytd_pct": 9.8,
+        "volume": 1026900.0,
         "is_etf": true
       },
       {
         "ticker": "GLD",
-        "last_price": 333.99,
-        "change_1d_pct": -1.53,
-        "change_1w_pct": -2.0,
-        "change_1m_pct": -0.36,
-        "change_1y_pct": -16.3,
-        "change_ytd_pct": -15.73,
-        "volume": 9587600.0,
+        "last_price": 332.44,
+        "change_1d_pct": 0.34,
+        "change_1w_pct": -0.46,
+        "change_1m_pct": 1.52,
+        "change_1y_pct": -20.23,
+        "change_ytd_pct": -16.12,
+        "volume": 2932900.0,
         "is_etf": true
       },
       {
         "ticker": "SLV",
-        "last_price": 38.51,
-        "change_1d_pct": -1.99,
-        "change_1w_pct": -2.06,
-        "change_1m_pct": -2.85,
-        "change_1y_pct": -36.8,
-        "change_ytd_pct": -40.22,
-        "volume": 21385900.0,
+        "last_price": 38.3,
+        "change_1d_pct": 1.16,
+        "change_1w_pct": -0.55,
+        "change_1m_pct": 3.23,
+        "change_1y_pct": -46.15,
+        "change_ytd_pct": -40.55,
+        "volume": 7671000.0,
         "is_etf": true
       },
       {
         "ticker": "FXE",
-        "last_price": 98.44,
-        "change_1d_pct": -0.57,
-        "change_1w_pct": -1.05,
-        "change_1m_pct": -2.82,
-        "change_1y_pct": -8.36,
-        "change_ytd_pct": -8.71,
-        "volume": 49900.0,
+        "last_price": 98.87,
+        "change_1d_pct": 0.37,
+        "change_1w_pct": 0.44,
+        "change_1m_pct": -2.39,
+        "change_1y_pct": -8.5,
+        "change_ytd_pct": -8.31,
+        "volume": 19900.0,
         "is_etf": true
       }
     ],
     "last_updated": "2026-12-16T21:42:19.892217",
     "market_open": false,
-    "next_friday": "2026-12-25",
-    "seconds_to_friday_close": 558516
+    "next_friday": "2027-01-01",
+    "seconds_to_friday_close": 582276
   },
   "weeklySignals": {
     "2026-12-18": {
@@ -18261,7 +18253,7 @@ export const MOCK_DATA: any = {
           "status": "attivo",
           "tfm_t5": 0.2338,
           "tfm_projection": "BEARISH",
-          "current_ratio": 0.245193,
+          "current_ratio": 0.249485,
           "chr_median_t5": 0.2338,
           "chr_width_t5": 0.020305,
           "realized_return": null
@@ -18278,7 +18270,7 @@ export const MOCK_DATA: any = {
           "status": "attivo",
           "tfm_t5": -1.46939,
           "tfm_projection": "BULLISH",
-          "current_ratio": -1.477596,
+          "current_ratio": -1.480884,
           "chr_median_t5": -1.46939,
           "chr_width_t5": 0.025225,
           "realized_return": null
@@ -18287,15 +18279,15 @@ export const MOCK_DATA: any = {
           "ratio_id": "R20",
           "numerator": "VNQ",
           "denominator": "IEF",
-          "direction": "LONG_DEN",
-          "long_ticker": "IEF",
-          "short_ticker": "VNQ",
+          "direction": "LONG_NUM",
+          "long_ticker": "VNQ",
+          "short_ticker": "IEF",
           "bet_quality": 0.9736,
           "is_active": true,
           "status": "attivo",
           "tfm_t5": 0.052499,
-          "tfm_projection": "BEARISH",
-          "current_ratio": 0.053622,
+          "tfm_projection": "BULLISH",
+          "current_ratio": 0.045302,
           "chr_median_t5": 0.052499,
           "chr_width_t5": 0.02638,
           "realized_return": null
@@ -18312,7 +18304,7 @@ export const MOCK_DATA: any = {
           "status": "attivo",
           "tfm_t5": -0.064527,
           "tfm_projection": "BULLISH",
-          "current_ratio": -0.070463,
+          "current_ratio": -0.072207,
           "chr_median_t5": -0.064527,
           "chr_width_t5": 0.028528,
           "realized_return": null
@@ -18321,15 +18313,15 @@ export const MOCK_DATA: any = {
           "ratio_id": "R16",
           "numerator": "XLE",
           "denominator": "XLB",
-          "direction": "LONG_NUM",
-          "long_ticker": "XLE",
-          "short_ticker": "XLB",
+          "direction": "LONG_DEN",
+          "long_ticker": "XLB",
+          "short_ticker": "XLE",
           "bet_quality": 0.9674,
           "is_active": true,
           "status": "attivo",
           "tfm_t5": 0.205175,
-          "tfm_projection": "BULLISH",
-          "current_ratio": 0.204174,
+          "tfm_projection": "BEARISH",
+          "current_ratio": 0.205748,
           "chr_median_t5": 0.205175,
           "chr_width_t5": 0.032592,
           "realized_return": null
@@ -18363,7 +18355,7 @@ export const MOCK_DATA: any = {
           "status": "attivo",
           "tfm_t5": -1.396439,
           "tfm_projection": "BULLISH",
-          "current_ratio": -1.407455,
+          "current_ratio": -1.411473,
           "chr_median_t5": -1.396439,
           "chr_width_t5": 0.034308,
           "realized_return": null
@@ -18397,7 +18389,7 @@ export const MOCK_DATA: any = {
           "status": "attivo",
           "tfm_t5": 0.267566,
           "tfm_projection": "BEARISH",
-          "current_ratio": 0.277676,
+          "current_ratio": 0.285408,
           "chr_median_t5": 0.267566,
           "chr_width_t5": 0.034954,
           "realized_return": null
@@ -18414,7 +18406,7 @@ export const MOCK_DATA: any = {
           "status": "attivo",
           "tfm_t5": -0.318581,
           "tfm_projection": "BEARISH",
-          "current_ratio": -0.313755,
+          "current_ratio": -0.312012,
           "chr_median_t5": -0.318581,
           "chr_width_t5": 0.041886,
           "realized_return": null
@@ -18499,7 +18491,7 @@ export const MOCK_DATA: any = {
           "status": "attivo",
           "tfm_t5": 1.026436,
           "tfm_projection": "BEARISH",
-          "current_ratio": 1.030392,
+          "current_ratio": 1.03552,
           "chr_median_t5": 1.026436,
           "chr_width_t5": 0.070065,
           "realized_return": null
@@ -18610,7 +18602,7 @@ export const MOCK_DATA: any = {
           "status": "attivo",
           "tfm_t5": -0.095284,
           "tfm_projection": "BEARISH",
-          "current_ratio": -0.092996,
+          "current_ratio": -0.094739,
           "chr_median_t5": -0.095284,
           "chr_width_t5": 0.015738,
           "realized_return": 0.034697
@@ -18678,7 +18670,7 @@ export const MOCK_DATA: any = {
           "status": "attivo",
           "tfm_t5": 0.253345,
           "tfm_projection": "BEARISH",
-          "current_ratio": 0.261573,
+          "current_ratio": 0.265865,
           "chr_median_t5": 0.253345,
           "chr_width_t5": 0.025121,
           "realized_return": 0.027745
@@ -18695,7 +18687,7 @@ export const MOCK_DATA: any = {
           "status": "attivo",
           "tfm_t5": -0.264779,
           "tfm_projection": "BULLISH",
-          "current_ratio": -0.269849,
+          "current_ratio": -0.268105,
           "chr_median_t5": -0.264779,
           "chr_width_t5": 0.025078,
           "realized_return": 0.012816
@@ -18704,18 +18696,18 @@ export const MOCK_DATA: any = {
           "ratio_id": "R20",
           "numerator": "VNQ",
           "denominator": "IEF",
-          "direction": "LONG_DEN",
-          "long_ticker": "IEF",
-          "short_ticker": "VNQ",
+          "direction": "LONG_NUM",
+          "long_ticker": "VNQ",
+          "short_ticker": "IEF",
           "bet_quality": 0.9722,
           "is_active": true,
           "status": "attivo",
           "tfm_t5": 0.032449,
-          "tfm_projection": "BEARISH",
-          "current_ratio": 0.037223,
+          "tfm_projection": "BULLISH",
+          "current_ratio": 0.028904,
           "chr_median_t5": 0.032449,
           "chr_width_t5": 0.027833,
-          "realized_return": -0.004858
+          "realized_return": 0.011596
         },
         {
           "ratio_id": "R04",
@@ -18746,7 +18738,7 @@ export const MOCK_DATA: any = {
           "status": "attivo",
           "tfm_t5": -1.449811,
           "tfm_projection": "BULLISH",
-          "current_ratio": -1.458358,
+          "current_ratio": -1.461647,
           "chr_median_t5": -1.449811,
           "chr_width_t5": 0.02897,
           "realized_return": 0.014982
@@ -18763,7 +18755,7 @@ export const MOCK_DATA: any = {
           "status": "attivo",
           "tfm_t5": -1.3632,
           "tfm_projection": "BULLISH",
-          "current_ratio": -1.365402,
+          "current_ratio": -1.36942,
           "chr_median_t5": -1.3632,
           "chr_width_t5": 0.029607,
           "realized_return": -0.007913
@@ -18797,7 +18789,7 @@ export const MOCK_DATA: any = {
           "status": "attivo",
           "tfm_t5": 0.253027,
           "tfm_projection": "BEARISH",
-          "current_ratio": 0.2555,
+          "current_ratio": 0.263231,
           "chr_median_t5": 0.253027,
           "chr_width_t5": 0.034219,
           "realized_return": -0.001568
@@ -18814,7 +18806,7 @@ export const MOCK_DATA: any = {
           "status": "attivo",
           "tfm_t5": 0.159708,
           "tfm_projection": "BEARISH",
-          "current_ratio": 0.165263,
+          "current_ratio": 0.166837,
           "chr_median_t5": 0.159708,
           "chr_width_t5": 0.035274,
           "realized_return": -0.018051
@@ -18848,7 +18840,7 @@ export const MOCK_DATA: any = {
           "status": "attivo",
           "tfm_t5": 0.96631,
           "tfm_projection": "BEARISH",
-          "current_ratio": 0.975823,
+          "current_ratio": 0.98095,
           "chr_median_t5": 0.96631,
           "chr_width_t5": 0.046165,
           "realized_return": 0.020911
@@ -19010,7 +19002,7 @@ export const MOCK_DATA: any = {
           "status": "crisis",
           "tfm_t5": -0.103383,
           "tfm_projection": "BULLISH",
-          "current_ratio": -0.103422,
+          "current_ratio": -0.105166,
           "chr_median_t5": -0.103383,
           "chr_width_t5": 0.016762,
           "realized_return": null
@@ -19078,7 +19070,7 @@ export const MOCK_DATA: any = {
           "status": "crisis",
           "tfm_t5": -0.259418,
           "tfm_projection": "BEARISH",
-          "current_ratio": -0.256443,
+          "current_ratio": -0.254699,
           "chr_median_t5": -0.259418,
           "chr_width_t5": 0.026023,
           "realized_return": null
@@ -19095,7 +19087,7 @@ export const MOCK_DATA: any = {
           "status": "crisis",
           "tfm_t5": -1.37697,
           "tfm_projection": "BEARISH",
-          "current_ratio": -1.364748,
+          "current_ratio": -1.368767,
           "chr_median_t5": -1.37697,
           "chr_width_t5": 0.027054,
           "realized_return": null
@@ -19112,7 +19104,7 @@ export const MOCK_DATA: any = {
           "status": "crisis",
           "tfm_t5": -1.441907,
           "tfm_projection": "BULLISH",
-          "current_ratio": -1.447541,
+          "current_ratio": -1.45083,
           "chr_median_t5": -1.441907,
           "chr_width_t5": 0.028585,
           "realized_return": null
@@ -19121,15 +19113,15 @@ export const MOCK_DATA: any = {
           "ratio_id": "R20",
           "numerator": "VNQ",
           "denominator": "IEF",
-          "direction": "LONG_DEN",
-          "long_ticker": "IEF",
-          "short_ticker": "VNQ",
+          "direction": "LONG_NUM",
+          "long_ticker": "VNQ",
+          "short_ticker": "IEF",
           "bet_quality": 0.9685,
           "is_active": false,
           "status": "crisis",
           "tfm_t5": 0.062088,
-          "tfm_projection": "BEARISH",
-          "current_ratio": 0.065123,
+          "tfm_projection": "BULLISH",
+          "current_ratio": 0.056804,
           "chr_median_t5": 0.062088,
           "chr_width_t5": 0.031529,
           "realized_return": null
@@ -19163,7 +19155,7 @@ export const MOCK_DATA: any = {
           "status": "crisis",
           "tfm_t5": 0.233872,
           "tfm_projection": "BEARISH",
-          "current_ratio": 0.239891,
+          "current_ratio": 0.244183,
           "chr_median_t5": 0.233872,
           "chr_width_t5": 0.032298,
           "realized_return": null
@@ -19180,7 +19172,7 @@ export const MOCK_DATA: any = {
           "status": "crisis",
           "tfm_t5": 0.267759,
           "tfm_projection": "BULLISH",
-          "current_ratio": 0.25857,
+          "current_ratio": 0.266301,
           "chr_median_t5": 0.267759,
           "chr_width_t5": 0.036679,
           "realized_return": null
@@ -19214,7 +19206,7 @@ export const MOCK_DATA: any = {
           "status": "crisis",
           "tfm_t5": 0.179001,
           "tfm_projection": "BEARISH",
-          "current_ratio": 0.179179,
+          "current_ratio": 0.180753,
           "chr_median_t5": 0.179001,
           "chr_width_t5": 0.039773,
           "realized_return": null
@@ -19223,15 +19215,15 @@ export const MOCK_DATA: any = {
           "ratio_id": "R13",
           "numerator": "XLK",
           "denominator": "XLE",
-          "direction": "LONG_NUM",
-          "long_ticker": "XLK",
-          "short_ticker": "XLE",
+          "direction": "LONG_DEN",
+          "long_ticker": "XLE",
+          "short_ticker": "XLK",
           "bet_quality": 0.9451,
           "is_active": false,
           "status": "crisis",
           "tfm_t5": 0.941124,
-          "tfm_projection": "BULLISH",
-          "current_ratio": 0.938518,
+          "tfm_projection": "BEARISH",
+          "current_ratio": 0.943646,
           "chr_median_t5": 0.941124,
           "chr_width_t5": 0.054948,
           "realized_return": null
@@ -37460,7 +37452,7 @@ export const MOCK_DATA: any = {
           "ratio_id": "R07",
           "numerator": "XLF",
           "denominator": "XLU",
-          "current_value": 0.245193,
+          "current_value": 0.249485,
           "median": 0.2338,
           "upper_95": 0.250501,
           "lower_5": 0.217099,
@@ -37473,7 +37465,7 @@ export const MOCK_DATA: any = {
           "ratio_id": "R08",
           "numerator": "QQQ",
           "denominator": "SPY",
-          "current_value": -0.070463,
+          "current_value": -0.072207,
           "median": -0.064527,
           "upper_95": -0.041063,
           "lower_5": -0.087991,
@@ -37512,7 +37504,7 @@ export const MOCK_DATA: any = {
           "ratio_id": "R11",
           "numerator": "DIA",
           "denominator": "QQQ",
-          "current_value": -0.313755,
+          "current_value": -0.312012,
           "median": -0.318581,
           "upper_95": -0.28413,
           "lower_5": -0.353033,
@@ -37525,7 +37517,7 @@ export const MOCK_DATA: any = {
           "ratio_id": "R12",
           "numerator": "XLY",
           "denominator": "XLP",
-          "current_value": 0.277676,
+          "current_value": 0.285408,
           "median": 0.267566,
           "upper_95": 0.296315,
           "lower_5": 0.238816,
@@ -37538,7 +37530,7 @@ export const MOCK_DATA: any = {
           "ratio_id": "R13",
           "numerator": "XLK",
           "denominator": "XLE",
-          "current_value": 1.030392,
+          "current_value": 1.03552,
           "median": 1.026436,
           "upper_95": 1.084065,
           "lower_5": 0.968807,
@@ -37551,7 +37543,7 @@ export const MOCK_DATA: any = {
           "ratio_id": "R14",
           "numerator": "XLV",
           "denominator": "SPY",
-          "current_value": -1.407455,
+          "current_value": -1.411473,
           "median": -1.396439,
           "upper_95": -1.368221,
           "lower_5": -1.424657,
@@ -37564,7 +37556,7 @@ export const MOCK_DATA: any = {
           "ratio_id": "R15",
           "numerator": "XLI",
           "denominator": "SPY",
-          "current_value": -1.477596,
+          "current_value": -1.480884,
           "median": -1.46939,
           "upper_95": -1.448642,
           "lower_5": -1.490137,
@@ -37577,13 +37569,13 @@ export const MOCK_DATA: any = {
           "ratio_id": "R16",
           "numerator": "XLE",
           "denominator": "XLB",
-          "current_value": 0.204174,
+          "current_value": 0.205748,
           "median": 0.205175,
           "upper_95": 0.231982,
           "lower_5": 0.178369,
           "tfm_t5": 0.205175,
-          "tfm_projection": "BULLISH",
-          "direction": "LONG_NUM",
+          "tfm_projection": "BEARISH",
+          "direction": "LONG_DEN",
           "is_active": true
         },
         {
@@ -37629,13 +37621,13 @@ export const MOCK_DATA: any = {
           "ratio_id": "R20",
           "numerator": "VNQ",
           "denominator": "IEF",
-          "current_value": 0.053622,
+          "current_value": 0.045302,
           "median": 0.052499,
           "upper_95": 0.074197,
           "lower_5": 0.030802,
           "tfm_t5": 0.052499,
-          "tfm_projection": "BEARISH",
-          "direction": "LONG_DEN",
+          "tfm_projection": "BULLISH",
+          "direction": "LONG_NUM",
           "is_active": true
         }
       ]
@@ -37775,7 +37767,7 @@ export const MOCK_DATA: any = {
           "ratio_id": "R07",
           "numerator": "XLF",
           "denominator": "XLU",
-          "current_value": 0.261573,
+          "current_value": 0.265865,
           "median": 0.253345,
           "upper_95": 0.274007,
           "lower_5": 0.232683,
@@ -37788,7 +37780,7 @@ export const MOCK_DATA: any = {
           "ratio_id": "R08",
           "numerator": "QQQ",
           "denominator": "SPY",
-          "current_value": -0.092996,
+          "current_value": -0.094739,
           "median": -0.095284,
           "upper_95": -0.08234,
           "lower_5": -0.108229,
@@ -37827,7 +37819,7 @@ export const MOCK_DATA: any = {
           "ratio_id": "R11",
           "numerator": "DIA",
           "denominator": "QQQ",
-          "current_value": -0.269849,
+          "current_value": -0.268105,
           "median": -0.264779,
           "upper_95": -0.244152,
           "lower_5": -0.285406,
@@ -37840,7 +37832,7 @@ export const MOCK_DATA: any = {
           "ratio_id": "R12",
           "numerator": "XLY",
           "denominator": "XLP",
-          "current_value": 0.2555,
+          "current_value": 0.263231,
           "median": 0.253027,
           "upper_95": 0.281171,
           "lower_5": 0.224882,
@@ -37853,7 +37845,7 @@ export const MOCK_DATA: any = {
           "ratio_id": "R13",
           "numerator": "XLK",
           "denominator": "XLE",
-          "current_value": 0.975823,
+          "current_value": 0.98095,
           "median": 0.96631,
           "upper_95": 1.004281,
           "lower_5": 0.92834,
@@ -37866,7 +37858,7 @@ export const MOCK_DATA: any = {
           "ratio_id": "R14",
           "numerator": "XLV",
           "denominator": "SPY",
-          "current_value": -1.365402,
+          "current_value": -1.36942,
           "median": -1.3632,
           "upper_95": -1.338848,
           "lower_5": -1.387552,
@@ -37879,7 +37871,7 @@ export const MOCK_DATA: any = {
           "ratio_id": "R15",
           "numerator": "XLI",
           "denominator": "SPY",
-          "current_value": -1.458358,
+          "current_value": -1.461647,
           "median": -1.449811,
           "upper_95": -1.425984,
           "lower_5": -1.473639,
@@ -37892,7 +37884,7 @@ export const MOCK_DATA: any = {
           "ratio_id": "R16",
           "numerator": "XLE",
           "denominator": "XLB",
-          "current_value": 0.165263,
+          "current_value": 0.166837,
           "median": 0.159708,
           "upper_95": 0.188721,
           "lower_5": 0.130695,
@@ -37944,13 +37936,13 @@ export const MOCK_DATA: any = {
           "ratio_id": "R20",
           "numerator": "VNQ",
           "denominator": "IEF",
-          "current_value": 0.037223,
+          "current_value": 0.028904,
           "median": 0.032449,
           "upper_95": 0.055341,
           "lower_5": 0.009556,
           "tfm_t5": 0.032449,
-          "tfm_projection": "BEARISH",
-          "direction": "LONG_DEN",
+          "tfm_projection": "BULLISH",
+          "direction": "LONG_NUM",
           "is_active": true
         }
       ]
@@ -38090,7 +38082,7 @@ export const MOCK_DATA: any = {
           "ratio_id": "R07",
           "numerator": "XLF",
           "denominator": "XLU",
-          "current_value": 0.239891,
+          "current_value": 0.244183,
           "median": 0.233872,
           "upper_95": 0.260437,
           "lower_5": 0.207307,
@@ -38103,7 +38095,7 @@ export const MOCK_DATA: any = {
           "ratio_id": "R08",
           "numerator": "QQQ",
           "denominator": "SPY",
-          "current_value": -0.103422,
+          "current_value": -0.105166,
           "median": -0.103383,
           "upper_95": -0.089597,
           "lower_5": -0.11717,
@@ -38142,7 +38134,7 @@ export const MOCK_DATA: any = {
           "ratio_id": "R11",
           "numerator": "DIA",
           "denominator": "QQQ",
-          "current_value": -0.256443,
+          "current_value": -0.254699,
           "median": -0.259418,
           "upper_95": -0.238014,
           "lower_5": -0.280822,
@@ -38155,7 +38147,7 @@ export const MOCK_DATA: any = {
           "ratio_id": "R12",
           "numerator": "XLY",
           "denominator": "XLP",
-          "current_value": 0.25857,
+          "current_value": 0.266301,
           "median": 0.267759,
           "upper_95": 0.297927,
           "lower_5": 0.237591,
@@ -38168,20 +38160,20 @@ export const MOCK_DATA: any = {
           "ratio_id": "R13",
           "numerator": "XLK",
           "denominator": "XLE",
-          "current_value": 0.938518,
+          "current_value": 0.943646,
           "median": 0.941124,
           "upper_95": 0.986318,
           "lower_5": 0.895929,
           "tfm_t5": 0.941124,
-          "tfm_projection": "BULLISH",
-          "direction": "LONG_NUM",
+          "tfm_projection": "BEARISH",
+          "direction": "LONG_DEN",
           "is_active": true
         },
         {
           "ratio_id": "R14",
           "numerator": "XLV",
           "denominator": "SPY",
-          "current_value": -1.364748,
+          "current_value": -1.368767,
           "median": -1.37697,
           "upper_95": -1.354718,
           "lower_5": -1.399222,
@@ -38194,7 +38186,7 @@ export const MOCK_DATA: any = {
           "ratio_id": "R15",
           "numerator": "XLI",
           "denominator": "SPY",
-          "current_value": -1.447541,
+          "current_value": -1.45083,
           "median": -1.441907,
           "upper_95": -1.418396,
           "lower_5": -1.465418,
@@ -38207,7 +38199,7 @@ export const MOCK_DATA: any = {
           "ratio_id": "R16",
           "numerator": "XLE",
           "denominator": "XLB",
-          "current_value": 0.179179,
+          "current_value": 0.180753,
           "median": 0.179001,
           "upper_95": 0.211715,
           "lower_5": 0.146288,
@@ -38259,13 +38251,13 @@ export const MOCK_DATA: any = {
           "ratio_id": "R20",
           "numerator": "VNQ",
           "denominator": "IEF",
-          "current_value": 0.065123,
+          "current_value": 0.056804,
           "median": 0.062088,
           "upper_95": 0.08802,
           "lower_5": 0.036155,
           "tfm_t5": 0.062088,
-          "tfm_projection": "BEARISH",
-          "direction": "LONG_DEN",
+          "tfm_projection": "BULLISH",
+          "direction": "LONG_NUM",
           "is_active": true
         }
       ]
@@ -52726,8 +52718,8 @@ export const MOCK_DATA: any = {
       },
       {
         "date": "2026-12-11",
-        "decay_value": 0.9611,
-        "avg_correlation": 0.3727,
+        "decay_value": 0.9605,
+        "avg_correlation": 0.3705,
         "regime": 3
       }
     ]
@@ -52765,738 +52757,738 @@ export const MOCK_DATA: any = {
       "matrix": [
         [
           1.0,
-          0.9846,
-          0.9935,
-          0.9692,
-          0.9843,
-          0.978,
-          0.8464,
-          0.9392,
-          0.9311,
-          0.9852,
-          0.9681,
-          0.9625,
-          0.6693,
-          0.729,
-          0.9378,
-          0.7805,
-          0.8927,
-          0.8829,
-          0.8277,
-          -0.7999,
-          -0.8324,
-          -0.8522,
-          -0.491,
-          -1.0,
-          -0.984,
-          -0.992
-        ],
-        [
-          0.9846,
-          1.0,
-          0.9842,
-          0.943,
-          0.9385,
-          0.956,
-          0.906,
-          0.8729,
-          0.8545,
-          0.9504,
-          0.913,
-          0.9947,
-          0.5357,
-          0.6595,
-          0.9,
-          0.6605,
-          0.8831,
-          0.9012,
-          0.9078,
-          -0.892,
-          -0.91,
-          -0.8644,
-          -0.6096,
-          -0.9852,
-          -1.0,
-          -0.9825
-        ],
-        [
-          0.9935,
-          0.9842,
-          1.0,
-          0.9683,
-          0.971,
-          0.9766,
-          0.8886,
-          0.9136,
-          0.9085,
-          0.9707,
-          0.9576,
-          0.9668,
-          0.627,
-          0.768,
-          0.9546,
-          0.7552,
-          0.9318,
-          0.9184,
-          0.8549,
-          -0.8197,
-          -0.8652,
-          -0.8891,
-          -0.5396,
-          -0.994,
-          -0.9844,
-          -0.9998
-        ],
-        [
-          0.9692,
-          0.943,
-          0.9683,
-          1.0,
-          0.9677,
-          0.9099,
-          0.8433,
-          0.9572,
-          0.937,
-          0.9872,
-          0.9765,
-          0.9238,
-          0.7285,
-          0.6919,
-          0.9801,
-          0.7761,
-          0.8482,
-          0.801,
-          0.8047,
-          -0.7463,
-          -0.7981,
-          -0.7581,
-          -0.5414,
-          -0.9677,
-          -0.9434,
-          -0.9636
-        ],
-        [
-          0.9843,
-          0.9385,
-          0.971,
-          0.9677,
-          1.0,
-          0.9665,
-          0.7591,
-          0.9794,
-          0.9804,
-          0.9916,
-          0.9944,
-          0.9005,
-          0.7866,
-          0.7676,
-          0.947,
-          0.8757,
-          0.8684,
-          0.8304,
-          0.7218,
-          -0.6823,
-          -0.7273,
-          -0.8055,
-          -0.3596,
-          -0.9836,
-          -0.9372,
-          -0.9695
-        ],
-        [
-          0.978,
-          0.956,
-          0.9766,
-          0.9099,
-          0.9665,
-          1.0,
-          0.8053,
-          0.8958,
-          0.9099,
-          0.9415,
-          0.9397,
-          0.925,
-          0.6375,
-          0.8181,
-          0.8986,
-          0.8061,
-          0.9341,
-          0.9319,
-          0.7726,
-          -0.7554,
-          -0.7949,
-          -0.9196,
-          -0.3846,
-          -0.9793,
-          -0.9549,
-          -0.9796
-        ],
-        [
-          0.8464,
-          0.906,
-          0.8886,
-          0.8433,
-          0.7591,
-          0.8053,
-          1.0,
-          0.6632,
-          0.635,
-          0.7901,
-          0.7454,
-          0.9343,
-          0.2567,
-          0.596,
-          0.8406,
-          0.3946,
-          0.8671,
-          0.8871,
-          0.9777,
-          -0.9426,
-          -0.9849,
-          -0.8435,
-          -0.8451,
-          -0.8481,
-          -0.9096,
-          -0.8881
-        ],
-        [
-          0.9392,
-          0.8729,
-          0.9136,
-          0.9572,
-          0.9794,
-          0.8958,
-          0.6632,
-          1.0,
-          0.9934,
-          0.9805,
-          0.9886,
-          0.8279,
-          0.878,
-          0.6927,
+          0.9619,
+          0.9589,
+          0.9676,
+          0.9673,
+          -0.1165,
+          0.3283,
+          0.9655,
+          0.1911,
+          0.6636,
           0.928,
-          0.9025,
-          0.7672,
-          0.7041,
-          0.6259,
-          -0.5742,
-          -0.6189,
-          -0.6729,
-          -0.2868,
-          -0.9369,
-          -0.8711,
-          -0.9088
+          0.9574,
+          0.2024,
+          0.1421,
+          0.0355,
+          0.6348,
+          -0.3123,
+          -0.3021,
+          0.7868,
+          0.3668,
+          0.2004,
+          0.0578,
+          0.5885,
+          -0.9954,
+          -0.9513,
+          -0.9591
         ],
         [
-          0.9311,
-          0.8545,
-          0.9085,
-          0.937,
-          0.9804,
-          0.9099,
-          0.635,
-          0.9934,
+          0.9619,
           1.0,
-          0.967,
-          0.9882,
-          0.8018,
-          0.8927,
-          0.7573,
-          0.9232,
-          0.9414,
-          0.7939,
-          0.7256,
-          0.5832,
-          -0.5314,
-          -0.5855,
-          -0.7046,
-          -0.2153,
-          -0.9294,
-          -0.8524,
-          -0.906
+          0.9505,
+          0.9895,
+          0.8945,
+          -0.1029,
+          0.4071,
+          0.9738,
+          -0.0395,
+          0.4981,
+          0.9806,
+          0.9879,
+          0.1851,
+          0.1157,
+          0.1284,
+          0.4995,
+          -0.1902,
+          -0.1753,
+          0.912,
+          0.4411,
+          0.1896,
+          0.0586,
+          0.6312,
+          -0.9694,
+          -0.9984,
+          -0.9509
         ],
         [
-          0.9852,
-          0.9504,
+          0.9589,
+          0.9505,
+          1.0,
+          0.9567,
+          0.9007,
+          0.1501,
+          0.5723,
+          0.9838,
+          -0.0201,
+          0.5279,
+          0.9158,
+          0.9762,
+          0.0139,
+          0.2227,
+          0.2672,
+          0.3961,
+          -0.142,
+          -0.124,
+          0.8703,
+          0.1653,
+          -0.017,
+          -0.0094,
+          0.4259,
+          -0.951,
+          -0.9454,
+          -1.0
+        ],
+        [
+          0.9676,
+          0.9895,
+          0.9567,
+          1.0,
+          0.9339,
+          -0.1031,
+          0.3768,
+          0.9903,
+          -0.042,
+          0.5918,
+          0.9422,
           0.9707,
-          0.9872,
-          0.9916,
-          0.9415,
-          0.7901,
-          0.9805,
-          0.967,
-          1.0,
-          0.9898,
-          0.9215,
-          0.7676,
-          0.6971,
-          0.9533,
-          0.8273,
-          0.837,
-          0.8012,
-          0.7651,
-          -0.7224,
-          -0.7603,
-          -0.7648,
-          -0.4434,
-          -0.9839,
-          -0.9494,
-          -0.9667
+          0.2643,
+          0.2498,
+          0.2013,
+          0.5263,
+          -0.108,
+          -0.0963,
+          0.8748,
+          0.4378,
+          0.2472,
+          0.1776,
+          0.6655,
+          -0.9614,
+          -0.9802,
+          -0.9558
         ],
         [
-          0.9681,
-          0.913,
-          0.9576,
-          0.9765,
-          0.9944,
-          0.9397,
-          0.7454,
-          0.9886,
-          0.9882,
-          0.9898,
+          0.9673,
+          0.8945,
+          0.9007,
+          0.9339,
           1.0,
-          0.8733,
-          0.8241,
-          0.7703,
-          0.9653,
-          0.8899,
-          0.8543,
-          0.7968,
-          0.6944,
-          -0.6407,
-          -0.6974,
-          -0.7694,
-          -0.3556,
-          -0.9669,
-          -0.9121,
-          -0.9552
+          -0.2029,
+          0.1759,
+          0.9317,
+          0.2501,
+          0.8259,
+          0.8175,
+          0.869,
+          0.3849,
+          0.3238,
+          0.0713,
+          0.7257,
+          -0.2209,
+          -0.2191,
+          0.6527,
+          0.4104,
+          0.3582,
+          0.2711,
+          0.6673,
+          -0.9419,
+          -0.8702,
+          -0.8988
         ],
         [
-          0.9625,
-          0.9947,
-          0.9668,
-          0.9238,
-          0.9005,
-          0.925,
-          0.9343,
-          0.8279,
-          0.8018,
-          0.9215,
-          0.8733,
+          -0.1165,
+          -0.1029,
+          0.1501,
+          -0.1031,
+          -0.2029,
           1.0,
-          0.4589,
-          0.6079,
-          0.8762,
-          0.5821,
-          0.8643,
-          0.8935,
-          0.9452,
-          -0.9321,
-          -0.9445,
-          -0.8516,
-          -0.6836,
-          -0.9632,
-          -0.9952,
-          -0.9645
+          0.8431,
+          0.0222,
+          -0.4371,
+          -0.3872,
+          -0.0916,
+          0.0339,
+          -0.8018,
+          0.1699,
+          0.6394,
+          -0.74,
+          0.3501,
+          0.3763,
+          0.1584,
+          -0.89,
+          -0.894,
+          -0.4182,
+          -0.7437,
+          0.1302,
+          0.0859,
+          -0.1507
         ],
         [
-          0.6693,
-          0.5357,
-          0.627,
-          0.7285,
-          0.7866,
-          0.6375,
-          0.2567,
-          0.878,
-          0.8927,
-          0.7676,
-          0.8241,
-          0.4589,
+          0.3283,
+          0.4071,
+          0.5723,
+          0.3768,
+          0.1759,
+          0.8431,
           1.0,
-          0.598,
-          0.7272,
-          0.9409,
-          0.4913,
-          0.3654,
-          0.1843,
-          -0.113,
-          -0.1762,
-          -0.3538,
-          0.135,
-          -0.6653,
-          -0.5324,
-          -0.622
+          0.469,
+          -0.5097,
+          -0.2626,
+          0.438,
+          0.5245,
+          -0.6967,
+          0.0804,
+          0.6082,
+          -0.5042,
+          0.2076,
+          0.2426,
+          0.6593,
+          -0.5427,
+          -0.7552,
+          -0.4419,
+          -0.3696,
+          -0.3368,
+          -0.4319,
+          -0.5742
         ],
         [
-          0.729,
-          0.6595,
-          0.768,
-          0.6919,
-          0.7676,
-          0.8181,
-          0.596,
-          0.6927,
-          0.7573,
-          0.6971,
-          0.7703,
-          0.6079,
-          0.598,
+          0.9655,
+          0.9738,
+          0.9838,
+          0.9903,
+          0.9317,
+          0.0222,
+          0.469,
           1.0,
-          0.7941,
-          0.8079,
-          0.9101,
-          0.8374,
-          0.4555,
-          -0.3964,
-          -0.5145,
-          -0.8637,
-          -0.1123,
-          -0.732,
-          -0.6604,
-          -0.7792
+          -0.0595,
+          0.5883,
+          0.9208,
+          0.9727,
+          0.1782,
+          0.2985,
+          0.2801,
+          0.4616,
+          -0.0716,
+          -0.0577,
+          0.8729,
+          0.3129,
+          0.1448,
+          0.1435,
+          0.572,
+          -0.9533,
+          -0.9639,
+          -0.9827
         ],
         [
-          0.9378,
-          0.9,
-          0.9546,
-          0.9801,
-          0.947,
-          0.8986,
-          0.8406,
+          0.1911,
+          -0.0395,
+          -0.0201,
+          -0.042,
+          0.2501,
+          -0.4371,
+          -0.5097,
+          -0.0595,
+          1.0,
+          0.4866,
+          -0.0164,
+          -0.0463,
+          0.1494,
+          -0.3526,
+          -0.7849,
+          0.7065,
+          -0.813,
+          -0.8305,
+          -0.378,
+          0.0991,
+          0.2238,
+          -0.1811,
+          0.0532,
+          -0.1926,
+          0.0562,
+          0.0174
+        ],
+        [
+          0.6636,
+          0.4981,
+          0.5279,
+          0.5918,
+          0.8259,
+          -0.3872,
+          -0.2626,
+          0.5883,
+          0.4866,
+          1.0,
+          0.3631,
+          0.439,
+          0.652,
+          0.5209,
+          -0.0253,
+          0.8269,
+          -0.1345,
+          -0.1527,
+          0.131,
+          0.3864,
+          0.5976,
+          0.5708,
+          0.6321,
+          -0.6046,
+          -0.4505,
+          -0.523
+        ],
+        [
           0.928,
-          0.9232,
-          0.9533,
-          0.9653,
-          0.8762,
-          0.7272,
-          0.7941,
+          0.9806,
+          0.9158,
+          0.9422,
+          0.8175,
+          -0.0916,
+          0.438,
+          0.9208,
+          -0.0164,
+          0.3631,
           1.0,
-          0.7985,
-          0.8983,
-          0.828,
-          0.7626,
-          -0.6868,
-          -0.7692,
-          -0.7953,
-          -0.5092,
-          -0.937,
-          -0.9014,
-          -0.9527
-        ],
-        [
-          0.7805,
-          0.6605,
-          0.7552,
-          0.7761,
-          0.8757,
-          0.8061,
-          0.3946,
-          0.9025,
-          0.9414,
-          0.8273,
-          0.8899,
-          0.5821,
-          0.9409,
-          0.8079,
-          0.7985,
-          1.0,
-          0.7026,
-          0.6049,
-          0.3073,
-          -0.2522,
-          -0.3261,
-          -0.6112,
-          0.1,
-          -0.7792,
-          -0.6575,
-          -0.7568
-        ],
-        [
-          0.8927,
-          0.8831,
-          0.9318,
-          0.8482,
-          0.8684,
-          0.9341,
-          0.8671,
-          0.7672,
-          0.7939,
-          0.837,
-          0.8543,
-          0.8643,
-          0.4913,
-          0.9101,
-          0.8983,
-          0.7026,
-          1.0,
-          0.9793,
-          0.7823,
-          -0.7402,
-          -0.8229,
-          -0.9755,
-          -0.4767,
-          -0.8956,
-          -0.8849,
-          -0.9388
-        ],
-        [
-          0.8829,
-          0.9012,
-          0.9184,
-          0.801,
-          0.8304,
-          0.9319,
-          0.8871,
-          0.7041,
-          0.7256,
-          0.8012,
-          0.7968,
-          0.8935,
-          0.3654,
-          0.8374,
-          0.828,
-          0.6049,
-          0.9793,
-          1.0,
-          0.836,
-          -0.8209,
-          -0.8763,
-          -0.9956,
-          -0.5261,
-          -0.8866,
-          -0.9026,
-          -0.926
-        ],
-        [
-          0.8277,
-          0.9078,
-          0.8549,
-          0.8047,
-          0.7218,
-          0.7726,
-          0.9777,
-          0.6259,
-          0.5832,
-          0.7651,
-          0.6944,
-          0.9452,
-          0.1843,
-          0.4555,
-          0.7626,
-          0.3073,
-          0.7823,
-          0.836,
-          1.0,
+          0.9803,
+          0.0618,
+          -0.0735,
+          0.0181,
+          0.4531,
+          -0.3095,
+          -0.2908,
+          0.9269,
+          0.4172,
+          0.0951,
+          -0.1156,
+          0.5529,
+          -0.9534,
           -0.9892,
-          -0.9958,
-          -0.7846,
-          -0.8744,
-          -0.8291,
-          -0.9106,
-          -0.8522
+          -0.9181
         ],
         [
-          -0.7999,
-          -0.892,
-          -0.8197,
-          -0.7463,
-          -0.6823,
-          -0.7554,
-          -0.9426,
+          0.9574,
+          0.9879,
+          0.9762,
+          0.9707,
+          0.869,
+          0.0339,
+          0.5245,
+          0.9727,
+          -0.0463,
+          0.439,
+          0.9803,
+          1.0,
+          0.0386,
+          0.0803,
+          0.1614,
+          0.4169,
+          -0.211,
+          -0.1919,
+          0.9289,
+          0.3031,
+          0.0393,
+          -0.0586,
+          0.5037,
+          -0.967,
+          -0.9904,
+          -0.9773
+        ],
+        [
+          0.2024,
+          0.1851,
+          0.0139,
+          0.2643,
+          0.3849,
+          -0.8018,
+          -0.6967,
+          0.1782,
+          0.1494,
+          0.652,
+          0.0618,
+          0.0386,
+          1.0,
+          0.4512,
+          -0.0985,
+          0.6618,
+          0.159,
+          0.1297,
+          -0.0829,
+          0.8087,
+          0.984,
+          0.8695,
+          0.8558,
+          -0.1631,
+          -0.1445,
+          -0.0078
+        ],
+        [
+          0.1421,
+          0.1157,
+          0.2227,
+          0.2498,
+          0.3238,
+          0.1699,
+          0.0804,
+          0.2985,
+          -0.3526,
+          0.5209,
+          -0.0735,
+          0.0803,
+          0.4512,
+          1.0,
+          0.7671,
+          0.0038,
+          0.762,
+          0.7513,
+          0.0463,
+          -0.0234,
+          0.2858,
+          0.8076,
+          0.2742,
+          -0.0541,
+          -0.0721,
+          -0.2135
+        ],
+        [
+          0.0355,
+          0.1284,
+          0.2672,
+          0.2013,
+          0.0713,
+          0.6394,
+          0.6082,
+          0.2801,
+          -0.7849,
+          -0.0253,
+          0.0181,
+          0.1614,
+          -0.0985,
+          0.7671,
+          1.0,
+          -0.5304,
+          0.8752,
+          0.8878,
+          0.3245,
+          -0.3451,
+          -0.2538,
+          0.3673,
+          -0.0934,
+          0.0174,
+          -0.118,
+          -0.2612
+        ],
+        [
+          0.6348,
+          0.4995,
+          0.3961,
+          0.5263,
+          0.7257,
+          -0.74,
+          -0.5042,
+          0.4616,
+          0.7065,
+          0.8269,
+          0.4531,
+          0.4169,
+          0.6618,
+          0.0038,
+          -0.5304,
+          1.0,
+          -0.5545,
+          -0.5734,
+          0.1154,
+          0.6708,
+          0.7116,
+          0.3121,
+          0.732,
+          -0.6239,
+          -0.47,
+          -0.3954
+        ],
+        [
+          -0.3123,
+          -0.1902,
+          -0.142,
+          -0.108,
+          -0.2209,
+          0.3501,
+          0.2076,
+          -0.0716,
+          -0.813,
+          -0.1345,
+          -0.3095,
+          -0.211,
+          0.159,
+          0.762,
+          0.8752,
+          -0.5545,
+          1.0,
+          0.9993,
+          -0.0016,
+          -0.151,
+          0.0196,
+          0.592,
+          -0.0132,
+          0.3655,
+          0.2051,
+          0.1492
+        ],
+        [
+          -0.3021,
+          -0.1753,
+          -0.124,
+          -0.0963,
+          -0.2191,
+          0.3763,
+          0.2426,
+          -0.0577,
+          -0.8305,
+          -0.1527,
+          -0.2908,
+          -0.1919,
+          0.1297,
+          0.7513,
+          0.8878,
+          -0.5734,
+          0.9993,
+          1.0,
+          0.0244,
+          -0.1665,
+          -0.0093,
+          0.5668,
+          -0.027,
+          0.3536,
+          0.1886,
+          0.1311
+        ],
+        [
+          0.7868,
+          0.912,
+          0.8703,
+          0.8748,
+          0.6527,
+          0.1584,
+          0.6593,
+          0.8729,
+          -0.378,
+          0.131,
+          0.9269,
+          0.9289,
+          -0.0829,
+          0.0463,
+          0.3245,
+          0.1154,
+          -0.0016,
+          0.0244,
+          1.0,
+          0.2627,
+          -0.0829,
+          -0.1069,
+          0.414,
+          -0.8099,
+          -0.9279,
+          -0.8717
+        ],
+        [
+          0.3668,
+          0.4411,
+          0.1653,
+          0.4378,
+          0.4104,
+          -0.89,
+          -0.5427,
+          0.3129,
+          0.0991,
+          0.3864,
+          0.4172,
+          0.3031,
+          0.8087,
+          -0.0234,
+          -0.3451,
+          0.6708,
+          -0.151,
+          -0.1665,
+          0.2627,
+          1.0,
+          0.879,
+          0.4902,
+          0.929,
+          -0.3829,
+          -0.4293,
+          -0.1641
+        ],
+        [
+          0.2004,
+          0.1896,
+          -0.017,
+          0.2472,
+          0.3582,
+          -0.894,
+          -0.7552,
+          0.1448,
+          0.2238,
+          0.5976,
+          0.0951,
+          0.0393,
+          0.984,
+          0.2858,
+          -0.2538,
+          0.7116,
+          0.0196,
+          -0.0093,
+          -0.0829,
+          0.879,
+          1.0,
+          0.7721,
+          0.872,
+          -0.1763,
+          -0.1549,
+          0.0217
+        ],
+        [
+          0.0578,
+          0.0586,
+          -0.0094,
+          0.1776,
+          0.2711,
+          -0.4182,
+          -0.4419,
+          0.1435,
+          -0.1811,
+          0.5708,
+          -0.1156,
+          -0.0586,
+          0.8695,
+          0.8076,
+          0.3673,
+          0.3121,
+          0.592,
+          0.5668,
+          -0.1069,
+          0.4902,
+          0.7721,
+          1.0,
+          0.641,
+          0.0114,
+          -0.0124,
+          0.0184
+        ],
+        [
+          0.5885,
+          0.6312,
+          0.4259,
+          0.6655,
+          0.6673,
+          -0.7437,
+          -0.3696,
+          0.572,
+          0.0532,
+          0.6321,
+          0.5529,
+          0.5037,
+          0.8558,
+          0.2742,
+          -0.0934,
+          0.732,
+          -0.0132,
+          -0.027,
+          0.414,
+          0.929,
+          0.872,
+          0.641,
+          1.0,
+          -0.5777,
+          -0.6068,
+          -0.4225
+        ],
+        [
+          -0.9954,
+          -0.9694,
+          -0.951,
+          -0.9614,
+          -0.9419,
+          0.1302,
+          -0.3368,
+          -0.9533,
+          -0.1926,
+          -0.6046,
+          -0.9534,
+          -0.967,
+          -0.1631,
+          -0.0541,
+          0.0174,
+          -0.6239,
+          0.3655,
+          0.3536,
+          -0.8099,
+          -0.3829,
+          -0.1763,
+          0.0114,
+          -0.5777,
+          1.0,
+          0.9637,
+          0.952
+        ],
+        [
+          -0.9513,
+          -0.9984,
+          -0.9454,
+          -0.9802,
+          -0.8702,
+          0.0859,
+          -0.4319,
+          -0.9639,
+          0.0562,
+          -0.4505,
+          -0.9892,
+          -0.9904,
+          -0.1445,
+          -0.0721,
+          -0.118,
+          -0.47,
+          0.2051,
+          0.1886,
+          -0.9279,
+          -0.4293,
+          -0.1549,
+          -0.0124,
+          -0.6068,
+          0.9637,
+          1.0,
+          0.9463
+        ],
+        [
+          -0.9591,
+          -0.9509,
+          -1.0,
+          -0.9558,
+          -0.8988,
+          -0.1507,
           -0.5742,
-          -0.5314,
-          -0.7224,
-          -0.6407,
-          -0.9321,
-          -0.113,
-          -0.3964,
-          -0.6868,
-          -0.2522,
-          -0.7402,
-          -0.8209,
-          -0.9892,
-          1.0,
-          0.9853,
-          0.7726,
-          0.848,
-          0.8017,
-          0.894,
-          0.8176
-        ],
-        [
-          -0.8324,
-          -0.91,
-          -0.8652,
-          -0.7981,
-          -0.7273,
-          -0.7949,
-          -0.9849,
-          -0.6189,
-          -0.5855,
-          -0.7603,
-          -0.6974,
-          -0.9445,
-          -0.1762,
-          -0.5145,
-          -0.7692,
-          -0.3261,
-          -0.8229,
-          -0.8763,
-          -0.9958,
-          0.9853,
-          1.0,
-          0.832,
-          0.8519,
-          0.8344,
-          0.9129,
-          0.8645
-        ],
-        [
-          -0.8522,
-          -0.8644,
-          -0.8891,
-          -0.7581,
-          -0.8055,
-          -0.9196,
-          -0.8435,
-          -0.6729,
-          -0.7046,
-          -0.7648,
-          -0.7694,
-          -0.8516,
-          -0.3538,
-          -0.8637,
-          -0.7953,
-          -0.6112,
-          -0.9755,
-          -0.9956,
-          -0.7846,
-          0.7726,
-          0.832,
-          1.0,
-          0.4583,
-          0.8563,
-          0.8655,
-          0.8985
-        ],
-        [
-          -0.491,
-          -0.6096,
-          -0.5396,
-          -0.5414,
-          -0.3596,
-          -0.3846,
-          -0.8451,
-          -0.2868,
-          -0.2153,
-          -0.4434,
-          -0.3556,
-          -0.6836,
-          0.135,
-          -0.1123,
-          -0.5092,
-          0.1,
-          -0.4767,
-          -0.5261,
-          -0.8744,
-          0.848,
-          0.8519,
-          0.4583,
-          1.0,
-          0.4915,
-          0.6153,
-          0.533
-        ],
-        [
-          -1.0,
-          -0.9852,
-          -0.994,
-          -0.9677,
-          -0.9836,
-          -0.9793,
-          -0.8481,
-          -0.9369,
-          -0.9294,
-          -0.9839,
-          -0.9669,
-          -0.9632,
-          -0.6653,
-          -0.732,
-          -0.937,
-          -0.7792,
-          -0.8956,
-          -0.8866,
-          -0.8291,
-          0.8017,
-          0.8344,
-          0.8563,
-          0.4915,
-          1.0,
-          0.9845,
-          0.9927
-        ],
-        [
-          -0.984,
-          -1.0,
-          -0.9844,
-          -0.9434,
-          -0.9372,
-          -0.9549,
-          -0.9096,
-          -0.8711,
-          -0.8524,
-          -0.9494,
-          -0.9121,
-          -0.9952,
-          -0.5324,
-          -0.6604,
-          -0.9014,
-          -0.6575,
-          -0.8849,
-          -0.9026,
-          -0.9106,
-          0.894,
-          0.9129,
-          0.8655,
-          0.6153,
-          0.9845,
-          1.0,
-          0.9827
-        ],
-        [
-          -0.992,
-          -0.9825,
-          -0.9998,
-          -0.9636,
-          -0.9695,
-          -0.9796,
-          -0.8881,
-          -0.9088,
-          -0.906,
-          -0.9667,
-          -0.9552,
-          -0.9645,
-          -0.622,
-          -0.7792,
-          -0.9527,
-          -0.7568,
-          -0.9388,
-          -0.926,
-          -0.8522,
-          0.8176,
-          0.8645,
-          0.8985,
-          0.533,
-          0.9927,
-          0.9827,
+          -0.9827,
+          0.0174,
+          -0.523,
+          -0.9181,
+          -0.9773,
+          -0.0078,
+          -0.2135,
+          -0.2612,
+          -0.3954,
+          0.1492,
+          0.1311,
+          -0.8717,
+          -0.1641,
+          0.0217,
+          0.0184,
+          -0.4225,
+          0.952,
+          0.9463,
           1.0
         ]
       ],
-      "as_of_date": "2026-12-18",
+      "as_of_date": "2026-12-24",
       "window": "1w",
-      "avg_correlation": 0.1786,
+      "avg_correlation": 0.1253,
       "max_correlation": 1.0,
-      "n_high_pairs": 206
+      "n_high_pairs": 83
     },
     "1m": {
       "tickers": [
@@ -53530,738 +53522,738 @@ export const MOCK_DATA: any = {
       "matrix": [
         [
           1.0,
-          0.9772,
-          0.9346,
-          0.9263,
-          0.9295,
-          0.9241,
-          0.9144,
-          0.7452,
-          0.3488,
-          0.8496,
-          0.9287,
-          0.959,
-          0.147,
-          0.6166,
-          0.3594,
-          0.8977,
-          0.5629,
-          0.5929,
-          0.875,
-          -0.5102,
-          -0.593,
-          -0.3145,
-          -0.1417,
-          -0.9992,
-          -0.9777,
-          -0.9276
-        ],
-        [
-          0.9772,
-          1.0,
-          0.8844,
-          0.8952,
+          0.9554,
+          0.8944,
+          0.8655,
+          0.9372,
+          0.842,
+          0.8239,
+          0.6729,
+          0.5765,
           0.841,
-          0.873,
-          0.9503,
-          0.6864,
-          0.2217,
-          0.7359,
-          0.9071,
-          0.9935,
-          -0.0271,
-          0.5186,
-          0.1969,
-          0.8551,
-          0.4819,
-          0.5056,
-          0.9479,
-          -0.509,
-          -0.5943,
-          -0.2641,
-          -0.1576,
-          -0.9756,
-          -0.9997,
-          -0.8704
+          0.8868,
+          0.929,
+          0.3762,
+          0.5754,
+          0.4376,
+          0.8156,
+          0.4434,
+          0.5691,
+          0.78,
+          -0.6536,
+          -0.6494,
+          -0.3249,
+          -0.3036,
+          -0.9772,
+          -0.9461,
+          -0.8206
         ],
         [
-          0.9346,
-          0.8844,
+          0.9554,
           1.0,
-          0.9672,
-          0.9447,
-          0.9491,
-          0.8437,
-          0.8878,
-          0.4411,
-          0.9063,
-          0.9469,
-          0.8525,
-          0.3461,
-          0.7069,
-          0.5133,
-          0.9088,
-          0.7542,
-          0.7851,
-          0.772,
-          -0.4651,
-          -0.5355,
-          -0.3576,
-          -0.1201,
-          -0.9406,
-          -0.8847,
-          -0.9976
+          0.8404,
+          0.8228,
+          0.8195,
+          0.7173,
+          0.8865,
+          0.5871,
+          0.3932,
+          0.6683,
+          0.8495,
+          0.9899,
+          0.1951,
+          0.432,
+          0.2334,
+          0.758,
+          0.332,
+          0.4527,
+          0.9133,
+          -0.6605,
+          -0.6563,
+          -0.2794,
+          -0.3284,
+          -0.9205,
+          -0.9844,
+          -0.7487
         ],
         [
-          0.9263,
-          0.8952,
-          0.9672,
+          0.8944,
+          0.8404,
           1.0,
-          0.927,
-          0.9369,
-          0.8501,
-          0.9,
-          0.3649,
-          0.8573,
-          0.9771,
-          0.8779,
-          0.3046,
-          0.679,
-          0.4085,
-          0.8802,
-          0.7098,
-          0.7455,
-          0.8159,
-          -0.4231,
-          -0.5064,
-          -0.2764,
-          -0.0717,
-          -0.931,
-          -0.8961,
-          -0.9635
+          0.947,
+          0.9059,
+          0.8651,
+          0.7649,
+          0.8414,
+          0.5973,
+          0.8412,
+          0.917,
+          0.8132,
+          0.4545,
+          0.616,
+          0.5018,
+          0.7892,
+          0.6291,
+          0.7099,
+          0.7157,
+          -0.5442,
+          -0.5456,
+          -0.374,
+          -0.2334,
+          -0.9282,
+          -0.8741,
+          -0.9787
         ],
         [
-          0.9295,
+          0.8655,
+          0.8228,
+          0.947,
+          1.0,
+          0.8986,
+          0.8575,
+          0.7355,
+          0.8901,
+          0.5234,
+          0.8067,
+          0.9594,
+          0.8103,
+          0.5071,
+          0.6082,
+          0.4361,
+          0.7691,
+          0.6326,
+          0.7393,
+          0.721,
+          -0.489,
+          -0.4955,
+          -0.2436,
+          -0.1744,
+          -0.8759,
+          -0.836,
+          -0.9039
+        ],
+        [
+          0.9372,
+          0.8195,
+          0.9059,
+          0.8986,
+          1.0,
+          0.9246,
+          0.6758,
+          0.7752,
+          0.6645,
+          0.9462,
+          0.8832,
+          0.7845,
+          0.5984,
+          0.6577,
+          0.6293,
+          0.7936,
+          0.5646,
+          0.7049,
+          0.5777,
+          -0.5509,
+          -0.5413,
+          -0.2942,
+          -0.1876,
+          -0.9386,
+          -0.8224,
+          -0.8668
+        ],
+        [
+          0.842,
+          0.7173,
+          0.8651,
+          0.8575,
+          0.9246,
+          1.0,
+          0.6607,
+          0.828,
+          0.5853,
+          0.8781,
+          0.8458,
+          0.6742,
+          0.5225,
+          0.6232,
+          0.632,
+          0.7029,
+          0.6767,
+          0.7833,
+          0.5078,
+          -0.5368,
+          -0.5191,
+          -0.3266,
+          -0.2468,
+          -0.862,
+          -0.7312,
+          -0.8395
+        ],
+        [
+          0.8239,
+          0.8865,
+          0.7649,
+          0.7355,
+          0.6758,
+          0.6607,
+          1.0,
+          0.5713,
+          0.3428,
+          0.5173,
+          0.775,
+          0.8812,
+          -0.0668,
+          0.296,
+          0.1371,
+          0.6122,
+          0.281,
+          0.322,
+          0.8769,
+          -0.5499,
+          -0.5808,
+          -0.3337,
+          -0.3509,
+          -0.7962,
+          -0.886,
+          -0.6786
+        ],
+        [
+          0.6729,
+          0.5871,
+          0.8414,
+          0.8901,
+          0.7752,
+          0.828,
+          0.5713,
+          1.0,
+          0.4341,
+          0.7329,
+          0.8425,
+          0.5551,
+          0.5681,
+          0.4886,
+          0.4949,
+          0.658,
+          0.7676,
+          0.8053,
+          0.4899,
+          -0.1887,
+          -0.1759,
+          -0.0761,
+          0.0693,
+          -0.704,
+          -0.6155,
+          -0.8243
+        ],
+        [
+          0.5765,
+          0.3932,
+          0.5973,
+          0.5234,
+          0.6645,
+          0.5853,
+          0.3428,
+          0.4341,
+          1.0,
+          0.7328,
+          0.5231,
+          0.3638,
+          0.4455,
+          0.7635,
+          0.3756,
+          0.5076,
+          0.2315,
+          0.2885,
+          0.1656,
+          -0.4507,
+          -0.4915,
+          -0.533,
+          -0.2231,
+          -0.5859,
+          -0.4007,
+          -0.5923
+        ],
+        [
           0.841,
-          0.9447,
-          0.927,
+          0.6683,
+          0.8412,
+          0.8067,
+          0.9462,
+          0.8781,
+          0.5173,
+          0.7329,
+          0.7328,
           1.0,
-          0.9433,
-          0.7687,
-          0.8257,
-          0.4884,
-          0.9525,
-          0.9041,
-          0.8057,
-          0.4568,
-          0.7084,
-          0.6051,
-          0.8846,
-          0.6968,
-          0.7441,
-          0.674,
-          -0.4611,
-          -0.5224,
-          -0.3407,
-          -0.0858,
-          -0.9328,
-          -0.843,
-          -0.952
+          0.7564,
+          0.6193,
+          0.6853,
+          0.6589,
+          0.7038,
+          0.7211,
+          0.6229,
+          0.7338,
+          0.4004,
+          -0.5185,
+          -0.4819,
+          -0.242,
+          -0.1843,
+          -0.8546,
+          -0.6754,
+          -0.8192
         ],
         [
-          0.9241,
-          0.873,
-          0.9491,
-          0.9369,
-          0.9433,
+          0.8868,
+          0.8495,
+          0.917,
+          0.9594,
+          0.8832,
+          0.8458,
+          0.775,
+          0.8425,
+          0.5231,
+          0.7564,
           1.0,
-          0.8276,
-          0.8612,
-          0.3816,
-          0.8939,
-          0.919,
-          0.8435,
-          0.3231,
-          0.6618,
-          0.5055,
-          0.8487,
-          0.7056,
-          0.7566,
-          0.7443,
-          -0.4694,
-          -0.5388,
-          -0.3416,
-          -0.1266,
-          -0.93,
-          -0.8708,
-          -0.9473
+          0.8221,
+          0.4009,
+          0.5858,
+          0.394,
+          0.833,
+          0.5227,
+          0.6447,
+          0.7368,
+          -0.4748,
+          -0.5055,
+          -0.2908,
+          -0.1817,
+          -0.8831,
+          -0.8555,
+          -0.8637
         ],
         [
-          0.9144,
-          0.9503,
-          0.8437,
-          0.8501,
-          0.7687,
-          0.8276,
+          0.929,
+          0.9899,
+          0.8132,
+          0.8103,
+          0.7845,
+          0.6742,
+          0.8812,
+          0.5551,
+          0.3638,
+          0.6193,
+          0.8221,
           1.0,
-          0.6811,
-          0.1655,
-          0.6461,
-          0.8645,
-          0.946,
-          -0.1407,
-          0.4386,
-          0.1585,
-          0.787,
-          0.4432,
-          0.436,
-          0.934,
-          -0.4083,
-          -0.5152,
-          -0.2837,
-          -0.1384,
-          -0.9104,
-          -0.9503,
-          -0.8221
+          0.1475,
+          0.4271,
+          0.182,
+          0.6878,
+          0.3045,
+          0.4257,
+          0.9319,
+          -0.6505,
+          -0.6544,
+          -0.276,
+          -0.3205,
+          -0.8908,
+          -0.9729,
+          -0.7189
         ],
         [
-          0.7452,
-          0.6864,
-          0.8878,
-          0.9,
-          0.8257,
-          0.8612,
-          0.6811,
-          1.0,
-          0.3301,
-          0.8011,
-          0.865,
-          0.6547,
-          0.4907,
-          0.5794,
-          0.5268,
-          0.7731,
-          0.8208,
-          0.8304,
-          0.5997,
-          -0.1788,
-          -0.2369,
-          -0.1961,
-          0.0957,
-          -0.7537,
-          -0.6847,
-          -0.8816
-        ],
-        [
-          0.3488,
-          0.2217,
-          0.4411,
-          0.3649,
-          0.4884,
-          0.3816,
-          0.1655,
-          0.3301,
-          1.0,
-          0.598,
-          0.3681,
-          0.1992,
-          0.4523,
-          0.6685,
-          0.3214,
-          0.3181,
-          0.205,
-          0.2327,
-          0.0819,
-          -0.444,
-          -0.4781,
-          -0.5934,
-          -0.2486,
-          -0.3551,
-          -0.2301,
-          -0.463
-        ],
-        [
-          0.8496,
-          0.7359,
-          0.9063,
-          0.8573,
-          0.9525,
-          0.8939,
-          0.6461,
-          0.8011,
-          0.598,
-          1.0,
-          0.8131,
-          0.6957,
-          0.5589,
-          0.6963,
-          0.6672,
-          0.8057,
-          0.7157,
-          0.7606,
-          0.5492,
-          -0.4794,
-          -0.5135,
-          -0.3425,
-          -0.1358,
-          -0.8571,
-          -0.7363,
-          -0.9146
-        ],
-        [
-          0.9287,
-          0.9071,
-          0.9469,
-          0.9771,
-          0.9041,
-          0.919,
-          0.8645,
-          0.865,
-          0.3681,
-          0.8131,
-          1.0,
-          0.886,
-          0.2224,
-          0.6431,
-          0.3504,
-          0.8963,
-          0.62,
-          0.663,
-          0.8354,
-          -0.4231,
-          -0.5217,
-          -0.3258,
-          -0.0898,
-          -0.9321,
-          -0.9093,
-          -0.9437
-        ],
-        [
-          0.959,
-          0.9935,
-          0.8525,
-          0.8779,
-          0.8057,
-          0.8435,
-          0.946,
-          0.6547,
-          0.1992,
-          0.6957,
-          0.886,
-          1.0,
-          -0.0787,
+          0.3762,
+          0.1951,
+          0.4545,
           0.5071,
-          0.1329,
-          0.8045,
-          0.438,
-          0.4603,
-          0.9626,
-          -0.5016,
-          -0.5892,
-          -0.2462,
-          -0.1505,
-          -0.9567,
-          -0.9935,
-          -0.837
+          0.5984,
+          0.5225,
+          -0.0668,
+          0.5681,
+          0.4455,
+          0.6853,
+          0.4009,
+          0.1475,
+          1.0,
+          0.5757,
+          0.6846,
+          0.4642,
+          0.5743,
+          0.6944,
+          -0.0476,
+          -0.1177,
+          -0.0566,
+          0.0753,
+          0.1482,
+          -0.4045,
+          -0.2012,
+          -0.4888
         ],
         [
-          0.147,
-          -0.0271,
-          0.3461,
-          0.3046,
-          0.4568,
-          0.3231,
-          -0.1407,
-          0.4907,
-          0.4523,
-          0.5589,
-          0.2224,
-          -0.0787,
-          1.0,
-          0.4962,
-          0.8092,
-          0.3118,
+          0.5754,
+          0.432,
+          0.616,
           0.6082,
-          0.663,
-          -0.2307,
-          -0.0667,
-          -0.0255,
-          -0.1761,
-          0.042,
-          -0.1629,
-          0.0267,
-          -0.3801
-        ],
-        [
-          0.6166,
-          0.5186,
-          0.7069,
-          0.679,
-          0.7084,
-          0.6618,
-          0.4386,
-          0.5794,
-          0.6685,
-          0.6963,
-          0.6431,
-          0.5071,
-          0.4962,
-          1.0,
-          0.4369,
-          0.5807,
-          0.4926,
-          0.5832,
-          0.4132,
-          -0.3547,
-          -0.4485,
-          -0.4944,
-          -0.0514,
-          -0.6215,
-          -0.5207,
-          -0.7334
-        ],
-        [
-          0.3594,
-          0.1969,
-          0.5133,
-          0.4085,
-          0.6051,
-          0.5055,
-          0.1585,
-          0.5268,
-          0.3214,
-          0.6672,
-          0.3504,
-          0.1329,
-          0.8092,
-          0.4369,
-          1.0,
-          0.4678,
-          0.6725,
-          0.7386,
-          -0.0296,
-          -0.1555,
-          -0.1618,
-          -0.2911,
-          -0.092,
-          -0.3724,
-          -0.1965,
-          -0.5417
-        ],
-        [
-          0.8977,
-          0.8551,
-          0.9088,
-          0.8802,
-          0.8846,
-          0.8487,
-          0.787,
-          0.7731,
-          0.3181,
-          0.8057,
-          0.8963,
-          0.8045,
-          0.3118,
-          0.5807,
-          0.4678,
-          1.0,
           0.6577,
-          0.6687,
-          0.7001,
-          -0.4095,
-          -0.4741,
-          -0.2886,
-          -0.0929,
-          -0.9015,
-          -0.8545,
-          -0.9041
-        ],
-        [
-          0.5629,
-          0.4819,
-          0.7542,
-          0.7098,
-          0.6968,
-          0.7056,
-          0.4432,
-          0.8208,
-          0.205,
-          0.7157,
-          0.62,
-          0.438,
-          0.6082,
-          0.4926,
-          0.6725,
-          0.6577,
+          0.6232,
+          0.296,
+          0.4886,
+          0.7635,
+          0.6589,
+          0.5858,
+          0.4271,
+          0.5757,
           1.0,
-          0.9624,
-          0.3538,
-          -0.1858,
-          -0.1801,
-          -0.1516,
-          0.027,
-          -0.5787,
-          -0.4808,
-          -0.7483
+          0.3972,
+          0.4783,
+          0.3686,
+          0.5622,
+          0.2797,
+          -0.399,
+          -0.4359,
+          -0.3316,
+          -0.0888,
+          -0.5423,
+          -0.4003,
+          -0.5865
         ],
         [
-          0.5929,
-          0.5056,
-          0.7851,
-          0.7455,
-          0.7441,
-          0.7566,
-          0.436,
-          0.8304,
-          0.2327,
-          0.7606,
-          0.663,
-          0.4603,
-          0.663,
-          0.5832,
-          0.7386,
-          0.6687,
-          0.9624,
+          0.4376,
+          0.2334,
+          0.5018,
+          0.4361,
+          0.6293,
+          0.632,
+          0.1371,
+          0.4949,
+          0.3756,
+          0.7038,
+          0.394,
+          0.182,
+          0.6846,
+          0.3972,
           1.0,
-          0.371,
-          -0.2345,
-          -0.2426,
-          -0.1815,
-          0.0119,
-          -0.6093,
-          -0.5039,
-          -0.7942
+          0.3765,
+          0.5694,
+          0.6506,
+          -0.0251,
+          -0.2177,
+          -0.2066,
+          -0.2137,
+          -0.1214,
+          -0.5231,
+          -0.2988,
+          -0.5907
         ],
         [
-          0.875,
-          0.9479,
-          0.772,
-          0.8159,
-          0.674,
-          0.7443,
-          0.934,
-          0.5997,
-          0.0819,
-          0.5492,
-          0.8354,
-          0.9626,
-          -0.2307,
-          0.4132,
-          -0.0296,
-          0.7001,
-          0.3538,
-          0.371,
+          0.8156,
+          0.758,
+          0.7892,
+          0.7691,
+          0.7936,
+          0.7029,
+          0.6122,
+          0.658,
+          0.5076,
+          0.7211,
+          0.833,
+          0.6878,
+          0.4642,
+          0.4783,
+          0.3765,
           1.0,
-          -0.4509,
-          -0.5474,
-          -0.2014,
-          -0.1539,
-          -0.8709,
-          -0.9485,
-          -0.7525
-        ],
-        [
-          -0.5102,
+          0.4556,
+          0.5199,
+          0.5408,
           -0.509,
-          -0.4651,
-          -0.4231,
-          -0.4611,
-          -0.4694,
-          -0.4083,
-          -0.1788,
-          -0.444,
-          -0.4794,
-          -0.4231,
-          -0.5016,
-          -0.0667,
-          -0.3547,
-          -0.1555,
-          -0.4095,
-          -0.1858,
-          -0.2345,
-          -0.4509,
-          1.0,
-          0.9683,
-          0.5324,
-          0.8418,
-          0.5203,
-          0.5151,
-          0.4739
+          -0.4754,
+          -0.2392,
+          -0.2228,
+          -0.8172,
+          -0.7614,
+          -0.7432
         ],
         [
-          -0.593,
-          -0.5943,
-          -0.5355,
-          -0.5064,
-          -0.5224,
-          -0.5388,
-          -0.5152,
-          -0.2369,
-          -0.4781,
-          -0.5135,
-          -0.5217,
-          -0.5892,
-          -0.0255,
-          -0.4485,
-          -0.1618,
-          -0.4741,
-          -0.1801,
-          -0.2426,
-          -0.5474,
-          0.9683,
+          0.4434,
+          0.332,
+          0.6291,
+          0.6326,
+          0.5646,
+          0.6767,
+          0.281,
+          0.7676,
+          0.2315,
+          0.6229,
+          0.5227,
+          0.3045,
+          0.5743,
+          0.3686,
+          0.5694,
+          0.4556,
           1.0,
-          0.645,
-          0.821,
-          0.6027,
-          0.6009,
-          0.5456
+          0.9099,
+          0.2127,
+          -0.1485,
+          -0.0684,
+          0.0022,
+          0.0281,
+          -0.5237,
+          -0.3921,
+          -0.6525
         ],
         [
-          -0.3145,
-          -0.2641,
-          -0.3576,
-          -0.2764,
-          -0.3407,
-          -0.3416,
-          -0.2837,
-          -0.1961,
-          -0.5934,
-          -0.3425,
-          -0.3258,
-          -0.2462,
-          -0.1761,
-          -0.4944,
-          -0.2911,
-          -0.2886,
-          -0.1516,
-          -0.1815,
-          -0.2014,
-          0.5324,
-          0.645,
+          0.5691,
+          0.4527,
+          0.7099,
+          0.7393,
+          0.7049,
+          0.7833,
+          0.322,
+          0.8053,
+          0.2885,
+          0.7338,
+          0.6447,
+          0.4257,
+          0.6944,
+          0.5622,
+          0.6506,
+          0.5199,
+          0.9099,
           1.0,
-          0.5892,
-          0.3352,
-          0.2713,
-          0.3727
+          0.3158,
+          -0.2434,
+          -0.1681,
+          0.0642,
+          0.0524,
+          -0.5991,
+          -0.4678,
+          -0.7066
         ],
         [
-          -0.1417,
-          -0.1576,
-          -0.1201,
-          -0.0717,
-          -0.0858,
-          -0.1266,
-          -0.1384,
-          0.0957,
-          -0.2486,
-          -0.1358,
-          -0.0898,
-          -0.1505,
-          0.042,
-          -0.0514,
-          -0.092,
-          -0.0929,
-          0.027,
-          0.0119,
-          -0.1539,
-          0.8418,
-          0.821,
-          0.5892,
+          0.78,
+          0.9133,
+          0.7157,
+          0.721,
+          0.5777,
+          0.5078,
+          0.8769,
+          0.4899,
+          0.1656,
+          0.4004,
+          0.7368,
+          0.9319,
+          -0.0476,
+          0.2797,
+          -0.0251,
+          0.5408,
+          0.2127,
+          0.3158,
           1.0,
-          0.157,
-          0.1626,
-          0.1234
+          -0.5499,
+          -0.5744,
+          -0.2172,
+          -0.3114,
+          -0.7367,
+          -0.8956,
+          -0.6178
         ],
         [
-          -0.9992,
-          -0.9756,
-          -0.9406,
-          -0.931,
-          -0.9328,
-          -0.93,
-          -0.9104,
-          -0.7537,
-          -0.3551,
-          -0.8571,
-          -0.9321,
-          -0.9567,
-          -0.1629,
-          -0.6215,
-          -0.3724,
-          -0.9015,
-          -0.5787,
-          -0.6093,
-          -0.8709,
-          0.5203,
-          0.6027,
-          0.3352,
-          0.157,
+          -0.6536,
+          -0.6605,
+          -0.5442,
+          -0.489,
+          -0.5509,
+          -0.5368,
+          -0.5499,
+          -0.1887,
+          -0.4507,
+          -0.5185,
+          -0.4748,
+          -0.6505,
+          -0.1177,
+          -0.399,
+          -0.2177,
+          -0.509,
+          -0.1485,
+          -0.2434,
+          -0.5499,
           1.0,
-          0.9759,
-          0.9339
+          0.971,
+          0.5681,
+          0.8501,
+          0.6665,
+          0.6656,
+          0.5166
         ],
         [
-          -0.9777,
-          -0.9997,
-          -0.8847,
-          -0.8961,
-          -0.843,
-          -0.8708,
-          -0.9503,
-          -0.6847,
-          -0.2301,
-          -0.7363,
-          -0.9093,
-          -0.9935,
-          0.0267,
-          -0.5207,
-          -0.1965,
-          -0.8545,
-          -0.4808,
-          -0.5039,
-          -0.9485,
-          0.5151,
-          0.6009,
-          0.2713,
-          0.1626,
-          0.9759,
+          -0.6494,
+          -0.6563,
+          -0.5456,
+          -0.4955,
+          -0.5413,
+          -0.5191,
+          -0.5808,
+          -0.1759,
+          -0.4915,
+          -0.4819,
+          -0.5055,
+          -0.6544,
+          -0.0566,
+          -0.4359,
+          -0.2066,
+          -0.4754,
+          -0.0684,
+          -0.1681,
+          -0.5744,
+          0.971,
           1.0,
-          0.8711
+          0.6956,
+          0.8659,
+          0.6674,
+          0.6705,
+          0.5284
         ],
         [
-          -0.9276,
-          -0.8704,
-          -0.9976,
-          -0.9635,
-          -0.952,
-          -0.9473,
-          -0.8221,
-          -0.8816,
-          -0.463,
-          -0.9146,
-          -0.9437,
-          -0.837,
-          -0.3801,
-          -0.7334,
-          -0.5417,
-          -0.9041,
-          -0.7483,
-          -0.7942,
-          -0.7525,
-          0.4739,
-          0.5456,
-          0.3727,
-          0.1234,
-          0.9339,
-          0.8711,
+          -0.3249,
+          -0.2794,
+          -0.374,
+          -0.2436,
+          -0.2942,
+          -0.3266,
+          -0.3337,
+          -0.0761,
+          -0.533,
+          -0.242,
+          -0.2908,
+          -0.276,
+          0.0753,
+          -0.3316,
+          -0.2137,
+          -0.2392,
+          0.0022,
+          0.0642,
+          -0.2172,
+          0.5681,
+          0.6956,
+          1.0,
+          0.6618,
+          0.4375,
+          0.3781,
+          0.462
+        ],
+        [
+          -0.3036,
+          -0.3284,
+          -0.2334,
+          -0.1744,
+          -0.1876,
+          -0.2468,
+          -0.3509,
+          0.0693,
+          -0.2231,
+          -0.1843,
+          -0.1817,
+          -0.3205,
+          0.1482,
+          -0.0888,
+          -0.1214,
+          -0.2228,
+          0.0281,
+          0.0524,
+          -0.3114,
+          0.8501,
+          0.8659,
+          0.6618,
+          1.0,
+          0.3657,
+          0.3763,
+          0.2621
+        ],
+        [
+          -0.9772,
+          -0.9205,
+          -0.9282,
+          -0.8759,
+          -0.9386,
+          -0.862,
+          -0.7962,
+          -0.704,
+          -0.5859,
+          -0.8546,
+          -0.8831,
+          -0.8908,
+          -0.4045,
+          -0.5423,
+          -0.5231,
+          -0.8172,
+          -0.5237,
+          -0.5991,
+          -0.7367,
+          0.6665,
+          0.6674,
+          0.4375,
+          0.3657,
+          1.0,
+          0.9478,
+          0.893
+        ],
+        [
+          -0.9461,
+          -0.9844,
+          -0.8741,
+          -0.836,
+          -0.8224,
+          -0.7312,
+          -0.886,
+          -0.6155,
+          -0.4007,
+          -0.6754,
+          -0.8555,
+          -0.9729,
+          -0.2012,
+          -0.4003,
+          -0.2988,
+          -0.7614,
+          -0.3921,
+          -0.4678,
+          -0.8956,
+          0.6656,
+          0.6705,
+          0.3781,
+          0.3763,
+          0.9478,
+          1.0,
+          0.8127
+        ],
+        [
+          -0.8206,
+          -0.7487,
+          -0.9787,
+          -0.9039,
+          -0.8668,
+          -0.8395,
+          -0.6786,
+          -0.8243,
+          -0.5923,
+          -0.8192,
+          -0.8637,
+          -0.7189,
+          -0.4888,
+          -0.5865,
+          -0.5907,
+          -0.7432,
+          -0.6525,
+          -0.7066,
+          -0.6178,
+          0.5166,
+          0.5284,
+          0.462,
+          0.2621,
+          0.893,
+          0.8127,
           1.0
         ]
       ],
-      "as_of_date": "2026-12-18",
+      "as_of_date": "2026-12-24",
       "window": "1m",
-      "avg_correlation": 0.1741,
-      "max_correlation": 0.9997,
-      "n_high_pairs": 107
+      "avg_correlation": 0.1655,
+      "max_correlation": 0.9899,
+      "n_high_pairs": 77
     },
     "3m": {
       "tickers": [
@@ -54295,738 +54287,738 @@ export const MOCK_DATA: any = {
       "matrix": [
         [
           1.0,
-          0.9604,
-          0.8881,
-          0.8921,
-          0.8841,
-          0.8523,
-          0.9031,
-          0.6622,
-          0.1876,
-          0.6824,
-          0.8529,
-          0.9311,
-          0.0673,
-          0.3873,
-          0.3632,
-          0.8123,
-          0.4229,
-          0.4602,
-          0.4749,
-          -0.2383,
-          -0.3089,
-          -0.2219,
-          0.0259,
-          -0.9992,
-          -0.9591,
+          0.96,
+          0.8933,
+          0.8931,
+          0.8863,
+          0.8551,
+          0.903,
+          0.692,
+          0.2113,
+          0.7035,
+          0.8592,
+          0.9296,
+          0.0769,
+          0.4065,
+          0.3761,
+          0.8119,
+          0.4316,
+          0.4888,
+          0.4759,
+          -0.2765,
+          -0.3696,
+          -0.2584,
+          0.0023,
+          -0.9929,
+          -0.9545,
           -0.2452
         ],
         [
-          0.9604,
+          0.96,
           1.0,
-          0.8312,
-          0.8366,
-          0.7427,
-          0.7435,
-          0.9347,
-          0.5312,
-          0.1248,
-          0.482,
-          0.8142,
-          0.9871,
-          -0.1583,
-          0.2329,
-          0.1728,
-          0.7204,
-          0.2484,
-          0.2885,
-          0.5621,
-          -0.3136,
-          -0.3887,
-          -0.2851,
-          -0.0647,
-          -0.9608,
-          -0.9996,
-          -0.2873
-        ],
-        [
-          0.8881,
-          0.8312,
-          1.0,
-          0.9454,
-          0.8512,
-          0.8631,
-          0.8166,
-          0.7606,
-          0.1248,
-          0.7176,
-          0.8393,
-          0.7892,
-          0.1885,
-          0.4463,
-          0.4827,
-          0.8265,
-          0.6055,
-          0.6434,
-          0.4606,
-          -0.0323,
-          -0.1087,
-          -0.1153,
-          0.1967,
-          -0.8897,
-          -0.8288,
-          -0.245
-        ],
-        [
-          0.8921,
-          0.8366,
-          0.9454,
-          1.0,
-          0.8473,
-          0.8589,
-          0.8157,
-          0.7924,
-          0.1791,
-          0.7116,
-          0.9394,
-          0.8063,
-          0.1842,
-          0.4815,
-          0.389,
-          0.8173,
-          0.5868,
-          0.6224,
-          0.4319,
-          -0.067,
-          -0.1571,
-          -0.1275,
-          0.133,
-          -0.8936,
-          -0.8351,
-          -0.2137
-        ],
-        [
-          0.8841,
-          0.7427,
-          0.8512,
-          0.8473,
-          1.0,
-          0.9113,
-          0.7119,
-          0.788,
-          0.1532,
-          0.8846,
-          0.7769,
-          0.6807,
-          0.4341,
-          0.5157,
-          0.6357,
-          0.8422,
-          0.6488,
-          0.6794,
-          0.2892,
-          -0.0442,
-          -0.1042,
-          -0.0871,
-          0.199,
-          -0.8845,
-          -0.7413,
-          -0.2081
-        ],
-        [
-          0.8523,
-          0.7435,
-          0.8631,
-          0.8589,
-          0.9113,
-          1.0,
+          0.8354,
+          0.8373,
           0.7459,
-          0.8179,
-          0.0934,
-          0.7859,
-          0.7858,
-          0.6861,
-          0.3299,
-          0.5133,
-          0.569,
-          0.8097,
-          0.6651,
-          0.6991,
-          0.2832,
-          -0.0496,
-          -0.0996,
-          -0.0872,
-          0.165,
-          -0.851,
-          -0.7396,
-          -0.1818
-        ],
-        [
-          0.9031,
-          0.9347,
-          0.8166,
-          0.8157,
-          0.7119,
-          0.7459,
-          1.0,
-          0.5733,
-          0.0969,
-          0.4873,
-          0.7915,
-          0.9121,
-          -0.1504,
-          0.2282,
-          0.1897,
-          0.6784,
-          0.2725,
-          0.2948,
-          0.4946,
-          -0.2583,
-          -0.3299,
-          -0.2487,
-          -0.0561,
-          -0.9001,
-          -0.9327,
-          -0.2304
-        ],
-        [
-          0.6622,
-          0.5312,
-          0.7606,
-          0.7924,
-          0.788,
-          0.8179,
-          0.5733,
-          1.0,
-          0.1057,
-          0.7464,
-          0.7162,
-          0.4703,
-          0.5565,
-          0.4978,
-          0.5521,
-          0.7516,
-          0.6964,
-          0.7083,
-          0.1346,
-          0.1649,
-          0.1083,
-          0.0568,
-          0.28,
-          -0.6633,
-          -0.5282,
-          -0.0411
-        ],
-        [
-          0.1876,
-          0.1248,
-          0.1248,
-          0.1791,
-          0.1532,
-          0.0934,
-          0.0969,
-          0.1057,
-          1.0,
-          0.1519,
-          0.2392,
-          0.1591,
-          0.057,
-          0.2475,
-          0.0584,
-          -0.0987,
-          -0.0526,
-          -0.0451,
-          -0.109,
-          -0.3005,
-          -0.3336,
-          -0.3606,
-          -0.3111,
-          -0.1858,
-          -0.1239,
-          0.1328
-        ],
-        [
-          0.6824,
-          0.482,
-          0.7176,
-          0.7116,
-          0.8846,
-          0.7859,
-          0.4873,
-          0.7464,
-          0.1519,
-          1.0,
-          0.6301,
-          0.4175,
-          0.5925,
-          0.5693,
-          0.6774,
-          0.7405,
-          0.75,
-          0.7691,
-          0.0957,
-          0.0643,
-          0.0239,
-          0.033,
-          0.2561,
-          -0.6835,
-          -0.4791,
-          -0.1539
-        ],
-        [
-          0.8529,
-          0.8142,
-          0.8393,
-          0.9394,
-          0.7769,
-          0.7858,
-          0.7915,
-          0.7162,
-          0.2392,
-          0.6301,
-          1.0,
-          0.7939,
-          0.109,
-          0.4645,
-          0.2811,
-          0.7301,
-          0.4559,
-          0.4911,
-          0.3678,
-          -0.1212,
-          -0.216,
-          -0.1692,
-          0.0661,
-          -0.8551,
-          -0.8152,
-          -0.2231
-        ],
-        [
-          0.9311,
-          0.9871,
-          0.7892,
-          0.8063,
-          0.6807,
-          0.6861,
-          0.9121,
-          0.4703,
-          0.1591,
-          0.4175,
-          0.7939,
-          1.0,
-          -0.2321,
-          0.2147,
-          0.0963,
-          0.6367,
-          0.1857,
-          0.2258,
-          0.5617,
-          -0.3309,
-          -0.4037,
-          -0.2884,
-          -0.0885,
-          -0.9313,
-          -0.9871,
-          -0.3019
-        ],
-        [
-          0.0673,
-          -0.1583,
-          0.1885,
-          0.1842,
-          0.4341,
-          0.3299,
-          -0.1504,
-          0.5565,
-          0.057,
-          0.5925,
-          0.109,
-          -0.2321,
-          1.0,
-          0.4969,
-          0.6755,
-          0.3412,
-          0.6275,
-          0.6217,
-          -0.2433,
-          0.3912,
-          0.3956,
-          0.3064,
-          0.4088,
-          -0.0693,
-          0.1613,
-          0.1166
-        ],
-        [
-          0.3873,
-          0.2329,
-          0.4463,
-          0.4815,
-          0.5157,
-          0.5133,
-          0.2282,
-          0.4978,
-          0.2475,
-          0.5693,
-          0.4645,
-          0.2147,
-          0.4969,
-          1.0,
-          0.3822,
-          0.4349,
-          0.5818,
-          0.601,
-          -0.0621,
-          0.205,
-          0.1974,
-          0.1617,
-          0.3833,
-          -0.3862,
-          -0.2315,
-          0.023
-        ],
-        [
-          0.3632,
-          0.1728,
-          0.4827,
-          0.389,
-          0.6357,
-          0.569,
-          0.1897,
-          0.5521,
-          0.0584,
-          0.6774,
-          0.2811,
-          0.0963,
-          0.6755,
-          0.3822,
-          1.0,
-          0.4638,
-          0.6479,
-          0.6635,
-          0.0271,
-          0.1479,
-          0.1198,
-          0.0216,
-          0.2163,
-          -0.3656,
-          -0.168,
-          -0.0159
-        ],
-        [
-          0.8123,
+          0.7378,
+          0.9363,
+          0.5475,
+          0.1387,
+          0.506,
+          0.8191,
+          0.9875,
+          -0.1512,
+          0.2514,
+          0.1782,
           0.7204,
-          0.8265,
+          0.2509,
+          0.3105,
+          0.5628,
+          -0.3443,
+          -0.4431,
+          -0.3164,
+          -0.0848,
+          -0.9538,
+          -0.9957,
+          -0.284
+        ],
+        [
+          0.8933,
+          0.8354,
+          1.0,
+          0.9504,
+          0.8588,
+          0.8531,
           0.8173,
-          0.8422,
-          0.8097,
-          0.6784,
-          0.7516,
-          -0.0987,
-          0.7405,
-          0.7301,
-          0.6367,
-          0.3412,
-          0.4349,
-          0.4638,
-          1.0,
-          0.6319,
-          0.6533,
-          0.3219,
-          0.0435,
-          -0.0229,
-          -0.0167,
-          0.2397,
-          -0.8145,
-          -0.7191,
-          -0.1543
+          0.7732,
+          0.1452,
+          0.7454,
+          0.85,
+          0.7979,
+          0.174,
+          0.4298,
+          0.4831,
+          0.8196,
+          0.594,
+          0.6388,
+          0.467,
+          -0.0849,
+          -0.1862,
+          -0.1752,
+          0.1534,
+          -0.9005,
+          -0.8399,
+          -0.2473
         ],
         [
-          0.4229,
-          0.2484,
-          0.6055,
-          0.5868,
-          0.6488,
-          0.6651,
-          0.2725,
-          0.6964,
-          -0.0526,
-          0.75,
-          0.4559,
-          0.1857,
-          0.6275,
-          0.5818,
-          0.6479,
-          0.6319,
+          0.8931,
+          0.8373,
+          0.9504,
           1.0,
-          0.9884,
-          0.0128,
-          0.3253,
-          0.2862,
-          0.1403,
-          0.4139,
-          -0.423,
-          -0.2421,
-          -0.0445
+          0.8504,
+          0.8572,
+          0.8151,
+          0.8072,
+          0.1956,
+          0.735,
+          0.9403,
+          0.8066,
+          0.1818,
+          0.4886,
+          0.3977,
+          0.8161,
+          0.5898,
+          0.6389,
+          0.4341,
+          -0.1003,
+          -0.2079,
+          -0.1587,
+          0.114,
+          -0.8948,
+          -0.8374,
+          -0.2144
         ],
         [
-          0.4602,
-          0.2885,
-          0.6434,
-          0.6224,
-          0.6794,
-          0.6991,
-          0.2948,
-          0.7083,
-          -0.0451,
-          0.7691,
-          0.4911,
-          0.2258,
-          0.6217,
-          0.601,
-          0.6635,
-          0.6533,
-          0.9884,
+          0.8863,
+          0.7459,
+          0.8588,
+          0.8504,
           1.0,
-          0.0334,
-          0.2999,
-          0.2576,
-          0.1261,
-          0.4052,
-          -0.4609,
-          -0.2822,
-          -0.066
+          0.9143,
+          0.7088,
+          0.8208,
+          0.1812,
+          0.9016,
+          0.7808,
+          0.6815,
+          0.4415,
+          0.5265,
+          0.6516,
+          0.8437,
+          0.6608,
+          0.708,
+          0.2917,
+          -0.0815,
+          -0.1637,
+          -0.127,
+          0.1814,
+          -0.884,
+          -0.7428,
+          -0.2107
         ],
         [
-          0.4749,
-          0.5621,
-          0.4606,
-          0.4319,
-          0.2892,
-          0.2832,
-          0.4946,
-          0.1346,
-          -0.109,
-          0.0957,
-          0.3678,
-          0.5617,
-          -0.2433,
-          -0.0621,
-          0.0271,
-          0.3219,
-          0.0128,
-          0.0334,
+          0.8551,
+          0.7378,
+          0.8531,
+          0.8572,
+          0.9143,
           1.0,
-          -0.1755,
-          -0.2156,
-          -0.22,
-          -0.0398,
-          -0.4797,
-          -0.5676,
-          -0.1391
-        ],
-        [
-          -0.2383,
-          -0.3136,
-          -0.0323,
-          -0.067,
-          -0.0442,
-          -0.0496,
-          -0.2583,
-          0.1649,
-          -0.3005,
-          0.0643,
+          0.7319,
+          0.8388,
+          0.1503,
+          0.8224,
+          0.7939,
+          0.6803,
+          0.3136,
+          0.5075,
+          0.5772,
+          0.802,
+          0.6754,
+          0.7173,
+          0.2804,
           -0.1212,
-          -0.3309,
-          0.3912,
-          0.205,
-          0.1479,
-          0.0435,
-          0.3253,
-          0.2999,
-          -0.1755,
-          1.0,
-          0.9445,
-          0.655,
-          0.8795,
-          0.2445,
-          0.3169,
-          0.0811
+          -0.2026,
+          -0.1663,
+          0.0988,
+          -0.8574,
+          -0.7382,
+          -0.1859
         ],
         [
-          -0.3089,
-          -0.3887,
-          -0.1087,
-          -0.1571,
-          -0.1042,
-          -0.0996,
-          -0.3299,
-          0.1083,
-          -0.3336,
-          0.0239,
-          -0.216,
-          -0.4037,
-          0.3956,
-          0.1974,
-          0.1198,
-          -0.0229,
-          0.2862,
-          0.2576,
-          -0.2156,
-          0.9445,
+          0.903,
+          0.9363,
+          0.8173,
+          0.8151,
+          0.7088,
+          0.7319,
           1.0,
-          0.8082,
-          0.8855,
-          0.3149,
-          0.3915,
-          0.1864
+          0.5873,
+          0.1226,
+          0.5041,
+          0.7949,
+          0.9158,
+          -0.1637,
+          0.2203,
+          0.1914,
+          0.6717,
+          0.2619,
+          0.3003,
+          0.4981,
+          -0.3167,
+          -0.422,
+          -0.3155,
+          -0.1177,
+          -0.8965,
+          -0.933,
+          -0.2299
         ],
         [
-          -0.2219,
-          -0.2851,
-          -0.1153,
-          -0.1275,
-          -0.0871,
-          -0.0872,
-          -0.2487,
-          0.0568,
-          -0.3606,
-          0.033,
-          -0.1692,
-          -0.2884,
-          0.3064,
-          0.1617,
-          0.0216,
-          -0.0167,
-          0.1403,
-          0.1261,
-          -0.22,
-          0.655,
-          0.8082,
+          0.692,
+          0.5475,
+          0.7732,
+          0.8072,
+          0.8208,
+          0.8388,
+          0.5873,
           1.0,
-          0.729,
-          0.2298,
-          0.2867,
-          0.1731
+          0.1412,
+          0.8166,
+          0.7335,
+          0.4866,
+          0.5288,
+          0.5195,
+          0.5605,
+          0.7676,
+          0.7126,
+          0.7319,
+          0.1395,
+          0.1246,
+          0.0657,
+          0.0475,
+          0.2696,
+          -0.6962,
+          -0.5497,
+          -0.0431
         ],
         [
-          0.0259,
-          -0.0647,
-          0.1967,
-          0.133,
-          0.199,
-          0.165,
-          -0.0561,
-          0.28,
-          -0.3111,
-          0.2561,
-          0.0661,
-          -0.0885,
-          0.4088,
-          0.3833,
-          0.2163,
-          0.2397,
-          0.4139,
-          0.4052,
-          -0.0398,
-          0.8795,
-          0.8855,
-          0.729,
+          0.2113,
+          0.1387,
+          0.1452,
+          0.1956,
+          0.1812,
+          0.1503,
+          0.1226,
+          0.1412,
           1.0,
-          -0.0216,
-          0.065,
-          0.0013
+          0.1669,
+          0.2613,
+          0.168,
+          0.0706,
+          0.2992,
+          0.075,
+          -0.0766,
+          -0.0243,
+          -0.0146,
+          -0.1026,
+          -0.3107,
+          -0.3321,
+          -0.332,
+          -0.3092,
+          -0.2049,
+          -0.1356,
+          0.1252
         ],
         [
-          -0.9992,
-          -0.9608,
-          -0.8897,
-          -0.8936,
-          -0.8845,
-          -0.851,
-          -0.9001,
-          -0.6633,
-          -0.1858,
-          -0.6835,
-          -0.8551,
-          -0.9313,
-          -0.0693,
-          -0.3862,
-          -0.3656,
-          -0.8145,
-          -0.423,
-          -0.4609,
-          -0.4797,
-          0.2445,
-          0.3149,
-          0.2298,
-          -0.0216,
+          0.7035,
+          0.506,
+          0.7454,
+          0.735,
+          0.9016,
+          0.8224,
+          0.5041,
+          0.8166,
+          0.1669,
           1.0,
-          0.9598,
-          0.2526
+          0.6517,
+          0.4362,
+          0.6272,
+          0.5916,
+          0.7055,
+          0.7587,
+          0.7686,
+          0.8008,
+          0.109,
+          0.0382,
+          -0.0087,
+          0.0314,
+          0.2654,
+          -0.7015,
+          -0.5021,
+          -0.1632
         ],
         [
-          -0.9591,
-          -0.9996,
-          -0.8288,
-          -0.8351,
-          -0.7413,
-          -0.7396,
-          -0.9327,
-          -0.5282,
-          -0.1239,
-          -0.4791,
-          -0.8152,
-          -0.9871,
-          0.1613,
-          -0.2315,
-          -0.168,
-          -0.7191,
+          0.8592,
+          0.8191,
+          0.85,
+          0.9403,
+          0.7808,
+          0.7939,
+          0.7949,
+          0.7335,
+          0.2613,
+          0.6517,
+          1.0,
+          0.7955,
+          0.1032,
+          0.487,
+          0.2934,
+          0.7334,
+          0.4692,
+          0.5204,
+          0.3707,
+          -0.1534,
+          -0.2672,
+          -0.1924,
+          0.053,
+          -0.8581,
+          -0.8194,
+          -0.2237
+        ],
+        [
+          0.9296,
+          0.9875,
+          0.7979,
+          0.8066,
+          0.6815,
+          0.6803,
+          0.9158,
+          0.4866,
+          0.168,
+          0.4362,
+          0.7955,
+          1.0,
+          -0.2256,
+          0.2361,
+          0.1039,
+          0.6377,
+          0.1893,
+          0.2502,
+          0.5622,
+          -0.3551,
+          -0.4516,
+          -0.3153,
+          -0.1025,
+          -0.922,
+          -0.9825,
+          -0.2977
+        ],
+        [
+          0.0769,
+          -0.1512,
+          0.174,
+          0.1818,
+          0.4415,
+          0.3136,
+          -0.1637,
+          0.5288,
+          0.0706,
+          0.6272,
+          0.1032,
+          -0.2256,
+          1.0,
+          0.4998,
+          0.6656,
+          0.3455,
+          0.6188,
+          0.6215,
           -0.2421,
-          -0.2822,
-          -0.5676,
-          0.3169,
-          0.3915,
-          0.2867,
-          0.065,
-          0.9598,
+          0.3745,
+          0.3907,
+          0.3316,
+          0.4203,
+          -0.0748,
+          0.1581,
+          0.1193
+        ],
+        [
+          0.4065,
+          0.2514,
+          0.4298,
+          0.4886,
+          0.5265,
+          0.5075,
+          0.2203,
+          0.5195,
+          0.2992,
+          0.5916,
+          0.487,
+          0.2361,
+          0.4998,
           1.0,
-          0.2937
+          0.3884,
+          0.4234,
+          0.5485,
+          0.5935,
+          -0.0511,
+          0.0959,
+          0.0798,
+          0.1107,
+          0.2947,
+          -0.3889,
+          -0.2353,
+          0.0198
+        ],
+        [
+          0.3761,
+          0.1782,
+          0.4831,
+          0.3977,
+          0.6516,
+          0.5772,
+          0.1914,
+          0.5605,
+          0.075,
+          0.7055,
+          0.2934,
+          0.1039,
+          0.6656,
+          0.3884,
+          1.0,
+          0.466,
+          0.6617,
+          0.6691,
+          0.0281,
+          0.1402,
+          0.1022,
+          0.0068,
+          0.2257,
+          -0.3899,
+          -0.1854,
+          -0.0178
+        ],
+        [
+          0.8119,
+          0.7204,
+          0.8196,
+          0.8161,
+          0.8437,
+          0.802,
+          0.6717,
+          0.7676,
+          -0.0766,
+          0.7587,
+          0.7334,
+          0.6377,
+          0.3455,
+          0.4234,
+          0.466,
+          1.0,
+          0.6167,
+          0.6521,
+          0.3257,
+          -0.0062,
+          -0.0861,
+          -0.0543,
+          0.2027,
+          -0.8123,
+          -0.7183,
+          -0.1557
+        ],
+        [
+          0.4316,
+          0.2509,
+          0.594,
+          0.5898,
+          0.6608,
+          0.6754,
+          0.2619,
+          0.7126,
+          -0.0243,
+          0.7686,
+          0.4692,
+          0.1893,
+          0.6188,
+          0.5485,
+          0.6617,
+          0.6167,
+          1.0,
+          0.982,
+          0.019,
+          0.2626,
+          0.2264,
+          0.1053,
+          0.3657,
+          -0.4443,
+          -0.2576,
+          -0.0543
+        ],
+        [
+          0.4888,
+          0.3105,
+          0.6388,
+          0.6389,
+          0.708,
+          0.7173,
+          0.3003,
+          0.7319,
+          -0.0146,
+          0.8008,
+          0.5204,
+          0.2502,
+          0.6215,
+          0.5935,
+          0.6691,
+          0.6521,
+          0.982,
+          1.0,
+          0.0474,
+          0.2328,
+          0.1933,
+          0.1113,
+          0.3688,
+          -0.4898,
+          -0.3078,
+          -0.0735
+        ],
+        [
+          0.4759,
+          0.5628,
+          0.467,
+          0.4341,
+          0.2917,
+          0.2804,
+          0.4981,
+          0.1395,
+          -0.1026,
+          0.109,
+          0.3707,
+          0.5622,
+          -0.2421,
+          -0.0511,
+          0.0281,
+          0.3257,
+          0.019,
+          0.0474,
+          1.0,
+          -0.1805,
+          -0.2355,
+          -0.2385,
+          -0.0379,
+          -0.4788,
+          -0.5682,
+          -0.1371
+        ],
+        [
+          -0.2765,
+          -0.3443,
+          -0.0849,
+          -0.1003,
+          -0.0815,
+          -0.1212,
+          -0.3167,
+          0.1246,
+          -0.3107,
+          0.0382,
+          -0.1534,
+          -0.3551,
+          0.3745,
+          0.0959,
+          0.1402,
+          -0.0062,
+          0.2626,
+          0.2328,
+          -0.1805,
+          1.0,
+          0.9478,
+          0.6443,
+          0.863,
+          0.2776,
+          0.3449,
+          0.0844
+        ],
+        [
+          -0.3696,
+          -0.4431,
+          -0.1862,
+          -0.2079,
+          -0.1637,
+          -0.2026,
+          -0.422,
+          0.0657,
+          -0.3321,
+          -0.0087,
+          -0.2672,
+          -0.4516,
+          0.3907,
+          0.0798,
+          0.1022,
+          -0.0861,
+          0.2264,
+          0.1933,
+          -0.2355,
+          0.9478,
+          1.0,
+          0.7936,
+          0.8669,
+          0.3727,
+          0.4461,
+          0.2036
+        ],
+        [
+          -0.2584,
+          -0.3164,
+          -0.1752,
+          -0.1587,
+          -0.127,
+          -0.1663,
+          -0.3155,
+          0.0475,
+          -0.332,
+          0.0314,
+          -0.1924,
+          -0.3153,
+          0.3316,
+          0.1107,
+          0.0068,
+          -0.0543,
+          0.1053,
+          0.1113,
+          -0.2385,
+          0.6443,
+          0.7936,
+          1.0,
+          0.7205,
+          0.2849,
+          0.3392,
+          0.1872
+        ],
+        [
+          0.0023,
+          -0.0848,
+          0.1534,
+          0.114,
+          0.1814,
+          0.0988,
+          -0.1177,
+          0.2696,
+          -0.3092,
+          0.2654,
+          0.053,
+          -0.1025,
+          0.4203,
+          0.2947,
+          0.2257,
+          0.2027,
+          0.3657,
+          0.3688,
+          -0.0379,
+          0.863,
+          0.8669,
+          0.7205,
+          1.0,
+          0.0072,
+          0.0922,
+          -0.0001
+        ],
+        [
+          -0.9929,
+          -0.9538,
+          -0.9005,
+          -0.8948,
+          -0.884,
+          -0.8574,
+          -0.8965,
+          -0.6962,
+          -0.2049,
+          -0.7015,
+          -0.8581,
+          -0.922,
+          -0.0748,
+          -0.3889,
+          -0.3899,
+          -0.8123,
+          -0.4443,
+          -0.4898,
+          -0.4788,
+          0.2776,
+          0.3727,
+          0.2849,
+          0.0072,
+          1.0,
+          0.9588,
+          0.257
+        ],
+        [
+          -0.9545,
+          -0.9957,
+          -0.8399,
+          -0.8374,
+          -0.7428,
+          -0.7382,
+          -0.933,
+          -0.5497,
+          -0.1356,
+          -0.5021,
+          -0.8194,
+          -0.9825,
+          0.1581,
+          -0.2353,
+          -0.1854,
+          -0.7183,
+          -0.2576,
+          -0.3078,
+          -0.5682,
+          0.3449,
+          0.4461,
+          0.3392,
+          0.0922,
+          0.9588,
+          1.0,
+          0.2956
         ],
         [
           -0.2452,
-          -0.2873,
-          -0.245,
-          -0.2137,
-          -0.2081,
-          -0.1818,
-          -0.2304,
-          -0.0411,
-          0.1328,
-          -0.1539,
-          -0.2231,
-          -0.3019,
-          0.1166,
-          0.023,
-          -0.0159,
-          -0.1543,
-          -0.0445,
-          -0.066,
-          -0.1391,
-          0.0811,
-          0.1864,
-          0.1731,
-          0.0013,
-          0.2526,
-          0.2937,
+          -0.284,
+          -0.2473,
+          -0.2144,
+          -0.2107,
+          -0.1859,
+          -0.2299,
+          -0.0431,
+          0.1252,
+          -0.1632,
+          -0.2237,
+          -0.2977,
+          0.1193,
+          0.0198,
+          -0.0178,
+          -0.1557,
+          -0.0543,
+          -0.0735,
+          -0.1371,
+          0.0844,
+          0.2036,
+          0.1872,
+          -0.0001,
+          0.257,
+          0.2956,
           1.0
         ]
       ],
-      "as_of_date": "2026-12-18",
+      "as_of_date": "2026-12-24",
       "window": "3m",
-      "avg_correlation": 0.2173,
-      "max_correlation": 0.9996,
-      "n_high_pairs": 55
+      "avg_correlation": 0.2132,
+      "max_correlation": 0.9957,
+      "n_high_pairs": 59
     },
     "6m": {
       "tickers": [
@@ -55060,738 +55052,738 @@ export const MOCK_DATA: any = {
       "matrix": [
         [
           1.0,
-          0.9426,
-          0.8506,
-          0.8558,
-          0.8624,
-          0.8233,
-          0.8217,
-          0.5401,
-          0.0295,
-          0.6129,
-          0.784,
-          0.8893,
-          -0.0244,
-          0.2174,
-          0.191,
-          0.7338,
-          0.271,
-          0.2983,
-          0.5031,
-          -0.0608,
-          -0.1189,
-          -0.0975,
-          0.1512,
-          -0.9989,
-          -0.9406,
-          -0.2429
+          0.942,
+          0.8567,
+          0.8598,
+          0.8694,
+          0.8212,
+          0.8252,
+          0.5502,
+          0.0407,
+          0.6291,
+          0.7959,
+          0.8863,
+          0.0094,
+          0.2503,
+          0.2336,
+          0.7447,
+          0.3089,
+          0.3499,
+          0.4962,
+          -0.0613,
+          -0.115,
+          -0.0838,
+          0.1589,
+          -0.9941,
+          -0.9363,
+          -0.2444
         ],
         [
-          0.9426,
+          0.942,
           1.0,
-          0.7948,
-          0.8033,
-          0.6852,
-          0.7398,
-          0.9008,
-          0.385,
-          -0.0241,
-          0.3676,
-          0.7452,
-          0.9769,
-          -0.2753,
-          0.0796,
-          -0.0321,
-          0.602,
-          0.0619,
-          0.0922,
-          0.6074,
-          -0.1234,
-          -0.1803,
-          -0.1514,
-          0.0788,
-          -0.9409,
-          -0.9994,
-          -0.2672
+          0.8022,
+          0.8066,
+          0.6947,
+          0.7233,
+          0.9004,
+          0.3836,
+          -0.0221,
+          0.3843,
+          0.7475,
+          0.9761,
+          -0.2383,
+          0.1108,
+          0.002,
+          0.6158,
+          0.0974,
+          0.141,
+          0.6022,
+          -0.1193,
+          -0.1735,
+          -0.1337,
+          0.091,
+          -0.9364,
+          -0.9966,
+          -0.2699
         ],
         [
-          0.8506,
-          0.7948,
+          0.8567,
+          0.8022,
           1.0,
-          0.933,
-          0.8072,
-          0.8116,
-          0.7448,
+          0.9338,
+          0.8103,
+          0.8127,
+          0.7578,
           0.6583,
-          -0.0446,
-          0.6148,
-          0.782,
-          0.7467,
-          0.0782,
-          0.2987,
-          0.3194,
-          0.6848,
-          0.431,
-          0.4626,
-          0.4695,
-          0.1269,
-          0.0868,
-          0.0495,
-          0.3043,
-          -0.8533,
-          -0.792,
+          -0.0391,
+          0.6232,
+          0.7902,
+          0.7537,
+          0.0875,
+          0.2992,
+          0.3277,
+          0.6911,
+          0.4445,
+          0.4797,
+          0.4687,
+          0.1202,
+          0.0775,
+          0.0451,
+          0.3031,
+          -0.863,
+          -0.8052,
           -0.2426
         ],
         [
-          0.8558,
-          0.8033,
-          0.933,
+          0.8598,
+          0.8066,
+          0.9338,
           1.0,
-          0.8015,
-          0.8081,
-          0.742,
-          0.6884,
-          0.0119,
-          0.6062,
-          0.8983,
-          0.7686,
-          0.0655,
-          0.3518,
-          0.2214,
-          0.6681,
-          0.4171,
-          0.4452,
-          0.4557,
-          0.0814,
-          0.0327,
-          0.0371,
-          0.2375,
-          -0.8559,
-          -0.8004,
-          -0.2096
+          0.806,
+          0.807,
+          0.748,
+          0.6893,
+          0.0204,
+          0.6226,
+          0.9024,
+          0.7708,
+          0.0882,
+          0.3618,
+          0.2401,
+          0.6808,
+          0.4448,
+          0.4804,
+          0.4499,
+          0.0724,
+          0.025,
+          0.0391,
+          0.2361,
+          -0.8611,
+          -0.8055,
+          -0.2098
         ],
         [
-          0.8624,
-          0.6852,
-          0.8072,
-          0.8015,
+          0.8694,
+          0.6947,
+          0.8103,
+          0.806,
           1.0,
-          0.8326,
-          0.5862,
-          0.7008,
-          -0.0108,
-          0.8411,
-          0.7196,
-          0.6022,
-          0.3429,
-          0.3535,
-          0.482,
-          0.7612,
-          0.5106,
-          0.5312,
-          0.2811,
-          0.1316,
-          0.081,
-          0.0464,
-          0.3067,
-          -0.8634,
-          -0.6831,
-          -0.2028
+          0.848,
+          0.6049,
+          0.7153,
+          0.0019,
+          0.8485,
+          0.738,
+          0.6088,
+          0.3566,
+          0.3674,
+          0.5107,
+          0.7701,
+          0.5311,
+          0.5615,
+          0.28,
+          0.1227,
+          0.0753,
+          0.0483,
+          0.3041,
+          -0.8681,
+          -0.6912,
+          -0.2026
         ],
         [
-          0.8233,
-          0.7398,
-          0.8116,
-          0.8081,
-          0.8326,
+          0.8212,
+          0.7233,
+          0.8127,
+          0.807,
+          0.848,
           1.0,
-          0.7442,
-          0.6936,
-          -0.0534,
-          0.6399,
-          0.7066,
-          0.6851,
-          0.1146,
-          0.3143,
-          0.2944,
-          0.6609,
-          0.4174,
-          0.4437,
-          0.3418,
-          0.1041,
-          0.0875,
-          0.0729,
-          0.2797,
-          -0.819,
-          -0.7366,
-          -0.1774
-        ],
-        [
-          0.8217,
-          0.9008,
-          0.7448,
-          0.742,
-          0.5862,
-          0.7442,
-          1.0,
-          0.4017,
-          -0.0439,
-          0.2868,
-          0.7053,
-          0.8928,
-          -0.332,
-          0.08,
-          -0.0591,
-          0.477,
-          0.0281,
-          0.0495,
-          0.5518,
-          -0.062,
-          -0.1136,
-          -0.0952,
-          0.0895,
-          -0.8169,
-          -0.8991,
-          -0.2058
-        ],
-        [
-          0.5401,
-          0.385,
-          0.6583,
-          0.6884,
-          0.7008,
-          0.6936,
-          0.4017,
-          1.0,
-          -0.011,
-          0.6424,
-          0.5955,
-          0.3206,
-          0.4556,
-          0.3637,
-          0.4574,
-          0.5527,
-          0.5435,
-          0.5493,
-          0.0987,
-          0.2472,
-          0.2164,
-          0.1671,
-          0.3104,
-          -0.5416,
-          -0.3798,
-          -0.048
-        ],
-        [
-          0.0295,
-          -0.0241,
-          -0.0446,
-          0.0119,
-          -0.0108,
-          -0.0534,
-          -0.0439,
-          -0.011,
-          1.0,
-          0.0248,
-          0.0361,
-          0.0163,
-          0.0216,
-          0.1697,
-          0.02,
-          -0.2173,
-          -0.0774,
-          -0.0789,
-          -0.1107,
-          -0.3732,
-          -0.3769,
-          -0.2918,
-          -0.3712,
-          -0.0293,
-          0.0263,
-          0.1096
-        ],
-        [
-          0.6129,
-          0.3676,
-          0.6148,
-          0.6062,
-          0.8411,
-          0.6399,
-          0.2868,
-          0.6424,
-          0.0248,
-          1.0,
-          0.5205,
-          0.2767,
-          0.5008,
-          0.3635,
-          0.5266,
-          0.6405,
-          0.6221,
-          0.6322,
-          0.0469,
-          0.1255,
-          0.1149,
-          0.1059,
-          0.2639,
-          -0.6169,
-          -0.3654,
-          -0.1428
-        ],
-        [
-          0.784,
-          0.7452,
-          0.782,
-          0.8983,
-          0.7196,
-          0.7066,
-          0.7053,
-          0.5955,
-          0.0361,
-          0.5205,
-          1.0,
-          0.7213,
-          -0.0206,
-          0.3474,
-          0.1197,
-          0.5367,
-          0.2659,
-          0.2907,
-          0.3957,
-          0.0291,
-          -0.0502,
-          -0.0628,
-          0.153,
-          -0.7804,
-          -0.7452,
-          -0.2027
-        ],
-        [
-          0.8893,
-          0.9769,
-          0.7467,
-          0.7686,
-          0.6022,
-          0.6851,
-          0.8928,
-          0.3206,
-          0.0163,
-          0.2767,
-          0.7213,
-          1.0,
-          -0.373,
-          0.0677,
-          -0.1225,
-          0.4645,
-          -0.0146,
-          0.0154,
-          0.6167,
-          -0.1509,
-          -0.2039,
-          -0.1563,
-          0.0423,
-          -0.8869,
-          -0.9768,
-          -0.2743
-        ],
-        [
-          -0.0244,
-          -0.2753,
-          0.0782,
-          0.0655,
-          0.3429,
-          0.1146,
-          -0.332,
-          0.4556,
-          0.0216,
-          0.5008,
-          -0.0206,
-          -0.373,
-          1.0,
-          0.4165,
-          0.648,
-          0.3047,
-          0.6345,
-          0.6266,
-          -0.3251,
-          0.3507,
-          0.3389,
-          0.2573,
-          0.3219,
-          0.0181,
-          0.2804,
-          0.0971
-        ],
-        [
-          0.2174,
-          0.0796,
-          0.2987,
-          0.3518,
-          0.3535,
-          0.3143,
-          0.08,
-          0.3637,
-          0.1697,
-          0.3635,
-          0.3474,
-          0.0677,
-          0.4165,
-          1.0,
-          0.288,
-          0.192,
-          0.5322,
-          0.5488,
-          -0.0712,
-          0.2533,
-          0.2468,
-          0.2018,
-          0.3175,
-          -0.2182,
-          -0.0748,
-          0.0266
-        ],
-        [
-          0.191,
-          -0.0321,
-          0.3194,
-          0.2214,
-          0.482,
-          0.2944,
-          -0.0591,
-          0.4574,
-          0.02,
-          0.5266,
-          0.1197,
-          -0.1225,
-          0.648,
-          0.288,
-          1.0,
-          0.3293,
-          0.5966,
-          0.6008,
-          -0.0988,
-          0.2236,
-          0.1857,
-          0.0884,
-          0.2176,
-          -0.1984,
-          0.0386,
-          -0.0167
-        ],
-        [
-          0.7338,
-          0.602,
-          0.6848,
-          0.6681,
-          0.7612,
-          0.6609,
-          0.477,
-          0.5527,
-          -0.2173,
-          0.6405,
-          0.5367,
-          0.4645,
-          0.3047,
-          0.192,
-          0.3293,
-          1.0,
-          0.4603,
-          0.4765,
-          0.2398,
-          0.1716,
-          0.1316,
-          0.086,
-          0.305,
-          -0.7393,
-          -0.5997,
-          -0.1311
-        ],
-        [
-          0.271,
-          0.0619,
-          0.431,
-          0.4171,
-          0.5106,
-          0.4174,
-          0.0281,
-          0.5435,
-          -0.0774,
-          0.6221,
-          0.2659,
-          -0.0146,
-          0.6345,
-          0.5322,
-          0.5966,
-          0.4603,
-          1.0,
-          0.9921,
-          -0.0855,
-          0.3284,
-          0.3278,
-          0.216,
-          0.3602,
-          -0.2761,
-          -0.0542,
-          -0.0337
-        ],
-        [
-          0.2983,
+          0.7273,
+          0.6947,
+          -0.0382,
+          0.6683,
+          0.7035,
+          0.6657,
+          0.1567,
+          0.3502,
+          0.3406,
+          0.68,
+          0.4741,
+          0.5057,
+          0.3227,
+          0.1072,
+          0.0968,
           0.0922,
-          0.4626,
-          0.4452,
-          0.5312,
-          0.4437,
-          0.0495,
-          0.5493,
-          -0.0789,
-          0.6322,
-          0.2907,
-          0.0154,
-          0.6266,
-          0.5488,
-          0.6008,
-          0.4765,
-          0.9921,
-          1.0,
-          -0.0674,
-          0.3214,
-          0.3178,
-          0.2096,
-          0.3623,
-          -0.304,
-          -0.0841,
-          -0.0497
+          0.29,
+          -0.8204,
+          -0.7227,
+          -0.1811
         ],
         [
-          0.5031,
-          0.6074,
-          0.4695,
-          0.4557,
-          0.2811,
-          0.3418,
-          0.5518,
-          0.0987,
-          -0.1107,
-          0.0469,
-          0.3957,
-          0.6167,
-          -0.3251,
-          -0.0712,
-          -0.0988,
-          0.2398,
-          -0.0855,
-          -0.0674,
+          0.8252,
+          0.9004,
+          0.7578,
+          0.748,
+          0.6049,
+          0.7273,
           1.0,
-          -0.1035,
-          -0.1429,
-          -0.1632,
-          0.0124,
-          -0.5043,
-          -0.611,
-          -0.1486
-        ],
-        [
-          -0.0608,
-          -0.1234,
-          0.1269,
-          0.0814,
-          0.1316,
-          0.1041,
-          -0.062,
-          0.2472,
-          -0.3732,
-          0.1255,
-          0.0291,
-          -0.1509,
-          0.3507,
-          0.2533,
-          0.2236,
-          0.1716,
-          0.3284,
-          0.3214,
-          -0.1035,
-          1.0,
-          0.9299,
-          0.6107,
-          0.894,
-          0.0653,
-          0.1214,
-          0.0466
-        ],
-        [
-          -0.1189,
-          -0.1803,
-          0.0868,
-          0.0327,
-          0.081,
-          0.0875,
-          -0.1136,
-          0.2164,
-          -0.3769,
-          0.1149,
-          -0.0502,
-          -0.2039,
-          0.3389,
-          0.2468,
-          0.1857,
-          0.1316,
-          0.3278,
-          0.3178,
-          -0.1429,
-          0.9299,
-          1.0,
-          0.8032,
-          0.906,
-          0.1224,
-          0.1786,
-          0.1333
-        ],
-        [
-          -0.0975,
-          -0.1514,
-          0.0495,
-          0.0371,
-          0.0464,
-          0.0729,
-          -0.0952,
-          0.1671,
-          -0.2918,
-          0.1059,
-          -0.0628,
-          -0.1563,
-          0.2573,
-          0.2018,
-          0.0884,
-          0.086,
-          0.216,
-          0.2096,
-          -0.1632,
-          0.6107,
-          0.8032,
-          1.0,
-          0.7244,
-          0.1018,
-          0.1522,
-          0.1212
-        ],
-        [
-          0.1512,
-          0.0788,
-          0.3043,
-          0.2375,
-          0.3067,
-          0.2797,
-          0.0895,
-          0.3104,
-          -0.3712,
-          0.2639,
-          0.153,
-          0.0423,
-          0.3219,
-          0.3175,
-          0.2176,
-          0.305,
-          0.3602,
-          0.3623,
-          0.0124,
-          0.894,
-          0.906,
-          0.7244,
-          1.0,
-          -0.1489,
-          -0.0823,
-          -0.0186
-        ],
-        [
-          -0.9989,
-          -0.9409,
-          -0.8533,
-          -0.8559,
-          -0.8634,
+          0.3943,
+          -0.0349,
+          0.3115,
+          0.7025,
+          0.8935,
+          -0.299,
+          0.1112,
+          -0.0265,
+          0.4884,
+          0.0723,
+          0.1033,
+          0.5478,
+          -0.0631,
+          -0.1129,
+          -0.0822,
+          0.1,
           -0.819,
-          -0.8169,
-          -0.5416,
-          -0.0293,
-          -0.6169,
-          -0.7804,
-          -0.8869,
-          0.0181,
-          -0.2182,
-          -0.1984,
-          -0.7393,
-          -0.2761,
-          -0.304,
-          -0.5043,
-          0.0653,
-          0.1224,
-          0.1018,
-          -0.1489,
-          1.0,
-          0.939,
-          0.2496
+          -0.8977,
+          -0.2122
         ],
         [
-          -0.9406,
-          -0.9994,
-          -0.792,
-          -0.8004,
-          -0.6831,
-          -0.7366,
-          -0.8991,
-          -0.3798,
-          0.0263,
-          -0.3654,
-          -0.7452,
-          -0.9768,
-          0.2804,
-          -0.0748,
-          0.0386,
-          -0.5997,
-          -0.0542,
-          -0.0841,
-          -0.611,
-          0.1214,
-          0.1786,
-          0.1522,
-          -0.0823,
-          0.939,
+          0.5502,
+          0.3836,
+          0.6583,
+          0.6893,
+          0.7153,
+          0.6947,
+          0.3943,
           1.0,
-          0.2712
+          -0.0013,
+          0.6655,
+          0.5922,
+          0.3183,
+          0.4827,
+          0.3802,
+          0.4838,
+          0.5707,
+          0.5775,
+          0.586,
+          0.0885,
+          0.24,
+          0.2129,
+          0.1836,
+          0.3143,
+          -0.5548,
+          -0.3811,
+          -0.0484
         ],
         [
-          -0.2429,
-          -0.2672,
-          -0.2426,
-          -0.2096,
-          -0.2028,
-          -0.1774,
-          -0.2058,
-          -0.048,
-          0.1096,
-          -0.1428,
-          -0.2027,
-          -0.2743,
+          0.0407,
+          -0.0221,
+          -0.0391,
+          0.0204,
+          0.0019,
+          -0.0382,
+          -0.0349,
+          -0.0013,
+          1.0,
+          0.0366,
+          0.0494,
+          0.017,
+          0.0278,
+          0.1926,
+          0.0268,
+          -0.1956,
+          -0.0709,
+          -0.0684,
+          -0.1138,
+          -0.3691,
+          -0.3707,
+          -0.2789,
+          -0.3657,
+          -0.037,
+          0.0282,
+          0.1077
+        ],
+        [
+          0.6291,
+          0.3843,
+          0.6232,
+          0.6226,
+          0.8485,
+          0.6683,
+          0.3115,
+          0.6655,
+          0.0366,
+          1.0,
+          0.5591,
+          0.29,
+          0.5055,
+          0.3831,
+          0.5486,
+          0.6488,
+          0.6317,
+          0.6495,
+          0.0544,
+          0.125,
+          0.117,
+          0.1159,
+          0.2697,
+          -0.6293,
+          -0.3807,
+          -0.1443
+        ],
+        [
+          0.7959,
+          0.7475,
+          0.7902,
+          0.9024,
+          0.738,
+          0.7035,
+          0.7025,
+          0.5922,
+          0.0494,
+          0.5591,
+          1.0,
+          0.7227,
+          0.0158,
+          0.3742,
+          0.1529,
+          0.5665,
+          0.319,
+          0.353,
+          0.3829,
+          0.0121,
+          -0.0622,
+          -0.0536,
+          0.1505,
+          -0.7935,
+          -0.7466,
+          -0.206
+        ],
+        [
+          0.8863,
+          0.9761,
+          0.7537,
+          0.7708,
+          0.6088,
+          0.6657,
+          0.8935,
+          0.3183,
+          0.017,
+          0.29,
+          0.7227,
+          1.0,
+          -0.3406,
           0.0971,
-          0.0266,
-          -0.0167,
-          -0.1311,
-          -0.0337,
-          -0.0497,
-          -0.1486,
-          0.0466,
-          0.1333,
-          0.1212,
-          -0.0186,
-          0.2496,
-          0.2712,
+          -0.0922,
+          0.4733,
+          0.0161,
+          0.0597,
+          0.6121,
+          -0.1467,
+          -0.1975,
+          -0.1401,
+          0.0533,
+          -0.879,
+          -0.9723,
+          -0.2765
+        ],
+        [
+          0.0094,
+          -0.2383,
+          0.0875,
+          0.0882,
+          0.3566,
+          0.1567,
+          -0.299,
+          0.4827,
+          0.0278,
+          0.5055,
+          0.0158,
+          -0.3406,
+          1.0,
+          0.4105,
+          0.6449,
+          0.3149,
+          0.6204,
+          0.6151,
+          -0.3062,
+          0.342,
+          0.3302,
+          0.2618,
+          0.3243,
+          -0.0106,
+          0.2456,
+          0.099
+        ],
+        [
+          0.2503,
+          0.1108,
+          0.2992,
+          0.3618,
+          0.3674,
+          0.3502,
+          0.1112,
+          0.3802,
+          0.1926,
+          0.3831,
+          0.3742,
+          0.0971,
+          0.4105,
+          1.0,
+          0.2672,
+          0.2045,
+          0.5262,
+          0.5542,
+          -0.0605,
+          0.226,
+          0.2184,
+          0.1917,
+          0.305,
+          -0.2399,
+          -0.0982,
+          0.0285
+        ],
+        [
+          0.2336,
+          0.002,
+          0.3277,
+          0.2401,
+          0.5107,
+          0.3406,
+          -0.0265,
+          0.4838,
+          0.0268,
+          0.5486,
+          0.1529,
+          -0.0922,
+          0.6449,
+          0.2672,
+          1.0,
+          0.3487,
+          0.5842,
+          0.5843,
+          -0.084,
+          0.2165,
+          0.1625,
+          0.0612,
+          0.2144,
+          -0.2443,
+          -0.003,
+          -0.0162
+        ],
+        [
+          0.7447,
+          0.6158,
+          0.6911,
+          0.6808,
+          0.7701,
+          0.68,
+          0.4884,
+          0.5707,
+          -0.1956,
+          0.6488,
+          0.5665,
+          0.4733,
+          0.3149,
+          0.2045,
+          0.3487,
+          1.0,
+          0.4778,
+          0.4994,
+          0.2464,
+          0.1611,
+          0.1227,
+          0.0848,
+          0.3074,
+          -0.7474,
+          -0.6146,
+          -0.1327
+        ],
+        [
+          0.3089,
+          0.0974,
+          0.4445,
+          0.4448,
+          0.5311,
+          0.4741,
+          0.0723,
+          0.5775,
+          -0.0709,
+          0.6317,
+          0.319,
+          0.0161,
+          0.6204,
+          0.5262,
+          0.5842,
+          0.4778,
+          1.0,
+          0.9885,
+          -0.0684,
+          0.3294,
+          0.3214,
+          0.2031,
+          0.3623,
+          -0.3195,
+          -0.0987,
+          -0.037
+        ],
+        [
+          0.3499,
+          0.141,
+          0.4797,
+          0.4804,
+          0.5615,
+          0.5057,
+          0.1033,
+          0.586,
+          -0.0684,
+          0.6495,
+          0.353,
+          0.0597,
+          0.6151,
+          0.5542,
+          0.5843,
+          0.4994,
+          0.9885,
+          1.0,
+          -0.0438,
+          0.3164,
+          0.3064,
+          0.2073,
+          0.3681,
+          -0.3526,
+          -0.1358,
+          -0.0519
+        ],
+        [
+          0.4962,
+          0.6022,
+          0.4687,
+          0.4499,
+          0.28,
+          0.3227,
+          0.5478,
+          0.0885,
+          -0.1138,
+          0.0544,
+          0.3829,
+          0.6121,
+          -0.3062,
+          -0.0605,
+          -0.084,
+          0.2464,
+          -0.0684,
+          -0.0438,
+          1.0,
+          -0.1033,
+          -0.1411,
+          -0.156,
+          0.0155,
+          -0.4967,
+          -0.6051,
+          -0.1484
+        ],
+        [
+          -0.0613,
+          -0.1193,
+          0.1202,
+          0.0724,
+          0.1227,
+          0.1072,
+          -0.0631,
+          0.24,
+          -0.3691,
+          0.125,
+          0.0121,
+          -0.1467,
+          0.342,
+          0.226,
+          0.2165,
+          0.1611,
+          0.3294,
+          0.3164,
+          -0.1033,
+          1.0,
+          0.9291,
+          0.6054,
+          0.8931,
+          0.0607,
+          0.1128,
+          0.0503
+        ],
+        [
+          -0.115,
+          -0.1735,
+          0.0775,
+          0.025,
+          0.0753,
+          0.0968,
+          -0.1129,
+          0.2129,
+          -0.3707,
+          0.117,
+          -0.0622,
+          -0.1975,
+          0.3302,
+          0.2184,
+          0.1625,
+          0.1227,
+          0.3214,
+          0.3064,
+          -0.1411,
+          0.9291,
+          1.0,
+          0.7993,
+          0.9061,
+          0.1159,
+          0.1685,
+          0.1385
+        ],
+        [
+          -0.0838,
+          -0.1337,
+          0.0451,
+          0.0391,
+          0.0483,
+          0.0922,
+          -0.0822,
+          0.1836,
+          -0.2789,
+          0.1159,
+          -0.0536,
+          -0.1401,
+          0.2618,
+          0.1917,
+          0.0612,
+          0.0848,
+          0.2031,
+          0.2073,
+          -0.156,
+          0.6054,
+          0.7993,
+          1.0,
+          0.7234,
+          0.1017,
+          0.1455,
+          0.126
+        ],
+        [
+          0.1589,
+          0.091,
+          0.3031,
+          0.2361,
+          0.3041,
+          0.29,
+          0.1,
+          0.3143,
+          -0.3657,
+          0.2697,
+          0.1505,
+          0.0533,
+          0.3243,
+          0.305,
+          0.2144,
+          0.3074,
+          0.3623,
+          0.3681,
+          0.0155,
+          0.8931,
+          0.9061,
+          0.7234,
+          1.0,
+          -0.1548,
+          -0.0929,
+          -0.0163
+        ],
+        [
+          -0.9941,
+          -0.9364,
+          -0.863,
+          -0.8611,
+          -0.8681,
+          -0.8204,
+          -0.819,
+          -0.5548,
+          -0.037,
+          -0.6293,
+          -0.7935,
+          -0.879,
+          -0.0106,
+          -0.2399,
+          -0.2443,
+          -0.7474,
+          -0.3195,
+          -0.3526,
+          -0.4967,
+          0.0607,
+          0.1159,
+          0.1017,
+          -0.1548,
+          1.0,
+          0.9387,
+          0.254
+        ],
+        [
+          -0.9363,
+          -0.9966,
+          -0.8052,
+          -0.8055,
+          -0.6912,
+          -0.7227,
+          -0.8977,
+          -0.3811,
+          0.0282,
+          -0.3807,
+          -0.7466,
+          -0.9723,
+          0.2456,
+          -0.0982,
+          -0.003,
+          -0.6146,
+          -0.0987,
+          -0.1358,
+          -0.6051,
+          0.1128,
+          0.1685,
+          0.1455,
+          -0.0929,
+          0.9387,
+          1.0,
+          0.2776
+        ],
+        [
+          -0.2444,
+          -0.2699,
+          -0.2426,
+          -0.2098,
+          -0.2026,
+          -0.1811,
+          -0.2122,
+          -0.0484,
+          0.1077,
+          -0.1443,
+          -0.206,
+          -0.2765,
+          0.099,
+          0.0285,
+          -0.0162,
+          -0.1327,
+          -0.037,
+          -0.0519,
+          -0.1484,
+          0.0503,
+          0.1385,
+          0.126,
+          -0.0163,
+          0.254,
+          0.2776,
           1.0
         ]
       ],
-      "as_of_date": "2026-12-18",
+      "as_of_date": "2026-12-24",
       "window": "6m",
-      "avg_correlation": 0.188,
-      "max_correlation": 0.9994,
-      "n_high_pairs": 38
+      "avg_correlation": 0.1934,
+      "max_correlation": 0.9966,
+      "n_high_pairs": 39
     },
     "52w": {
       "tickers": [
@@ -55826,763 +55818,763 @@ export const MOCK_DATA: any = {
         [
           1.0,
           0.9404,
-          0.8378,
-          0.8365,
-          0.8558,
-          0.7992,
-          0.8136,
-          0.5584,
-          -0.0961,
-          0.5823,
-          0.7558,
-          0.8831,
-          -0.0103,
-          0.1692,
-          0.2587,
-          0.7627,
-          0.3145,
-          0.3327,
-          0.5436,
-          0.1165,
-          0.1072,
-          0.1127,
-          0.3411,
-          -0.999,
-          -0.9395,
-          -0.2642
+          0.8386,
+          0.8389,
+          0.8588,
+          0.7986,
+          0.813,
+          0.5665,
+          -0.0928,
+          0.5866,
+          0.759,
+          0.8834,
+          -0.0057,
+          0.1764,
+          0.2617,
+          0.7624,
+          0.316,
+          0.3416,
+          0.543,
+          0.1121,
+          0.1018,
+          0.1081,
+          0.3379,
+          -0.996,
+          -0.9373,
+          -0.2627
         ],
         [
           0.9404,
           1.0,
-          0.7713,
-          0.757,
-          0.678,
-          0.7105,
-          0.8684,
-          0.4152,
-          -0.1373,
-          0.3501,
-          0.6738,
-          0.97,
-          -0.2207,
-          0.0507,
-          0.0442,
-          0.6481,
-          0.1086,
-          0.1293,
-          0.6491,
-          0.0555,
-          0.0431,
-          0.0555,
-          0.266,
-          -0.939,
-          -0.9994,
-          -0.2811
-        ],
-        [
-          0.8378,
-          0.7713,
-          1.0,
-          0.9289,
-          0.8145,
-          0.7955,
-          0.7569,
-          0.6613,
-          -0.1016,
-          0.5799,
-          0.7903,
-          0.7346,
-          0.0591,
-          0.2525,
-          0.3346,
-          0.6865,
-          0.4406,
-          0.461,
-          0.5067,
-          0.2544,
-          0.253,
-          0.2178,
-          0.4561,
-          -0.8397,
-          -0.7711,
-          -0.2679
-        ],
-        [
-          0.8365,
-          0.757,
-          0.9289,
-          1.0,
-          0.8259,
-          0.795,
-          0.7419,
-          0.7163,
-          -0.0698,
-          0.6003,
-          0.8823,
-          0.7217,
-          0.0874,
-          0.3006,
-          0.3116,
-          0.6761,
-          0.4753,
-          0.4931,
-          0.4897,
-          0.2426,
-          0.2361,
-          0.2202,
-          0.4293,
-          -0.8363,
-          -0.7566,
-          -0.2411
-        ],
-        [
-          0.8558,
-          0.678,
-          0.8145,
-          0.8259,
-          1.0,
-          0.8002,
-          0.6164,
-          0.6932,
-          -0.1033,
-          0.806,
-          0.7623,
-          0.6001,
-          0.2724,
-          0.283,
-          0.5044,
-          0.7496,
-          0.5115,
-          0.5255,
-          0.3306,
-          0.2356,
-          0.2224,
-          0.1939,
-          0.4163,
-          -0.8565,
-          -0.6779,
-          -0.2288
-        ],
-        [
-          0.7992,
-          0.7105,
-          0.7955,
-          0.795,
-          0.8002,
-          1.0,
-          0.7938,
-          0.7009,
-          -0.1456,
-          0.5403,
-          0.7323,
-          0.6452,
-          0.1556,
-          0.3016,
-          0.3572,
-          0.6719,
-          0.4611,
-          0.4757,
-          0.3951,
-          0.2932,
-          0.3299,
-          0.3183,
-          0.4762,
-          -0.7967,
-          -0.7099,
-          -0.2004
-        ],
-        [
-          0.8136,
-          0.8684,
-          0.7569,
-          0.7419,
-          0.6164,
-          0.7938,
-          1.0,
-          0.497,
-          -0.1253,
-          0.2705,
-          0.6811,
-          0.8508,
-          -0.1692,
-          0.1196,
-          0.0528,
-          0.5407,
-          0.1353,
-          0.1492,
-          0.591,
-          0.1533,
-          0.1693,
-          0.1872,
-          0.3255,
-          -0.8102,
-          -0.8677,
-          -0.2283
-        ],
-        [
-          0.5584,
-          0.4152,
-          0.6613,
-          0.7163,
-          0.6932,
-          0.7009,
-          0.497,
-          1.0,
-          -0.0069,
-          0.5105,
-          0.6656,
-          0.3521,
-          0.3853,
-          0.3706,
-          0.4263,
-          0.5489,
-          0.5131,
-          0.5163,
-          0.1982,
-          0.296,
-          0.3037,
-          0.2559,
-          0.3821,
-          -0.5592,
-          -0.4129,
-          -0.1034
-        ],
-        [
-          -0.0961,
-          -0.1373,
-          -0.1016,
-          -0.0698,
-          -0.1033,
-          -0.1456,
-          -0.1253,
-          -0.0069,
-          1.0,
-          -0.0491,
-          -0.0734,
-          -0.0967,
-          0.0764,
-          0.0988,
-          -0.0278,
-          -0.2788,
-          -0.0762,
-          -0.0828,
-          -0.1242,
-          -0.3377,
-          -0.3542,
-          -0.2759,
-          -0.327,
-          0.0966,
-          0.1383,
-          0.0895
-        ],
-        [
-          0.5823,
-          0.3501,
-          0.5799,
-          0.6003,
-          0.806,
-          0.5403,
-          0.2705,
-          0.5105,
-          -0.0491,
-          1.0,
-          0.521,
-          0.2753,
-          0.2715,
-          0.1865,
-          0.4589,
-          0.5812,
-          0.5263,
-          0.5348,
-          0.0708,
-          0.1358,
-          0.1236,
-          0.1026,
-          0.2724,
-          -0.5844,
-          -0.3501,
-          -0.1533
-        ],
-        [
-          0.7558,
-          0.6738,
-          0.7903,
-          0.8823,
-          0.7623,
-          0.7323,
-          0.6811,
-          0.6656,
-          -0.0734,
-          0.521,
-          1.0,
-          0.628,
-          0.0833,
-          0.355,
-          0.2702,
-          0.5707,
-          0.4008,
-          0.4152,
-          0.4319,
-          0.1671,
-          0.1502,
-          0.1329,
-          0.3217,
-          -0.7535,
-          -0.6741,
-          -0.2252
-        ],
-        [
-          0.8831,
-          0.97,
-          0.7346,
-          0.7217,
-          0.6001,
-          0.6452,
-          0.8508,
-          0.3521,
-          -0.0967,
-          0.2753,
-          0.628,
-          1.0,
-          -0.3314,
-          0.011,
-          -0.057,
-          0.5062,
-          0.0218,
-          0.0423,
-          0.6573,
-          0.0194,
-          -0.0019,
-          0.0187,
-          0.2206,
-          -0.8813,
-          -0.9701,
-          -0.2835
-        ],
-        [
-          -0.0103,
-          -0.2207,
-          0.0591,
-          0.0874,
-          0.2724,
-          0.1556,
-          -0.1692,
-          0.3853,
-          0.0764,
-          0.2715,
-          0.0833,
-          -0.3314,
-          1.0,
-          0.4121,
-          0.5455,
-          0.2399,
-          0.546,
-          0.5369,
-          -0.2654,
-          0.2485,
-          0.2738,
-          0.2699,
-          0.2277,
-          0.0069,
-          0.2238,
-          0.0705
-        ],
-        [
-          0.1692,
-          0.0507,
-          0.2525,
-          0.3006,
-          0.283,
-          0.3016,
-          0.1196,
-          0.3706,
-          0.0988,
-          0.1865,
-          0.355,
-          0.011,
-          0.4121,
-          1.0,
-          0.2669,
-          0.1717,
-          0.5656,
-          0.5691,
-          -0.0156,
-          0.2933,
-          0.2995,
-          0.2538,
-          0.305,
-          -0.1695,
-          -0.0491,
-          -0.0056
-        ],
-        [
-          0.2587,
-          0.0442,
-          0.3346,
-          0.3116,
-          0.5044,
-          0.3572,
-          0.0528,
-          0.4263,
-          -0.0278,
-          0.4589,
-          0.2702,
-          -0.057,
-          0.5455,
-          0.2669,
-          1.0,
-          0.3441,
-          0.5348,
-          0.5334,
-          -0.0522,
-          0.2315,
-          0.2365,
-          0.1855,
-          0.2685,
-          -0.2647,
-          -0.0411,
-          -0.0395
-        ],
-        [
+          0.7746,
           0.7627,
-          0.6481,
-          0.6865,
-          0.6761,
-          0.7496,
-          0.6719,
-          0.5407,
-          0.5489,
-          -0.2788,
-          0.5812,
-          0.5707,
-          0.5062,
-          0.2399,
-          0.1717,
-          0.3441,
-          1.0,
-          0.4338,
-          0.4464,
-          0.2896,
-          0.2684,
-          0.2772,
-          0.2406,
-          0.4245,
-          -0.7672,
-          -0.6478,
-          -0.1596
+          0.6827,
+          0.7086,
+          0.8682,
+          0.4254,
+          -0.137,
+          0.3552,
+          0.679,
+          0.9704,
+          -0.214,
+          0.0574,
+          0.0478,
+          0.6486,
+          0.1089,
+          0.1368,
+          0.6499,
+          0.0539,
+          0.0407,
+          0.0547,
+          0.2656,
+          -0.9358,
+          -0.9976,
+          -0.2797
         ],
         [
-          0.3145,
-          0.1086,
-          0.4406,
-          0.4753,
-          0.5115,
-          0.4611,
-          0.1353,
-          0.5131,
-          -0.0762,
-          0.5263,
-          0.4008,
-          0.0218,
-          0.546,
-          0.5656,
-          0.5348,
-          0.4338,
+          0.8386,
+          0.7746,
           1.0,
-          0.9947,
-          -0.0196,
-          0.3539,
-          0.384,
-          0.3194,
-          0.41,
-          -0.3145,
-          -0.105,
-          -0.0694
-        ],
-        [
+          0.9295,
+          0.8132,
+          0.7924,
+          0.7598,
+          0.661,
+          -0.1032,
+          0.5749,
+          0.7885,
+          0.7384,
+          0.0555,
+          0.2524,
           0.3327,
-          0.1293,
-          0.461,
-          0.4931,
-          0.5255,
-          0.4757,
-          0.1492,
-          0.5163,
-          -0.0828,
-          0.5348,
-          0.4152,
-          0.0423,
-          0.5369,
+          0.6855,
+          0.4395,
+          0.4617,
+          0.5088,
+          0.2523,
+          0.2487,
+          0.2116,
+          0.4551,
+          -0.843,
+          -0.7774,
+          -0.2669
+        ],
+        [
+          0.8389,
+          0.7627,
+          0.9295,
+          1.0,
+          0.825,
+          0.7929,
+          0.7451,
+          0.7154,
+          -0.0729,
+          0.5962,
+          0.8814,
+          0.7282,
+          0.0858,
+          0.3024,
+          0.3059,
+          0.6736,
+          0.4748,
+          0.4967,
+          0.493,
+          0.2387,
+          0.2287,
+          0.2099,
+          0.4252,
+          -0.8392,
+          -0.7632,
+          -0.2403
+        ],
+        [
+          0.8588,
+          0.6827,
+          0.8132,
+          0.825,
+          1.0,
+          0.8005,
+          0.6191,
+          0.6936,
+          -0.0999,
+          0.8046,
+          0.7616,
+          0.6051,
+          0.273,
+          0.2864,
+          0.5038,
+          0.7502,
+          0.5129,
+          0.5322,
+          0.3316,
+          0.232,
+          0.216,
+          0.1873,
+          0.4146,
+          -0.8585,
+          -0.6819,
+          -0.2277
+        ],
+        [
+          0.7986,
+          0.7086,
+          0.7924,
+          0.7929,
+          0.8005,
+          1.0,
+          0.7914,
+          0.7034,
+          -0.1408,
+          0.541,
+          0.7312,
+          0.6432,
+          0.1538,
+          0.3057,
+          0.357,
+          0.6704,
+          0.4637,
+          0.4805,
+          0.392,
+          0.2866,
+          0.3228,
+          0.3115,
+          0.4709,
+          -0.7977,
+          -0.7101,
+          -0.1994
+        ],
+        [
+          0.813,
+          0.8682,
+          0.7598,
+          0.7451,
+          0.6191,
+          0.7914,
+          1.0,
+          0.5046,
+          -0.1259,
+          0.2727,
+          0.6832,
+          0.8514,
+          -0.1677,
+          0.1235,
+          0.0529,
+          0.5398,
+          0.1333,
+          0.1524,
+          0.5916,
+          0.1504,
+          0.1648,
+          0.1819,
+          0.3221,
+          -0.8082,
+          -0.8671,
+          -0.2275
+        ],
+        [
+          0.5665,
+          0.4254,
+          0.661,
+          0.7154,
+          0.6936,
+          0.7034,
+          0.5046,
+          1.0,
+          -0.0085,
+          0.5042,
+          0.6664,
+          0.3641,
+          0.3784,
+          0.3703,
+          0.4162,
+          0.5465,
+          0.5111,
+          0.516,
+          0.2034,
+          0.2905,
+          0.2951,
+          0.2516,
+          0.3803,
+          -0.5686,
+          -0.4251,
+          -0.1025
+        ],
+        [
+          -0.0928,
+          -0.137,
+          -0.1032,
+          -0.0729,
+          -0.0999,
+          -0.1408,
+          -0.1259,
+          -0.0085,
+          1.0,
+          -0.0433,
+          -0.0709,
+          -0.0961,
+          0.0735,
+          0.103,
+          -0.0306,
+          -0.2817,
+          -0.0743,
+          -0.0795,
+          -0.1256,
+          -0.3457,
+          -0.361,
+          -0.2789,
+          -0.3341,
+          0.0959,
+          0.1405,
+          0.0894
+        ],
+        [
+          0.5866,
+          0.3552,
+          0.5749,
+          0.5962,
+          0.8046,
+          0.541,
+          0.2727,
+          0.5042,
+          -0.0433,
+          1.0,
+          0.5178,
+          0.2802,
+          0.27,
+          0.1897,
+          0.4548,
+          0.5819,
+          0.5279,
+          0.5398,
+          0.0707,
+          0.1305,
+          0.1161,
+          0.0983,
+          0.2706,
+          -0.5878,
+          -0.3545,
+          -0.1518
+        ],
+        [
+          0.759,
+          0.679,
+          0.7885,
+          0.8814,
+          0.7616,
+          0.7312,
+          0.6832,
+          0.6664,
+          -0.0709,
+          0.5178,
+          1.0,
+          0.6333,
+          0.0826,
+          0.3612,
+          0.2648,
           0.5691,
+          0.4005,
+          0.4197,
+          0.4336,
+          0.1619,
+          0.141,
+          0.1233,
+          0.3167,
+          -0.7557,
+          -0.6791,
+          -0.2239
+        ],
+        [
+          0.8834,
+          0.9704,
+          0.7384,
+          0.7282,
+          0.6051,
+          0.6432,
+          0.8514,
+          0.3641,
+          -0.0961,
+          0.2802,
+          0.6333,
+          1.0,
+          -0.3236,
+          0.0193,
+          -0.0519,
+          0.508,
+          0.0229,
+          0.0505,
+          0.6582,
+          0.0191,
+          -0.0031,
+          0.0177,
+          0.221,
+          -0.8778,
+          -0.9682,
+          -0.2819
+        ],
+        [
+          -0.0057,
+          -0.214,
+          0.0555,
+          0.0858,
+          0.273,
+          0.1538,
+          -0.1677,
+          0.3784,
+          0.0735,
+          0.27,
+          0.0826,
+          -0.3236,
+          1.0,
+          0.4093,
+          0.5398,
+          0.2391,
+          0.5409,
+          0.5333,
+          -0.2611,
+          0.2455,
+          0.2728,
+          0.281,
+          0.2314,
+          0.0041,
+          0.2188,
+          0.0714
+        ],
+        [
+          0.1764,
+          0.0574,
+          0.2524,
+          0.3024,
+          0.2864,
+          0.3057,
+          0.1235,
+          0.3703,
+          0.103,
+          0.1897,
+          0.3612,
+          0.0193,
+          0.4093,
+          1.0,
+          0.2633,
+          0.1708,
+          0.562,
+          0.5715,
+          -0.0122,
+          0.2862,
+          0.2937,
+          0.2596,
+          0.3054,
+          -0.1711,
+          -0.0508,
+          -0.0052
+        ],
+        [
+          0.2617,
+          0.0478,
+          0.3327,
+          0.3059,
+          0.5038,
+          0.357,
+          0.0529,
+          0.4162,
+          -0.0306,
+          0.4548,
+          0.2648,
+          -0.0519,
+          0.5398,
+          0.2633,
+          1.0,
+          0.3388,
           0.5334,
-          0.4464,
-          0.9947,
-          1.0,
-          -0.0063,
-          0.3544,
-          0.3826,
-          0.3183,
-          0.4148,
-          -0.333,
-          -0.1255,
-          -0.0816
+          0.53,
+          -0.0515,
+          0.2262,
+          0.2278,
+          0.1795,
+          0.2635,
+          -0.2724,
+          -0.0488,
+          -0.0397
         ],
         [
-          0.5436,
-          0.6491,
-          0.5067,
-          0.4897,
-          0.3306,
-          0.3951,
-          0.591,
-          0.1982,
-          -0.1242,
-          0.0708,
-          0.4319,
-          0.6573,
-          -0.2654,
-          -0.0156,
-          -0.0522,
-          0.2896,
-          -0.0196,
-          -0.0063,
+          0.7624,
+          0.6486,
+          0.6855,
+          0.6736,
+          0.7502,
+          0.6704,
+          0.5398,
+          0.5465,
+          -0.2817,
+          0.5819,
+          0.5691,
+          0.508,
+          0.2391,
+          0.1708,
+          0.3388,
           1.0,
-          -0.0028,
-          -0.0197,
-          -0.0347,
-          0.1267,
-          -0.544,
-          -0.6513,
-          -0.1837
+          0.4311,
+          0.4472,
+          0.2899,
+          0.2633,
+          0.2713,
+          0.2358,
+          0.4203,
+          -0.7674,
+          -0.6489,
+          -0.1588
         ],
         [
-          0.1165,
-          0.0555,
-          0.2544,
-          0.2426,
-          0.2356,
-          0.2932,
-          0.1533,
-          0.296,
-          -0.3377,
-          0.1358,
-          0.1671,
-          0.0194,
-          0.2485,
-          0.2933,
-          0.2315,
-          0.2684,
-          0.3539,
-          0.3544,
-          -0.0028,
+          0.316,
+          0.1089,
+          0.4395,
+          0.4748,
+          0.5129,
+          0.4637,
+          0.1333,
+          0.5111,
+          -0.0743,
+          0.5279,
+          0.4005,
+          0.0229,
+          0.5409,
+          0.562,
+          0.5334,
+          0.4311,
           1.0,
-          0.9165,
-          0.6159,
-          0.8923,
-          -0.1139,
-          -0.0574,
-          -0.004
+          0.993,
+          -0.0211,
+          0.348,
+          0.3784,
+          0.318,
+          0.4068,
+          -0.3211,
+          -0.1099,
+          -0.0705
         ],
         [
-          0.1072,
-          0.0431,
-          0.253,
-          0.2361,
-          0.2224,
-          0.3299,
-          0.1693,
-          0.3037,
-          -0.3542,
-          0.1236,
-          0.1502,
-          -0.0019,
-          0.2738,
-          0.2995,
-          0.2365,
-          0.2772,
-          0.384,
-          0.3826,
-          -0.0197,
-          0.9165,
+          0.3416,
+          0.1368,
+          0.4617,
+          0.4967,
+          0.5322,
+          0.4805,
+          0.1524,
+          0.516,
+          -0.0795,
+          0.5398,
+          0.4197,
+          0.0505,
+          0.5333,
+          0.5715,
+          0.53,
+          0.4472,
+          0.993,
           1.0,
-          0.8308,
-          0.8968,
-          -0.1046,
-          -0.0451,
-          0.0576
+          -0.0033,
+          0.3469,
+          0.3762,
+          0.3239,
+          0.4146,
+          -0.3423,
+          -0.1339,
+          -0.0822
         ],
         [
-          0.1127,
-          0.0555,
-          0.2178,
-          0.2202,
-          0.1939,
-          0.3183,
-          0.1872,
-          0.2559,
-          -0.2759,
-          0.1026,
-          0.1329,
-          0.0187,
-          0.2699,
-          0.2538,
-          0.1855,
-          0.2406,
-          0.3194,
-          0.3183,
-          -0.0347,
-          0.6159,
-          0.8308,
+          0.543,
+          0.6499,
+          0.5088,
+          0.493,
+          0.3316,
+          0.392,
+          0.5916,
+          0.2034,
+          -0.1256,
+          0.0707,
+          0.4336,
+          0.6582,
+          -0.2611,
+          -0.0122,
+          -0.0515,
+          0.2899,
+          -0.0211,
+          -0.0033,
           1.0,
-          0.7211,
-          -0.1089,
-          -0.0558,
-          0.0516
+          -0.0018,
+          -0.0204,
+          -0.0369,
+          0.127,
+          -0.5414,
+          -0.6511,
+          -0.1827
         ],
         [
-          0.3411,
-          0.266,
-          0.4561,
-          0.4293,
-          0.4163,
-          0.4762,
-          0.3255,
-          0.3821,
-          -0.327,
-          0.2724,
-          0.3217,
-          0.2206,
-          0.2277,
-          0.305,
-          0.2685,
-          0.4245,
-          0.41,
-          0.4148,
-          0.1267,
-          0.8923,
-          0.8968,
-          0.7211,
+          0.1121,
+          0.0539,
+          0.2523,
+          0.2387,
+          0.232,
+          0.2866,
+          0.1504,
+          0.2905,
+          -0.3457,
+          0.1305,
+          0.1619,
+          0.0191,
+          0.2455,
+          0.2862,
+          0.2262,
+          0.2633,
+          0.348,
+          0.3469,
+          -0.0018,
           1.0,
-          -0.34,
-          -0.2699,
-          -0.0748
+          0.9169,
+          0.6154,
+          0.8927,
+          -0.1128,
+          -0.0586,
+          -0.0035
         ],
         [
-          -0.999,
-          -0.939,
-          -0.8397,
-          -0.8363,
-          -0.8565,
-          -0.7967,
-          -0.8102,
-          -0.5592,
-          0.0966,
-          -0.5844,
-          -0.7535,
-          -0.8813,
-          0.0069,
-          -0.1695,
-          -0.2647,
-          -0.7672,
-          -0.3145,
-          -0.333,
-          -0.544,
-          -0.1139,
-          -0.1046,
-          -0.1089,
-          -0.34,
+          0.1018,
+          0.0407,
+          0.2487,
+          0.2287,
+          0.216,
+          0.3228,
+          0.1648,
+          0.2951,
+          -0.361,
+          0.1161,
+          0.141,
+          -0.0031,
+          0.2728,
+          0.2937,
+          0.2278,
+          0.2713,
+          0.3784,
+          0.3762,
+          -0.0204,
+          0.9169,
           1.0,
-          0.9385,
-          0.269
+          0.8301,
+          0.8964,
+          -0.1019,
+          -0.045,
+          0.0586
         ],
         [
-          -0.9395,
-          -0.9994,
-          -0.7711,
-          -0.7566,
-          -0.6779,
-          -0.7099,
-          -0.8677,
-          -0.4129,
-          0.1383,
-          -0.3501,
-          -0.6741,
-          -0.9701,
-          0.2238,
-          -0.0491,
-          -0.0411,
-          -0.6478,
-          -0.105,
-          -0.1255,
-          -0.6513,
-          -0.0574,
-          -0.0451,
-          -0.0558,
-          -0.2699,
-          0.9385,
+          0.1081,
+          0.0547,
+          0.2116,
+          0.2099,
+          0.1873,
+          0.3115,
+          0.1819,
+          0.2516,
+          -0.2789,
+          0.0983,
+          0.1233,
+          0.0177,
+          0.281,
+          0.2596,
+          0.1795,
+          0.2358,
+          0.318,
+          0.3239,
+          -0.0369,
+          0.6154,
+          0.8301,
           1.0,
-          0.2841
+          0.7188,
+          -0.0983,
+          -0.0487,
+          0.0547
         ],
         [
-          -0.2642,
-          -0.2811,
-          -0.2679,
-          -0.2411,
-          -0.2288,
-          -0.2004,
-          -0.2283,
-          -0.1034,
-          0.0895,
-          -0.1533,
-          -0.2252,
-          -0.2835,
-          0.0705,
-          -0.0056,
-          -0.0395,
-          -0.1596,
-          -0.0694,
-          -0.0816,
-          -0.1837,
-          -0.004,
-          0.0576,
-          0.0516,
-          -0.0748,
-          0.269,
-          0.2841,
+          0.3379,
+          0.2656,
+          0.4551,
+          0.4252,
+          0.4146,
+          0.4709,
+          0.3221,
+          0.3803,
+          -0.3341,
+          0.2706,
+          0.3167,
+          0.221,
+          0.2314,
+          0.3054,
+          0.2635,
+          0.4203,
+          0.4068,
+          0.4146,
+          0.127,
+          0.8927,
+          0.8964,
+          0.7188,
+          1.0,
+          -0.3366,
+          -0.2691,
+          -0.0738
+        ],
+        [
+          -0.996,
+          -0.9358,
+          -0.843,
+          -0.8392,
+          -0.8585,
+          -0.7977,
+          -0.8082,
+          -0.5686,
+          0.0959,
+          -0.5878,
+          -0.7557,
+          -0.8778,
+          0.0041,
+          -0.1711,
+          -0.2724,
+          -0.7674,
+          -0.3211,
+          -0.3423,
+          -0.5414,
+          -0.1128,
+          -0.1019,
+          -0.0983,
+          -0.3366,
+          1.0,
+          0.9379,
+          0.2695
+        ],
+        [
+          -0.9373,
+          -0.9976,
+          -0.7774,
+          -0.7632,
+          -0.6819,
+          -0.7101,
+          -0.8671,
+          -0.4251,
+          0.1405,
+          -0.3545,
+          -0.6791,
+          -0.9682,
+          0.2188,
+          -0.0508,
+          -0.0488,
+          -0.6489,
+          -0.1099,
+          -0.1339,
+          -0.6511,
+          -0.0586,
+          -0.045,
+          -0.0487,
+          -0.2691,
+          0.9379,
+          1.0,
+          0.2849
+        ],
+        [
+          -0.2627,
+          -0.2797,
+          -0.2669,
+          -0.2403,
+          -0.2277,
+          -0.1994,
+          -0.2275,
+          -0.1025,
+          0.0894,
+          -0.1518,
+          -0.2239,
+          -0.2819,
+          0.0714,
+          -0.0052,
+          -0.0397,
+          -0.1588,
+          -0.0705,
+          -0.0822,
+          -0.1827,
+          -0.0035,
+          0.0586,
+          0.0547,
+          -0.0738,
+          0.2695,
+          0.2849,
           1.0
         ]
       ],
-      "as_of_date": "2026-12-18",
+      "as_of_date": "2026-12-24",
       "window": "52w",
-      "avg_correlation": 0.207,
-      "max_correlation": 0.9994,
+      "avg_correlation": 0.2065,
+      "max_correlation": 0.9976,
       "n_high_pairs": 32
     }
   },
   "drawdown": {
     "normal": {
-      "current_drawdown_pct": -5.02,
+      "current_drawdown_pct": -5.17,
       "max_drawdown_pct": -6.67,
       "days_since_peak": 203,
       "peak_date": "2026-05-22",
       "peak_value": 1.083059,
-      "current_value": 1.028703
+      "current_value": 1.027011
     },
     "crisis": {
-      "current_drawdown_pct": -1.46,
+      "current_drawdown_pct": -1.62,
       "max_drawdown_pct": -3.65,
       "days_since_peak": 259,
       "peak_date": "2026-03-20",
       "peak_value": 1.061073,
-      "current_value": 1.045572
+      "current_value": 1.043841
     },
     "combined": {
-      "current_drawdown_pct": -5.02,
+      "current_drawdown_pct": -5.17,
       "max_drawdown_pct": -6.67,
       "days_since_peak": 203,
       "peak_date": "2026-05-22",
       "peak_value": 1.083059,
-      "current_value": 1.028703
+      "current_value": 1.027011
     },
     "as_of_date": "2026-12-11",
     "history": [
@@ -56764,15 +56756,15 @@ export const MOCK_DATA: any = {
       },
       {
         "date": "2026-11-27",
-        "drawdown_pct": -4.37
+        "drawdown_pct": -4.53
       },
       {
         "date": "2026-12-04",
-        "drawdown_pct": -3.46
+        "drawdown_pct": -3.62
       },
       {
         "date": "2026-12-11",
-        "drawdown_pct": -5.02
+        "drawdown_pct": -5.17
       }
     ]
   },
@@ -56780,10 +56772,10 @@ export const MOCK_DATA: any = {
     "years": [
       {
         "year": 2026,
-        "cagr": 0.0205,
-        "sharpe": 0.3714,
+        "cagr": 0.0186,
+        "sharpe": 0.3522,
         "max_drawdown": -0.0667,
-        "total_return": 0.0185,
+        "total_return": 0.0168,
         "n_weeks": 47,
         "spy_cagr": 0.0411,
         "spy_sharpe": 0.3176,
@@ -56799,8 +56791,8 @@ export const MOCK_DATA: any = {
       {
         "ticker": "XLE",
         "algo_return": 0.917763,
-        "bh_return": 0.341514,
-        "alpha": 0.576249,
+        "bh_return": 0.332623,
+        "alpha": 0.58514,
         "n_trades": 49
       },
       {
@@ -56827,8 +56819,8 @@ export const MOCK_DATA: any = {
       {
         "ticker": "XLU",
         "algo_return": 0.149267,
-        "bh_return": 0.015908,
-        "alpha": 0.133359,
+        "bh_return": 0.007634,
+        "alpha": 0.141633,
         "n_trades": 16
       },
       {
@@ -56841,8 +56833,8 @@ export const MOCK_DATA: any = {
       {
         "ticker": "XLI",
         "algo_return": 0.148546,
-        "bh_return": 0.059022,
-        "alpha": 0.089524,
+        "bh_return": 0.055545,
+        "alpha": 0.093001,
         "n_trades": 12
       },
       {
@@ -56853,18 +56845,18 @@ export const MOCK_DATA: any = {
         "n_trades": 16
       },
       {
+        "ticker": "IEF",
+        "algo_return": 0.016435,
+        "bh_return": -0.028042,
+        "alpha": 0.044477,
+        "n_trades": 18
+      },
+      {
         "ticker": "MDY",
         "algo_return": 0.112149,
         "bh_return": 0.071705,
         "alpha": 0.040444,
         "n_trades": 10
-      },
-      {
-        "ticker": "IEF",
-        "algo_return": 0.011497,
-        "bh_return": -0.028042,
-        "alpha": 0.039539,
-        "n_trades": 19
       },
       {
         "ticker": "DIA",
@@ -56876,8 +56868,8 @@ export const MOCK_DATA: any = {
       {
         "ticker": "XLY",
         "algo_return": 0.007685,
-        "bh_return": 0.000435,
-        "alpha": 0.00725,
+        "bh_return": -0.001877,
+        "alpha": 0.009562,
         "n_trades": 4
       },
       {
@@ -56902,6 +56894,20 @@ export const MOCK_DATA: any = {
         "n_trades": 19
       },
       {
+        "ticker": "VNQ",
+        "algo_return": 0.107159,
+        "bh_return": 0.105644,
+        "alpha": 0.001515,
+        "n_trades": 26
+      },
+      {
+        "ticker": "XLP",
+        "algo_return": 0.15929,
+        "bh_return": 0.157797,
+        "alpha": 0.001493,
+        "n_trades": 29
+      },
+      {
         "ticker": "IYR",
         "algo_return": 0.0,
         "bh_return": 0.088542,
@@ -56911,21 +56917,21 @@ export const MOCK_DATA: any = {
       {
         "ticker": "PSQ",
         "algo_return": 0.0,
-        "bh_return": -0.093396,
+        "bh_return": -0.105109,
         "alpha": 0.0,
         "n_trades": 0
       },
       {
         "ticker": "RWM",
         "algo_return": 0.0,
-        "bh_return": 0.888167,
+        "bh_return": 0.868239,
         "alpha": 0.0,
         "n_trades": 0
       },
       {
         "ticker": "SH",
         "algo_return": 0.0,
-        "bh_return": -0.032585,
+        "bh_return": -0.041871,
         "alpha": 0.0,
         "n_trades": 0
       },
@@ -56944,39 +56950,32 @@ export const MOCK_DATA: any = {
         "n_trades": 10
       },
       {
-        "ticker": "XLP",
-        "algo_return": 0.15929,
-        "bh_return": 0.169486,
-        "alpha": -0.010196,
-        "n_trades": 29
-      },
-      {
         "ticker": "QQQ",
         "algo_return": 0.095165,
-        "bh_return": 0.109422,
-        "alpha": -0.014257,
+        "bh_return": 0.107489,
+        "alpha": -0.012324,
         "n_trades": 26
-      },
-      {
-        "ticker": "VNQ",
-        "algo_return": 0.094468,
-        "bh_return": 0.114881,
-        "alpha": -0.020413,
-        "n_trades": 25
       },
       {
         "ticker": "XLV",
         "algo_return": 0.136858,
-        "bh_return": 0.159074,
-        "alpha": -0.022216,
+        "bh_return": 0.154425,
+        "alpha": -0.017567,
         "n_trades": 23
       },
       {
         "ticker": "XLF",
         "algo_return": -0.016281,
-        "bh_return": 0.011863,
-        "alpha": -0.028144,
+        "bh_return": 0.007938,
+        "alpha": -0.024219,
         "n_trades": 17
+      },
+      {
+        "ticker": "XLB",
+        "algo_return": 0.004851,
+        "bh_return": 0.066406,
+        "alpha": -0.061555,
+        "n_trades": 6
       },
       {
         "ticker": "TLT",
@@ -56986,17 +56985,10 @@ export const MOCK_DATA: any = {
         "n_trades": 49
       },
       {
-        "ticker": "XLB",
-        "algo_return": 0.004851,
-        "bh_return": 0.075212,
-        "alpha": -0.070361,
-        "n_trades": 6
-      },
-      {
         "ticker": "XLK",
         "algo_return": 0.080647,
-        "bh_return": 0.170319,
-        "alpha": -0.089672,
+        "bh_return": 0.168538,
+        "alpha": -0.087891,
         "n_trades": 11
       },
       {
@@ -57047,7 +57039,7 @@ export const MOCK_DATA: any = {
         "regime_name": "Stress",
         "n_weeks": 1,
         "win_rate": 0.0,
-        "avg_return": -0.016133,
+        "avg_return": -0.016123,
         "total_trades": 2
       },
       {
@@ -57055,7 +57047,7 @@ export const MOCK_DATA: any = {
         "regime_name": "Crisis",
         "n_weeks": 14,
         "win_rate": 0.6429,
-        "avg_return": 0.001605,
+        "avg_return": 0.001488,
         "total_trades": 56
       }
     ]
@@ -57107,6 +57099,13 @@ export const MOCK_DATA: any = {
         "trigger_state": "hold"
       },
       {
+        "ticker": "VNQ",
+        "weight": 0.0526,
+        "return_pct": 0.011596,
+        "contribution": 0.00061,
+        "trigger_state": "hold"
+      },
+      {
         "ticker": "MDY",
         "weight": 0.0526,
         "return_pct": 0.011303,
@@ -57132,13 +57131,6 @@ export const MOCK_DATA: any = {
         "weight": 0.0526,
         "return_pct": -0.001568,
         "contribution": -8.3e-05,
-        "trigger_state": "hold"
-      },
-      {
-        "ticker": "IEF",
-        "weight": 0.0526,
-        "return_pct": -0.004858,
-        "contribution": -0.000256,
         "trigger_state": "hold"
       },
       {
@@ -57193,19 +57185,19 @@ export const MOCK_DATA: any = {
       {
         "ticker": "XLB",
         "weight": 0.0526,
-        "return_pct": -0.044545,
+        "return_pct": -0.044538,
         "contribution": -0.002344,
         "trigger_state": "sl"
       }
     ],
-    "total_return": 0.000556
+    "total_return": 0.001423
   },
   "operationalStatus": {
     "n_active_trades": 2,
     "regime_name": "Stress",
     "regime_id": 3,
     "is_crisis": false,
-    "decay_value": 0.9611,
+    "decay_value": 0.9605,
     "last_friday": "2026-12-11"
   }
 };
