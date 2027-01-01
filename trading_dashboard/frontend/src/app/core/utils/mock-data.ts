@@ -2253,13 +2253,22 @@ export const MOCK_DATA: any = {
         "decay_value": 0.9605,
         "n_trades": 20,
         "is_crisis": false
+      },
+      {
+        "date": "2026-12-31",
+        "portfolio_value": 1.019739,
+        "weekly_return": -0.004858,
+        "regime": 3,
+        "decay_value": 0.9605,
+        "n_trades": 20,
+        "is_crisis": false
       }
     ],
     "cagr": 0.0299,
     "sharpe": 0.3522,
     "max_drawdown": -0.0667,
     "calmar": 0.4486,
-    "total_return": 0.024717,
+    "total_return": 0.019739,
     "n_crisis_weeks": 14,
     "n_normal_weeks": 33,
     "spy_series": [
@@ -3262,6 +3271,10 @@ export const MOCK_DATA: any = {
       {
         "date": "2026-12-30",
         "value": 1.076319
+      },
+      {
+        "date": "2026-12-31",
+        "value": 1.067173
       }
     ],
     "spy_cagr": 0.0811,
@@ -5523,6 +5536,15 @@ export const MOCK_DATA: any = {
         "decay_value": 0.9605,
         "n_trades": 2,
         "is_crisis": false
+      },
+      {
+        "date": "2026-12-31",
+        "portfolio_value": 1.019739,
+        "weekly_return": -0.004858,
+        "regime": 3,
+        "decay_value": 0.9605,
+        "n_trades": 2,
+        "is_crisis": false
       }
     ],
     "cagr": 0.0299,
@@ -6733,6 +6755,10 @@ export const MOCK_DATA: any = {
       {
         "date": "2026-12-30",
         "value": 1.092165
+      },
+      {
+        "date": "2026-12-31",
+        "value": 1.08686
       }
     ],
     "cagr": 0.1052,
@@ -7742,6 +7768,10 @@ export const MOCK_DATA: any = {
       {
         "date": "2026-12-30",
         "value": 1.105943
+      },
+      {
+        "date": "2026-12-31",
+        "value": 1.100571
       }
     ],
     "cagr": 0.1206,
@@ -8751,6 +8781,10 @@ export const MOCK_DATA: any = {
       {
         "date": "2026-12-30",
         "value": 1.099764
+      },
+      {
+        "date": "2026-12-31",
+        "value": 1.094422
       }
     ],
     "cagr": 0.1137,
@@ -9760,6 +9794,10 @@ export const MOCK_DATA: any = {
       {
         "date": "2026-12-30",
         "value": 1.099764
+      },
+      {
+        "date": "2026-12-31",
+        "value": 1.094422
       }
     ],
     "cagr": 0.1137,
@@ -10769,6 +10807,10 @@ export const MOCK_DATA: any = {
       {
         "date": "2026-12-30",
         "value": 1.099803
+      },
+      {
+        "date": "2026-12-31",
+        "value": 1.09446
       }
     ],
     "cagr": 0.1137,
@@ -17833,7 +17875,11 @@ export const MOCK_DATA: any = {
       },
       {
         "date": "2026-12-30",
-        "value": 172.16000366210938
+        "value": 173.13999938964844
+      },
+      {
+        "date": "2026-12-31",
+        "value": 173.13999938964844
       }
     ]
   },
